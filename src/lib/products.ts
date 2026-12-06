@@ -22,20 +22,24 @@ export type Product = {
 };
 
 export const CATEGORIES = [
-  { slug: "manga", label: "漫画" },
-  { slug: "tcg", label: "トレカ" },
-  { slug: "game", label: "ゲーム" },
-  { slug: "brand", label: "ブランド" },
-  { slug: "fashion", label: "ファッション・時計" },
-  { slug: "electronics", label: "家電" },
-  { slug: "hobby", label: "ホビー" },
-  { slug: "other", label: "その他" },
+  { slug: "manga", label: "漫画", color: "#7c4dff" },
+  { slug: "tcg", label: "トレカ", color: "#e4572e" },
+  { slug: "game", label: "ゲーム", color: "#1d8a4e" },
+  { slug: "brand", label: "ブランド", color: "#b8860b" },
+  { slug: "fashion", label: "ファッション・時計", color: "#c2185b" },
+  { slug: "electronics", label: "家電", color: "#0277bd" },
+  { slug: "hobby", label: "ホビー", color: "#00897b" },
+  { slug: "other", label: "その他", color: "#607d8b" },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]["slug"];
 
 export function categoryLabel(slug: string): string {
   return CATEGORIES.find((c) => c.slug === slug)?.label ?? "その他";
+}
+
+export function categoryColor(slug: string): string {
+  return CATEGORIES.find((c) => c.slug === slug)?.color ?? "#607d8b";
 }
 
 export const products: Product[] = (productsData as Product[]).slice();
@@ -68,6 +72,14 @@ export function formatPrice(value: number): string {
 export function todaysPicks(limit = 6): Product[] {
   return products
     .filter((p) => p.status === "active")
+    .sort((a, b) => discountRate(b) - discountRate(a))
+    .slice(0, limit);
+}
+
+/** 掘り出し度ランキング: 販売中かつ相場より安いものを割引率の高い順に */
+export function dealRanking(limit = 5): Product[] {
+  return products
+    .filter((p) => p.status === "active" && discountRate(p) > 0)
     .sort((a, b) => discountRate(b) - discountRate(a))
     .slice(0, limit);
 }

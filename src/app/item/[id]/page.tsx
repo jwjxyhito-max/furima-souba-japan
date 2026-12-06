@@ -76,12 +76,16 @@ export default async function ItemPage({
         <div>
           {sold ? (
             <span className="badge badge-sold badge-large">成約済み</span>
+          ) : rate >= 10 ? (
+            <span className="badge badge-hot badge-large">
+              相場より{rate}%安い
+            </span>
           ) : rate >= 3 ? (
             <span className="badge badge-deal badge-large">
               相場より{rate}%安い
             </span>
           ) : (
-            <span className="badge badge-fair badge-large">相場圏内</span>
+            <span className="badge badge-fair badge-large">相場水準</span>
           )}
         </div>
       </div>

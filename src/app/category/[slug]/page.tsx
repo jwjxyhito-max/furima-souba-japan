@@ -47,7 +47,7 @@ export default async function CategoryPage({
         </div>
       ) : (
         <p className="empty">
-          このカテゴリーのピックアップはまだありません。毎日2〜3件ずつ追加しています。
+          このカテゴリーのピックアップはまだありません。毎日4〜5件ずつ追加しています。
         </p>
       )}
     </>
