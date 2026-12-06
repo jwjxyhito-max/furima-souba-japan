@@ -1,0 +1,117 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import PrNotice from "@/components/PrNotice";
+import {
+  categoryLabel,
+  discountRate,
+  formatPrice,
+  getProduct,
+  products,
+} from "@/lib/products";
+
+export function generateStaticParams() {
+  return products.map((p) => ({ id: p.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+  if (!product) return {};
+  return {
+    title: `${product.title}｜フリマ相場ジャパン`,
+    description: `${product.title}の出品価格 ${formatPrice(product.price)} と成約相場（中央値 ${formatPrice(product.marketMedian)}）の比較です。`,
+  };
+}
+
+export default async function ItemPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const product = getProduct(id);
+  if (!product) notFound();
+
+  const rate = discountRate(product);
+  const sold = product.status === "sold";
+
+  return (
+    <article className="item">
+      <p className="breadcrumb">
+        <Link href="/">トップ</Link> ＞{" "}
+        <Link href={`/category/${product.category}`}>
+          {categoryLabel(product.category)}
+        </Link>
+      </p>
+
+      <h1 className="item-title">{product.title}</h1>
+      <PrNotice />
+
+      <div className="item-images">
+        {product.images.map((src, i) => (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            key={src}
+            src={src}
+            alt={`${product.title} 画像${i + 1}`}
+            className="item-image"
+          />
+        ))}
+      </div>
+
+      <div className="item-price-box">
+        <div>
+          <p className="price-label">{sold ? "成約価格" : "出品価格"}</p>
+          <p className="item-price">{formatPrice(product.price)}</p>
+        </div>
+        <div>
+          <p className="price-label">成約相場の中央値</p>
+          <p className="item-median">{formatPrice(product.marketMedian)}</p>
+        </div>
+        <div>
+          {sold ? (
+            <span className="badge badge-sold badge-large">成約済み</span>
+          ) : rate >= 3 ? (
+            <span className="badge badge-deal badge-large">
+              相場より{rate}%安い
+            </span>
+          ) : (
+            <span className="badge badge-fair badge-large">相場圏内</span>
+          )}
+        </div>
+      </div>
+
+      <section className="item-note">
+        <h2>カナの見立て</h2>
+        <p>{product.sellerNote}</p>
+        <p className="item-meta">
+          カテゴリー：{categoryLabel(product.category)}／掲載日：
+          {product.listedAt}
+        </p>
+      </section>
+
+      <section className="item-links">
+        <h2>この商品を見る</h2>
+        {product.links.map((link) => (
+          <a
+            key={link.url}
+            href={link.url}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="buy-button"
+          >
+            {link.label}
+          </a>
+        ))}
+        <p className="links-note">
+          ※価格・在庫は変動します。リンク先の最新情報をご確認ください。
+        </p>
+      </section>
+    </article>
+  );
+}
