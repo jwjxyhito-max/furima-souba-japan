@@ -33,6 +33,11 @@ const RELATED_SITES = [
     url: "https://manga-tokuten.jp/",
     desc: "漫画の書店別特典・初版情報ナビ",
   },
+  {
+    name: "トレカ抽選ナビ",
+    url: "https://toreka-chusen-web.vercel.app/",
+    desc: "ポケカ・ワンピ・遊戯王などの抽選・予約情報ナビ",
+  },
 ] as const;
 
 export default function RootLayout({
