@@ -26,6 +26,7 @@ export const CATEGORIES = [
   { slug: "tcg", label: "トレカ" },
   { slug: "game", label: "ゲーム" },
   { slug: "brand", label: "ブランド" },
+  { slug: "fashion", label: "ファッション・時計" },
   { slug: "electronics", label: "家電" },
   { slug: "hobby", label: "ホビー" },
   { slug: "other", label: "その他" },
