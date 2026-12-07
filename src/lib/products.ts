@@ -76,7 +76,7 @@ export function todaysPicks(limit = 6): Product[] {
     .slice(0, limit);
 }
 
-/** 掘り出し度ランキング: 販売中かつ相場より安いものを割引率の高い順に */
+/** 割安度ランキング: 販売中かつ相場より安いものを割引率の高い順に */
 export function dealRanking(limit = 5): Product[] {
   return products
     .filter((p) => p.status === "active" && discountRate(p) > 0)

@@ -20,8 +20,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const label = categoryLabel(slug);
   return {
-    title: `${label}の相場・掘り出し物｜フリマ相場ジャパン`,
-    description: `${label}カテゴリーのフリマ実売相場と、相場より安い掘り出し物ピックアップです。`,
+    title: `${label}の相場・売れている商品｜フリマ相場ジャパン`,
+    description: `${label}カテゴリーのフリマ実売相場と、実際に売れている商品のピックアップです。`,
   };
 }
 
@@ -37,7 +37,7 @@ export default async function CategoryPage({
 
   return (
     <>
-      <h1 className="page-title">{categoryLabel(slug)}の掘り出し物</h1>
+      <h1 className="page-title">{categoryLabel(slug)}の売れている商品</h1>
       <PrNotice />
       {items.length > 0 ? (
         <div className="card-grid">

@@ -4,9 +4,9 @@ import AccessCounter from "@/components/AccessCounter";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "フリマ相場ジャパン｜相場より安い掘り出し物と実売相場データ",
+  title: "フリマ相場ジャパン｜実際に売れている商品と実売相場データ",
   description:
-    "メルカリをはじめとするフリマの実売相場（成約価格）を調べ、相場より安い掘り出し物を毎日ピックアップして紹介するサイトです。",
+    "メルカリをはじめとするフリマで実際に売れている商品を、実売相場（成約価格）つきで毎日ピックアップして紹介するサイトです。",
   verification: {
     google: "UT30JvepKL01871xksx4HxShdIaoq6dupmbJ-iAf2DA",
   },
