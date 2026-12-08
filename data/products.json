@@ -1,6 +1,29 @@
 [
   {
     "category": "tcg",
+    "id": "eevee-ex-sar",
+    "images": [
+      "/images/eevee-ex-sar-1.jpg",
+      "/images/eevee-ex-sar-2.jpg",
+      "/images/eevee-ex-sar-3.jpg",
+      "/images/eevee-ex-sar-4.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m69952601262?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-08",
+    "marketMedian": 3600,
+    "price": 2800,
+    "sellerNote": "ポケモンカード SV8a「テラスタルフェスex」収録のイーブイex SAR（223/187）。直近の成約は4件（¥3,000〜¥4,100）で中央値は¥3,600、この出品は¥2,800と約22%安い。ただし成約側は未使用に近いものが中心で、この出品は裏面に線傷ありのプレイ用特価。状態を割り切れる人向けの価格です。",
+    "status": "active",
+    "title": "イーブイex SAR 223/187（SV8a テラスタルフェスex）裏面線傷あり・プレイ用"
+  },
+  {
+    "category": "tcg",
     "id": "storm-emerald-box",
     "images": [
       "/images/storm-emerald-1.jpg",
