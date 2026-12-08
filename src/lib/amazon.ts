@@ -287,6 +287,54 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "象印 スチーム式加湿器 EE-DC50",
     asin: "B09F5Y8VQX",
   },
+  {
+    name: "キヤノン PowerShot SX740 HS ブラック",
+    description:
+      "光学40倍ズームと4K動画に対応した高倍率コンデジ。BCNの月間売れ筋ランキングで首位に立つ人気モデルで、運動会や旅行の望遠撮影に。フリマでも中古相場が安定しています。",
+    category: "premium",
+    mercariKeyword: "PowerShot SX740 HS",
+    asin: "B07G2LG3XZ",
+  },
+  {
+    name: "富士フイルム instax mini Evo ブラック",
+    description:
+      "撮った写真を選んで印刷できるハイブリッドチェキ。スマホプリンターとしても使え、100通りのエフェクトで楽しめる、チェキ売れ筋の定番モデルです。",
+    category: "premium",
+    mercariKeyword: "instax mini Evo ブラック",
+    asin: "B0C85H3GTH",
+  },
+  {
+    name: "KODAK PIXPRO FZ55 ブラック",
+    description:
+      "約106gの超軽量ボディに光学5倍ズームを搭載した手頃なコンデジ。BCNランキング上位の常連で、初めてのデジカメや持ち歩き用のサブ機に選ばれています。",
+    category: "premium",
+    mercariKeyword: "PIXPRO FZ55",
+    asin: "B09ZRN1N3Z",
+  },
+  {
+    name: "パナソニック LUMIX DC-TZ99-K ブラック",
+    description:
+      "LEICAレンズの光学30倍ズームを搭載した旅行向けコンデジ。4K PHOTOや自撮りしやすいチルト液晶つきで、BCNランキングでも上位に入る売れ筋です。",
+    category: "premium",
+    mercariKeyword: "LUMIX TZ99",
+    asin: "B0G81RRXJ4",
+  },
+  {
+    name: "キヤノン EOS R50 RF-S18-45 IS STM レンズキット ブラック",
+    description:
+      "本体約375gの軽量ボディに被写体検出AFを搭載した、ミラーレス入門の定番キット。価格.comの売れ筋でも上位で、初めてのレンズ交換式カメラに選ばれています。",
+    category: "premium",
+    mercariKeyword: "EOS R50 レンズキット",
+    asin: "B0CBPLD41C",
+  },
+  {
+    name: "ソニー α7C II ボディ シルバー（ILCE-7CM2 S）",
+    description:
+      "有効約3300万画素のフルサイズセンサーを小型ボディに収めた人気モデル。価格.comのミラーレス売れ筋でも上位の、写真も動画も本格派の1台です。",
+    category: "premium",
+    mercariKeyword: "α7C II ILCE-7CM2",
+    asin: "B0CGW8Q4JM",
+  },
 ];
 
 /** カテゴリ別の商品一覧を返す */
