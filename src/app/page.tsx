@@ -1,4 +1,5 @@
 import Link from "next/link";
+import EventsSection from "@/components/EventsSection";
 import PrNotice from "@/components/PrNotice";
 import ProductCard from "@/components/ProductCard";
 import RankingList from "@/components/RankingList";
@@ -35,6 +36,8 @@ export default function HomePage() {
           おすすめ商品を見る →
         </Link>
       </div>
+
+      <EventsSection />
 
       <section>
         <h2 className="section-title">カテゴリーから探す</h2>
