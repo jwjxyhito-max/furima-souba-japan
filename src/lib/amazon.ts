@@ -25,7 +25,7 @@ export function amazonProductUrl(asin: string): string {
   return `https://www.amazon.co.jp/dp/${asin}?tag=${AMAZON_TRACKING_TAG}`;
 }
 
-export type AmazonCategorySlug = "collector" | "daily" | "manga";
+export type AmazonCategorySlug = "collector" | "daily" | "manga" | "premium";
 
 export type AmazonCategory = {
   slug: AmazonCategorySlug;
@@ -52,6 +52,12 @@ export const AMAZON_CATEGORIES: AmazonCategory[] = [
     label: "新刊コミック",
     blurb:
       "発売されたばかり・発売間近の注目コミック新刊です。初版や書店特典を狙う方は発売日チェックを。",
+  },
+  {
+    slug: "premium",
+    label: "家電・時計・高単価",
+    blurb:
+      "1万円以上の、長く使う家電や時計を集めました。高額な買い物ほど、新品価格とフリマの中古相場を見比べてから決めるのがおすすめです。",
   },
 ];
 
@@ -223,6 +229,63 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ゆびさきと恋々 15巻",
     url: "https://link.amazon/B04OQe7Ju",
+  },
+  // ---- 家電・時計・高単価 ----
+  {
+    name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
+    description:
+      "湿度を自動で一定に保つ電子防湿庫の定番。カメラ・レンズはもちろん、高額なトレカや腕時計の保管にも使われています。",
+    category: "premium",
+    mercariKeyword: "HOKUTO 防湿庫 HS-51L",
+    asin: "B07FM3M3Z3",
+  },
+  {
+    name: "カシオ G-SHOCK GA-2100-1A1JF",
+    description:
+      "「カシオーク」の愛称で人気の八角形ベゼルモデル。薄型・軽量で普段使いしやすく、フリマでも相場が安定している定番の1本です。",
+    category: "premium",
+    mercariKeyword: "G-SHOCK GA-2100-1A1JF",
+    asin: "B07VCHDWVR",
+  },
+  {
+    name: "パナソニック ヘアドライヤー ナノケア EH-NA0J-A（ディープネイビー）",
+    description:
+      "高浸透ナノイー＆ミネラル搭載のパナソニック最上位ドライヤー。大風量で速く乾き、髪の仕上がりで選ばれ続けるロングセラーです。",
+    category: "premium",
+    mercariKeyword: "パナソニック ナノケア EH-NA0J",
+    asin: "B0B72L6K9P",
+  },
+  {
+    name: "フィリップス ソニッケアー ダイヤモンドクリーン9000 HX9911/14（Amazon限定）",
+    description:
+      "毎分約31,000ストロークの音波振動で歯垢を落とす上位電動歯ブラシ。アプリ連携対応、トラベルケース付きのAmazon限定モデルです。",
+    category: "premium",
+    mercariKeyword: "ソニッケアー ダイヤモンドクリーン HX9911",
+    asin: "B0FL843V6R",
+  },
+  {
+    name: "SwitchBot ロボット掃除機 K10+",
+    description:
+      "直径約25cmの超小型ボディでソファの下にも入れるロボット掃除機。自動ゴミ収集ステーション付きで、ゴミ捨ては約90日に1回で済みます。",
+    category: "premium",
+    mercariKeyword: "SwitchBot ロボット掃除機 K10+",
+    asin: "B0BYZ4FFLJ",
+  },
+  {
+    name: "パナソニック 衣類乾燥除湿機 F-YHVX120-W（ハイブリッド方式）",
+    description:
+      "ナノイーX搭載のハイブリッド方式除湿機。部屋干しの衣類をカラッと乾かし、梅雨どきにフリマ相場も動きやすい人気機種です。",
+    category: "premium",
+    mercariKeyword: "パナソニック 除湿機 F-YHVX120",
+    asin: "B09VX9JXQD",
+  },
+  {
+    name: "象印 スチーム式加湿器 EE-DC50-WA（4.0L）",
+    description:
+      "沸とうさせた清潔な蒸気で加湿するポット型加湿器。フィルター不要でお手入れが楽な、冬の乾燥対策の定番モデルです。",
+    category: "premium",
+    mercariKeyword: "象印 スチーム式加湿器 EE-DC50",
+    asin: "B09F5Y8VQX",
   },
 ];
 
