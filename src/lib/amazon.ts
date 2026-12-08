@@ -165,7 +165,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "水だけで汚れを落とすメラミンスポンジの大容量パック。年末の大掃除に、キッチン・浴室・洗面台の頑固な汚れ用に。",
     category: "daily",
     mercariKeyword: "激落ちくん 120個",
-    asin: "B08JYMLP4T",
+    url: "https://link.amazon/B08tDX6xt",
   },
   {
     name: "い・ろ・は・す 2L ×8本（Amazon限定）",
@@ -173,7 +173,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "Amazon限定のケース販売。普段の飲み水にも、備蓄のローリングストックにも回せます。重い水は通販のまとめ買いが正解です。",
     category: "daily",
     mercariKeyword: "いろはす 2L 8本",
-    asin: "B08TV9Y72N",
+    url: "https://link.amazon/B06aQeTQz",
   },
   {
     name: "東和産業 激速ふとん圧縮パック L",
@@ -181,7 +181,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "スティック掃除機で圧縮できる布団圧縮袋。来客用布団の保管や、年末のクローゼット整理にどうぞ。",
     category: "daily",
     mercariKeyword: "激速ふとん圧縮パック",
-    asin: "B0C5WTYWFL",
+    url: "https://link.amazon/B06eODOEz",
   },
   {
     name: "Himawari Style 卓上加湿器 USB 350ml",
@@ -189,7 +189,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "USB給電の小型超音波式加湿器。静音設計・空焚き防止機能つきで、デスクや枕元の乾燥対策に1台。",
     category: "daily",
     mercariKeyword: "卓上加湿器 USB 350ml",
-    asin: "B082LNZ6MS",
+    url: "https://link.amazon/B0d8NZmFI",
   },
   {
     name: "ICSselection 5年保存水 2L×6本",
@@ -197,7 +197,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "製造から5年保存できる備蓄用ミネラルウォーター。防災備蓄の見直しに、普段の水と分けて1ケース備えておく安心を。",
     category: "daily",
     mercariKeyword: "5年保存水 2L 6本",
-    asin: "B09D35Z2YD",
+    url: "https://link.amazon/B0aX1c0ne",
   },
   // ---- 新刊コミック ----
   {
@@ -206,7 +206,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "2026年12月9日発売の最新刊。初版で揃える方は発売日チェックを。",
     category: "manga",
     mercariKeyword: "WIND BREAKER 28巻",
-    url: "https://link.amazon/B0cG3jVXG",
+    url: "https://link.amazon/B0dNwPmG6",
   },
   {
     name: "薫る花は凛と咲く (25)（少年マガジンKC）",
@@ -214,7 +214,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "2026年12月9日発売。アニメ化で人気が大きく広がった青春ラブコメの最新刊。対象書店では描き下ろしイラストカード特典も。",
     category: "manga",
     mercariKeyword: "薫る花は凛と咲く 25巻",
-    asin: "4065461820",
+    url: "https://link.amazon/B03QxBGkU",
   },
   {
     name: "ゆびさきと恋々 (15) 通常版（KCデザート）",
@@ -222,7 +222,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "2026年12月11日発売の通常版。紙の単行本で揃えている方は発売日に。同日発売の特装版（トラベルPASSノート付き）もあります。",
     category: "manga",
     mercariKeyword: "ゆびさきと恋々 15巻",
-    asin: "406546062X",
+    url: "https://link.amazon/B04OQe7Ju",
   },
 ];
 
