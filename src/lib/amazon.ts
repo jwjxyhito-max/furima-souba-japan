@@ -7,7 +7,7 @@
  * ASINではなく共有用URL（link.amazon の短縮リンク等）を使いたい場合は asin の代わりに url を指定する。
  * 価格は変動するため、サイト上には一切表示しない（リンクのみ）。
  */
-export const AMAZON_TRACKING_TAG = "jakusha-x-22";
+export const AMAZON_TRACKING_TAG = "jakusha-souba-22";
 
 /** 見出し用のPR表記バッジ */
 export const PR_BADGE = "【PR】";
@@ -84,7 +84,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "未開封BOXをそのまま入れて守る透明ケース。UVカット・国内製造で、大切なBOXの保管とディスプレイに。",
     category: "collector",
     mercariKeyword: "Boxx Guardian BOXローダー",
-    url: "https://link.amazon/B0hf8Q5lV",
+    url: "https://link.amazon/B021hgRzq",
   },
   {
     name: "sunista カードの鎧 マグネットローダー 35pt",
@@ -92,7 +92,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "公式スリーブを付けたまま収納できるマグネットローダー。UVカット仕様、スタンド付きでそのまま飾れます。",
     category: "collector",
     mercariKeyword: "カードの鎧 マグネットローダー",
-    asin: "B0BM773TFJ",
+    url: "https://link.amazon/B07LPVN3A",
   },
   {
     name: "R LINE カドまるスリーブ インナー Ver.2 100枚",
