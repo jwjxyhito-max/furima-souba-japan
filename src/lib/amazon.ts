@@ -100,7 +100,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "四隅が丸くカードの角にフィットするインナースリーブ。ローダーに入れる前の下地保護の定番です。",
     category: "collector",
     mercariKeyword: "カドまるスリーブ",
-    asin: "B0BJDSB59D",
+    url: "https://link.amazon/B0dRzBGOs",
   },
   {
     name: "コミック忍者プレミアム 透明ブックカバー 新書版 100枚",
@@ -108,7 +108,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "新書判コミック用の透明ブックカバー（厚口40ミクロン）。初版・特典付きの新刊を表紙を見せたまま守ります。",
     category: "collector",
     mercariKeyword: "コミック忍者 ブックカバー 新書",
-    asin: "B095XSQT9H",
+    url: "https://link.amazon/B0fAW2VTf",
   },
   {
     name: "コミック忍者プレミアム 透明ブックカバー B6版 100枚",
@@ -116,7 +116,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "B6判の青年コミック用（厚口40ミクロン）。初版で集めているB6判タイトルをまとめて保護できます。",
     category: "collector",
     mercariKeyword: "コミック忍者 ブックカバー B6",
-    asin: "B095XSDBMP",
+    url: "https://link.amazon/B041jSPWx",
   },
   // ---- 日用品・季節もの ----
   {
@@ -125,7 +125,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "繰り返し使える充電池の定番。リモコンやゲームのコントローラーの入れ替え用に、災害時の備蓄用に、1セットあると安心です。",
     category: "daily",
     mercariKeyword: "エネループ 単3 4本",
-    asin: "B00C48TTKS",
+    url: "https://link.amazon/B03lyoMri",
   },
   {
     name: "ニベア クリーム 大缶 169g",
@@ -133,7 +133,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "顔・体・手と全身に使える保湿クリームの定番。大容量で家族でシェアでき、乾燥が気になる季節の必需品です。",
     category: "daily",
     mercariKeyword: "ニベア クリーム 大缶 169g",
-    asin: "B000FQMT8K",
+    url: "https://link.amazon/B0i7PVuhk",
   },
   {
     name: "バブ たくらみ シトラス&ウッディの香り 20錠入",
@@ -141,7 +141,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "炭酸の泡で温浴効果を高める医薬部外品の入浴剤。寒い日や年末の疲れを、湯船でリセットしたい日に。",
     category: "daily",
     mercariKeyword: "バブ たくらみ 20錠",
-    asin: "B0CF8388B3",
+    url: "https://link.amazon/B088Wkh85",
   },
   {
     name: "サーモス 真空断熱タンブラー 420ml JDE-420 S",
@@ -149,7 +149,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "真空断熱で温かい飲み物が冷めにくく、結露もしにくいタンブラー。食洗機対応で、在宅ワークのデスク用に1つあると快適です。",
     category: "daily",
     mercariKeyword: "サーモス タンブラー 420ml",
-    asin: "B01AVO9N02",
+    url: "https://link.amazon/B0aa5uSZa",
   },
   {
     name: "ユニ・チャーム 超立体マスク 大きめ 30枚入",
@@ -157,7 +157,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
       "ノーズフィットつきでスキマを作りにくい立体マスク。日本製の30枚入りで、風邪・インフルシーズンの家族分の備えに。",
     category: "daily",
     mercariKeyword: "超立体マスク 大きめ 30枚",
-    asin: "B09DSWW61T",
+    url: "https://link.amazon/B0iHJEtoy",
   },
   {
     name: "レック 激落ちくん 大容量 カットタイプ 120個入",
