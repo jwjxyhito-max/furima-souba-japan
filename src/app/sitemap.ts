@@ -15,6 +15,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const osusume: MetadataRoute.Sitemap = [
+    {
+      url: `${BASE_URL}/osusume`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+  ];
+
   const categories: MetadataRoute.Sitemap = CATEGORIES.map((c) => ({
     url: `${BASE_URL}/category/${c.slug}`,
     lastModified: now,
@@ -29,5 +38,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...top, ...categories, ...items];
+  return [...top, ...osusume, ...categories, ...items];
 }

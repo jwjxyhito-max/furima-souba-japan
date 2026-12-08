@@ -1,0 +1,39 @@
+import {
+amazonLinkOf,
+mercariSearchUrl,
+type AmazonProduct,
+} from "@/lib/amazon";
+
+/**
+* おすすめ商品コレクションのカード。
+* 価格は表示せず、メルカリ検索（アンバサダー）とAmazonのリンクのみを置く。
+* メルカリ導線をAmazonより上に配置する。カードは表記のセクション内に置く前提。
+*/
+export default function AmazonProductCard({
+product,
+}: {
+product: AmazonProduct;
+}) {
+return (
+<div className="supply-card">
+<h3 className="supply-name">{product.name}</h3>
+<p className="supply-desc">{product.description}</p>
+<a
+href={mercariSearchUrl(product.mercariKeyword)}
+target="_blank"
+rel="noopener noreferrer sponsored"
+className="mercari-link"
+>
+メルカリで探す →
+</a>
+<a
+href={amazonLinkOf(product)}
+target="_blank"
+rel="noopener noreferrer sponsored"
+className="supply-link"
+>
+Amazonで見る →
+</a>
+</div>
+);
+}

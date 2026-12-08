@@ -1,50 +1,234 @@
 /**
- * Amazonアソシエイト関連の定数とヘルパー。
+ * Amazonアソシエイト関連の定数・商品データとヘルパー。
  * トラッキングタグはここ1か所で管理し、専用IDへの差し替えはこの定数の変更だけで済むようにする。
+ *
+ * 商品の追加方法:
+ * AMAZON_PRODUCTS に { name, description, category, asin } を1件追加するだけ。
+ * ASINではなく共有用URL（link.amazon の短縮リンク等）を使いたい場合は asin の代わりに url を指定する。
+ * 価格は変動するため、サイト上には一切表示しない（リンクのみ）。
  */
 export const AMAZON_TRACKING_TAG = "jakusha-x-22";
+
+/** 見出し用のPR表記バッジ */
+export const PR_BADGE = "【PR】";
+
+/** メルカリ アンバサダーのアフィリエイトID */
+export const MERCARI_AFID = "8894724555";
+
+/** キーワードからアンバサダーID付きのメルカリ検索URLを組み立てる */
+export function mercariSearchUrl(keyword: string): string {
+  return `https://jp.mercari.com/search?keyword=${encodeURIComponent(keyword)}&afid=${MERCARI_AFID}`;
+}
 
 /** ASINからアソシエイトリンク付きの商品URLを組み立てる */
 export function amazonProductUrl(asin: string): string {
   return `https://www.amazon.co.jp/dp/${asin}?tag=${AMAZON_TRACKING_TAG}`;
 }
 
-export type Supply = {
-  name: string;
-  description: string;
-  url: string;
+export type AmazonCategorySlug = "collector" | "daily" | "manga";
+
+export type AmazonCategory = {
+  slug: AmazonCategorySlug;
+  label: string;
+  blurb: string;
 };
 
-/** コレクター向け保管サプライ（固定枠）。価格は表示しない */
-export const SUPPLIES: Supply[] = [
+/** おすすめ商品のカテゴリ（表示順） */
+export const AMAZON_CATEGORIES: AmazonCategory[] = [
+  {
+    slug: "collector",
+    label: "コレクター用品",
+    blurb:
+      "相場を調べて買ったあとは、状態を守る保管が大事です。カードや初版コミックの保管に使える定番サプライをまとめました。",
+  },
+  {
+    slug: "daily",
+    label: "日用品・季節もの",
+    blurb:
+      "季節の変わり目に揃えておきたい日用品の定番をまとめました。まとめ買いや備蓄に向いたものを中心に選んでいます。",
+  },
+  {
+    slug: "manga",
+    label: "新刊コミック",
+    blurb:
+      "発売されたばかり・発売間近の注目コミック新刊です。初版や書店特典を狙う方は発売日チェックを。",
+  },
+];
+
+export type AmazonProduct = {
+  name: string;
+  /** ひとこと紹介 */
+  description: string;
+  category: AmazonCategorySlug;
+  /** メルカリ検索リンク用のキーワード */
+  mercariKeyword: string;
+  /** AmazonのASIN。指定するとアソシエイトリンクを自動生成する */
+  asin?: string;
+  /** 短縮リンク等のURL直指定（asinより優先） */
+  url?: string;
+};
+
+/** 商品のアソシエイトリンクURLを返す */
+export function amazonLinkOf(product: AmazonProduct): string {
+  if (product.url) return product.url;
+  if (product.asin) return amazonProductUrl(product.asin);
+  throw new Error(`AmazonProduct requires asin or url: ${product.name}`);
+}
+
+/** おすすめ商品コレクション。ここに足すだけでサイトに貯まっていく */
+export const AMAZON_PRODUCTS: AmazonProduct[] = [
+  // ---- コレクター用品 ----
   {
     name: "EYESRAIL Boxx Guardian ポケカ用BOXローダー",
     description:
       "未開封BOXをそのまま入れて守る透明ケース。UVカット・国内製造で、大切なBOXの保管とディスプレイに。",
+    category: "collector",
+    mercariKeyword: "Boxx Guardian BOXローダー",
     url: "https://link.amazon/B0hf8Q5lV",
   },
   {
     name: "sunista カードの鎧 マグネットローダー 35pt",
     description:
       "公式スリーブを付けたまま収納できるマグネットローダー。UVカット仕様、スタンド付きでそのまま飾れます。",
-    url: amazonProductUrl("B0BM773TFJ"),
+    category: "collector",
+    mercariKeyword: "カードの鎧 マグネットローダー",
+    asin: "B0BM773TFJ",
   },
   {
     name: "R LINE カドまるスリーブ インナー Ver.2 100枚",
     description:
       "四隅が丸くカードの角にフィットするインナースリーブ。ローダーに入れる前の下地保護の定番です。",
-    url: amazonProductUrl("B0BJDSB59D"),
+    category: "collector",
+    mercariKeyword: "カドまるスリーブ",
+    asin: "B0BJDSB59D",
   },
   {
     name: "コミック忍者プレミアム 透明ブックカバー 新書版 100枚",
     description:
       "新書判コミック用の透明ブックカバー（厚口40ミクロン）。初版・特典付きの新刊を表紙を見せたまま守ります。",
-    url: amazonProductUrl("B095XSQT9H"),
+    category: "collector",
+    mercariKeyword: "コミック忍者 ブックカバー 新書",
+    asin: "B095XSQT9H",
   },
   {
     name: "コミック忍者プレミアム 透明ブックカバー B6版 100枚",
     description:
       "B6判の青年コミック用（厚口40ミクロン）。初版で集めているB6判タイトルをまとめて保護できます。",
-    url: amazonProductUrl("B095XSDBMP"),
+    category: "collector",
+    mercariKeyword: "コミック忍者 ブックカバー B6",
+    asin: "B095XSDBMP",
+  },
+  // ---- 日用品・季節もの ----
+  {
+    name: "パナソニック eneloop 単3形 4本パック",
+    description:
+      "繰り返し使える充電池の定番。リモコンやゲームのコントローラーの入れ替え用に、災害時の備蓄用に、1セットあると安心です。",
+    category: "daily",
+    mercariKeyword: "エネループ 単3 4本",
+    asin: "B00C48TTKS",
+  },
+  {
+    name: "ニベア クリーム 大缶 169g",
+    description:
+      "顔・体・手と全身に使える保湿クリームの定番。大容量で家族でシェアでき、乾燥が気になる季節の必需品です。",
+    category: "daily",
+    mercariKeyword: "ニベア クリーム 大缶 169g",
+    asin: "B000FQMT8K",
+  },
+  {
+    name: "バブ たくらみ シトラス&ウッディの香り 20錠入",
+    description:
+      "炭酸の泡で温浴効果を高める医薬部外品の入浴剤。寒い日や年末の疲れを、湯船でリセットしたい日に。",
+    category: "daily",
+    mercariKeyword: "バブ たくらみ 20錠",
+    asin: "B0CF8388B3",
+  },
+  {
+    name: "サーモス 真空断熱タンブラー 420ml JDE-420 S",
+    description:
+      "真空断熱で温かい飲み物が冷めにくく、結露もしにくいタンブラー。食洗機対応で、在宅ワークのデスク用に1つあると快適です。",
+    category: "daily",
+    mercariKeyword: "サーモス タンブラー 420ml",
+    asin: "B01AVO9N02",
+  },
+  {
+    name: "ユニ・チャーム 超立体マスク 大きめ 30枚入",
+    description:
+      "ノーズフィットつきでスキマを作りにくい立体マスク。日本製の30枚入りで、風邪・インフルシーズンの家族分の備えに。",
+    category: "daily",
+    mercariKeyword: "超立体マスク 大きめ 30枚",
+    asin: "B09DSWW61T",
+  },
+  {
+    name: "レック 激落ちくん 大容量 カットタイプ 120個入",
+    description:
+      "水だけで汚れを落とすメラミンスポンジの大容量パック。年末の大掃除に、キッチン・浴室・洗面台の頑固な汚れ用に。",
+    category: "daily",
+    mercariKeyword: "激落ちくん 120個",
+    asin: "B08JYMLP4T",
+  },
+  {
+    name: "い・ろ・は・す 2L ×8本（Amazon限定）",
+    description:
+      "Amazon限定のケース販売。普段の飲み水にも、備蓄のローリングストックにも回せます。重い水は通販のまとめ買いが正解です。",
+    category: "daily",
+    mercariKeyword: "いろはす 2L 8本",
+    asin: "B08TV9Y72N",
+  },
+  {
+    name: "東和産業 激速ふとん圧縮パック L",
+    description:
+      "スティック掃除機で圧縮できる布団圧縮袋。来客用布団の保管や、年末のクローゼット整理にどうぞ。",
+    category: "daily",
+    mercariKeyword: "激速ふとん圧縮パック",
+    asin: "B0C5WTYWFL",
+  },
+  {
+    name: "Himawari Style 卓上加湿器 USB 350ml",
+    description:
+      "USB給電の小型超音波式加湿器。静音設計・空焚き防止機能つきで、デスクや枕元の乾燥対策に1台。",
+    category: "daily",
+    mercariKeyword: "卓上加湿器 USB 350ml",
+    asin: "B082LNZ6MS",
+  },
+  {
+    name: "ICSselection 5年保存水 2L×6本",
+    description:
+      "製造から5年保存できる備蓄用ミネラルウォーター。防災備蓄の見直しに、普段の水と分けて1ケース備えておく安心を。",
+    category: "daily",
+    mercariKeyword: "5年保存水 2L 6本",
+    asin: "B09D35Z2YD",
+  },
+  // ---- 新刊コミック ----
+  {
+    name: "WIND BREAKER (28)（少年マガジンKC）",
+    description:
+      "2026年12月9日発売の最新刊。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "WIND BREAKER 28巻",
+    url: "https://link.amazon/B0cG3jVXG",
+  },
+  {
+    name: "薫る花は凛と咲く (25)（少年マガジンKC）",
+    description:
+      "2026年12月9日発売。アニメ化で人気が大きく広がった青春ラブコメの最新刊。対象書店では描き下ろしイラストカード特典も。",
+    category: "manga",
+    mercariKeyword: "薫る花は凛と咲く 25巻",
+    asin: "4065461820",
+  },
+  {
+    name: "ゆびさきと恋々 (15) 通常版（KCデザート）",
+    description:
+      "2026年12月11日発売の通常版。紙の単行本で揃えている方は発売日に。同日発売の特装版（トラベルPASSノート付き）もあります。",
+    category: "manga",
+    mercariKeyword: "ゆびさきと恋々 15巻",
+    asin: "406546062X",
   },
 ];
+
+/** カテゴリ別の商品一覧を返す */
+export function amazonProductsByCategory(
+  slug: AmazonCategorySlug,
+): AmazonProduct[] {
+  return AMAZON_PRODUCTS.filter((p) => p.category === slug);
+}
