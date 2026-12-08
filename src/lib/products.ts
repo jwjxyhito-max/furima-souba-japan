@@ -19,6 +19,8 @@ export type Product = {
   sellerNote: string;
   listedAt: string;
   status: ProductStatus;
+  /** Amazonの同一商品が確認できた場合のみ設定する。設定がある商品だけ「Amazonで新品価格をチェック」ボタンを表示する */
+  amazonAsin?: string;
 };
 
 export const CATEGORIES = [

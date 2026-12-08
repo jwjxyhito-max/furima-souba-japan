@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import AmazonPriceButton from "@/components/AmazonPriceButton";
 import PrNotice from "@/components/PrNotice";
 import {
   categoryLabel,
@@ -89,6 +90,8 @@ export default async function ItemPage({
           )}
         </div>
       </div>
+
+      {product.amazonAsin && <AmazonPriceButton asin={product.amazonAsin} />}
 
       <section className="item-note">
         <h2>カナの見立て</h2>

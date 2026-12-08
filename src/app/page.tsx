@@ -2,6 +2,7 @@ import Link from "next/link";
 import PrNotice from "@/components/PrNotice";
 import ProductCard from "@/components/ProductCard";
 import RankingList from "@/components/RankingList";
+import SuppliesSection from "@/components/SuppliesSection";
 import {
   CATEGORIES,
   countByCategory,
@@ -76,6 +77,8 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <SuppliesSection />
     </>
   );
 }

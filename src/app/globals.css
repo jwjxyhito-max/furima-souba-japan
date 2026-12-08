@@ -645,3 +645,89 @@ a {
   font-size: 0.78rem;
   color: var(--muted);
 }
+
+/* Amazon price check button (item page, under the market data box) */
+.amazon-check {
+  margin-top: 20px;
+}
+
+.amazon-button {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, #f5a623, #e8890c);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 13px;
+  box-shadow: 0 4px 12px rgba(232, 137, 12, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.amazon-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(232, 137, 12, 0.4);
+}
+
+.amazon-note {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+
+/* supplies fixed section */
+.supplies-lead {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0 0 14px;
+}
+
+.supplies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+@media (min-width: 720px) {
+  .supplies-grid {
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  }
+}
+
+.supply-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid #e8890c;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.supply-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+}
+
+.supply-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.supply-desc {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 0;
+  flex: 1;
+}
+
+.supply-link {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #e8890c;
+}
