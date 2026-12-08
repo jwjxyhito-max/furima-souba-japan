@@ -30,6 +30,12 @@ export default function HomePage() {
 
       <PrNotice />
 
+      <div className="osusume-cta">
+        <Link href="/osusume" className="osusume-button">
+          おすすめ商品を見る →
+        </Link>
+      </div>
+
       <section>
         <h2 className="section-title">カテゴリーから探す</h2>
         <div className="category-grid">
