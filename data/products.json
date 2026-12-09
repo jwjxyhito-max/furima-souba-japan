@@ -17,7 +17,7 @@
     ],
     "listedAt": "2026-12-08",
     "marketMedian": 3600,
-    "price": 2800,
+    "price": 2500,
     "sellerNote": "ポケモンカード SV8a「テラスタルフェスex」収録のイーブイex SAR（223/187）。直近の成約は4件（¥3,000〜¥4,100）で中央値は¥3,600、この出品は¥2,800と約22%安い。ただし成約側は未使用に近いものが中心で、この出品は裏面に線傷ありのプレイ用特価。状態を割り切れる人向けの価格です。",
     "status": "active",
     "title": "イーブイex SAR 223/187（SV8a テラスタルフェスex）裏面線傷あり・プレイ用"
@@ -260,16 +260,16 @@
     ],
     "links": [
       {
-        "label": "メルカリで見る",
+        "label": "メルカリで見る（成約済み）",
         "platform": "mercari",
         "url": "https://jp.mercari.com/item/m89883903621?afid=8894724555"
       }
     ],
     "listedAt": "2026-12-07",
     "marketMedian": 12000,
-    "price": 12999,
+    "price": 12499,
     "sellerNote": "Yahoo!フリマの同等品の成約16件は¥11,000〜12,800（中央値¥12,000）と回転の速い商品です。出品価格¥12,499は中央値より約4%高めですが、ポケモンセンター産・輸送箱未開封・納品書付きの個体で、出品から9時間の新着です。",
-    "status": "active",
+    "status": "sold",
     "title": "ポケモンカードゲーム 30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー 未開封"
   },
   {
@@ -473,16 +473,16 @@
     ],
     "links": [
       {
-        "label": "メルカリで見る",
+        "label": "メルカリで見る（成約済み）",
         "platform": "mercari",
         "url": "https://jp.mercari.com/item/m95045919974?afid=8894724555"
       }
     ],
     "listedAt": "2026-12-08",
     "marketMedian": 6500,
-    "price": 6400,
+    "price": 6250,
     "sellerNote": "Yahoo!フリマの同等品（0〜30巻 全巻セット）の成約10件は¥5,700〜7,500（中央値¥6,500）で、同キーワードの成約は851件と回転の実績が大きいタイトルです。出品価格¥6,400は中央値をわずかに下回ります。出品者は評価4,885件・本人確認済み、発送1〜2日、出品から9時間の新着です。",
-    "status": "active",
+    "status": "sold",
     "title": "呪術廻戦 全巻セット 0〜30巻 芥見下々 集英社"
   },
   {
@@ -494,7 +494,7 @@
     ],
     "links": [
       {
-        "label": "メルカリで見る",
+        "label": "メルカリで見る（成約済み）",
         "platform": "mercari",
         "url": "https://jp.mercari.com/item/m89023100596?afid=8894724555"
       }
@@ -503,7 +503,7 @@
     "marketMedian": 5300,
     "price": 4999,
     "sellerNote": "Yahoo!フリマの同等品（1〜34巻 完結セット）の成約10件は¥4,450〜6,000（中央値¥5,300）で、同キーワードの成約は578件あります。出品価格¥4,999は中央値より約6%安い価格です。出品者は評価66件・本人確認済み、発送1〜2日、出品から1日の出品です。",
-    "status": "active",
+    "status": "sold",
     "title": "進撃の巨人 全34巻 完結セット 諫山創"
   },
   {
@@ -516,16 +516,16 @@
     ],
     "links": [
       {
-        "label": "メルカリで見る",
+        "label": "メルカリで見る（成約済み）",
         "platform": "mercari",
         "url": "https://jp.mercari.com/item/m51020444750?afid=8894724555"
       }
     ],
     "listedAt": "2026-12-08",
     "marketMedian": 11350,
-    "price": 10000,
+    "price": 9500,
     "sellerNote": "Yahoo!フリマの同等品（ラストワン賞ロキ単品）の成約10件は¥9,000〜15,200（中央値¥11,350）で、同キーワードの成約は857件と回転の実績が大きい商品です。出品価格¥10,000は中央値より約12%安い価格です。出品者は評価723件・本人確認済み、発送1〜2日、出品から11時間の新着です。",
-    "status": "active",
+    "status": "sold",
     "title": "一番くじ ワンピース ロキ ラストワン賞 フィギュア"
   },
   {
@@ -549,5 +549,157 @@
     "sellerNote": "Yahoo!フリマの同等品（型番GM-2100-1AJF明記）の成約10件は¥7,000〜17,800（中央値¥13,000）。出品価格¥11,800は中央値より約9%安い価格です。型番が明記され動作良好、出品者は評価1,684件・本人確認済みです（発送は2〜3日）。",
     "status": "active",
     "title": "CASIO G-SHOCK GM-2100-1AJF 2100 Series"
+  },
+  {
+    "category": "manga",
+    "id": "kimetsu-no-yaiba-set",
+    "images": [
+      "/images/kimetsu-no-yaiba-set-1.jpg",
+      "/images/kimetsu-no-yaiba-set-2.jpg",
+      "/images/kimetsu-no-yaiba-set-3.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m86924235729?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 3275,
+    "price": 2600,
+    "sellerNote": "『鬼滅の刃』1〜23巻 全巻セット（外伝付き）。Yahoo!フリマの同等品成約20件は¥2,880〜¥3,600で中央値は¥3,275、出品価格¥2,600は中央値より約21%安い価格です。値下げ直後の出品で、出品者は評価178件・本人確認済みです（発送は2〜3日）。",
+    "status": "active",
+    "title": "鬼滅の刃 1〜23巻 全巻セット 外伝付き"
+  },
+  {
+    "category": "manga",
+    "id": "haikyu-set-1-45",
+    "images": [
+      "/images/haikyu-set-1-45-1.jpg",
+      "/images/haikyu-set-1-45-2.jpg",
+      "/images/haikyu-set-1-45-3.jpg",
+      "/images/haikyu-set-1-45-4.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m10316261035?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 16999,
+    "price": 16500,
+    "sellerNote": "『ハイキュー!!』1〜45巻 全巻セット（1巻は初版）。メルカリの同等品成約5件は¥16,000〜¥17,000で中央値は¥16,999、出品価格¥16,500は中央値をやや下回ります。状態は「やや傷や汚れあり」の店舗使用品と明記された出品で、出品者は評価9,586件・本人確認済み、発送1〜2日、出品から2日の出品です。",
+    "status": "active",
+    "title": "ハイキュー!! 1〜45巻 全巻セット"
+  },
+  {
+    "category": "game",
+    "id": "mariokart8-deluxe",
+    "images": [
+      "/images/mariokart8-deluxe-1.jpg",
+      "/images/mariokart8-deluxe-2.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m27976624649?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 3600,
+    "price": 3600,
+    "sellerNote": "Nintendo Switch『マリオカート8 デラックス』ソフト単品（ケースなし）。メルカリの同等品成約15件は¥2,900〜¥4,000で中央値は¥3,600、出品価格¥3,600は中央値と同額です。出品者は評価54件・本人確認済み、出品から11時間の新着です（発送は2〜3日）。",
+    "status": "active",
+    "title": "マリオカート8 デラックス Nintendo Switch ソフト単品（ケースなし）"
+  },
+  {
+    "category": "game",
+    "id": "donkey-kong-bananza",
+    "images": [
+      "/images/donkey-kong-bananza-1.jpg",
+      "/images/donkey-kong-bananza-2.jpg",
+      "/images/donkey-kong-bananza-3.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m83235405617?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 5000,
+    "price": 5400,
+    "sellerNote": "Nintendo Switch 2『ドンキーコング バナンザ』ソフト単品。メルカリの同等品成約20件は¥3,980〜¥5,555で中央値は¥5,000と回転の実績が大きいタイトルです。出品価格¥5,400は中央値より約8%高めですが相場圏内です。出品者は評価467件・本人確認済み、発送1〜2日、出品から19時間の新着です。",
+    "status": "active",
+    "title": "ドンキーコング バナンザ Nintendo Switch 2 ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "ichiban-kuji-luffy-a",
+    "images": [
+      "/images/ichiban-kuji-luffy-a-1.jpg",
+      "/images/ichiban-kuji-luffy-a-2.jpg",
+      "/images/ichiban-kuji-luffy-a-3.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m37890961352?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 3170,
+    "price": 2800,
+    "sellerNote": "一番くじ ワンピース 海賊王への道 A賞 ルフィ フィギュア単品。Yahoo!フリマの同等品成約16件は¥1,080〜¥4,800で中央値は¥3,170、出品価格¥2,800は中央値より約12%安い価格です。出品者は評価42件・本人確認済み、出品から約1時間の新着です（発送は2〜3日）。",
+    "status": "active",
+    "title": "一番くじ ワンピース 海賊王への道 A賞 ルフィ フィギュア"
+  },
+  {
+    "category": "tcg",
+    "id": "onepiece-op08-box",
+    "images": [
+      "/images/onepiece-op08-box-1.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m82846316190?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 9800,
+    "price": 9000,
+    "sellerNote": "ワンピースカードゲーム ブースターパック「二つの伝説」OP-08 1BOX。メルカリの同等品成約15件は¥8,500〜¥11,500で中央値は¥9,800（Yahoo!フリマ成約でも中央値¥10,000と整合）、出品価格¥9,000は中央値より約8%安い価格です。出品者は評価318件・本人確認済みです（発送は2〜3日、画像は1枚のみ）。",
+    "status": "active",
+    "title": "ワンピースカードゲーム 二つの伝説 OP-08 1BOX"
+  },
+  {
+    "category": "fashion",
+    "id": "gshock-dw5600bb-1jf",
+    "images": [
+      "/images/gshock-dw5600bb-1jf-1.jpg",
+      "/images/gshock-dw5600bb-1jf-2.jpg",
+      "/images/gshock-dw5600bb-1jf-3.jpg"
+    ],
+    "links": [
+      {
+        "label": "メルカリで見る",
+        "platform": "mercari",
+        "url": "https://jp.mercari.com/item/m82851790345?afid=8894724555"
+      }
+    ],
+    "listedAt": "2026-12-09",
+    "marketMedian": 5650,
+    "price": 5500,
+    "sellerNote": "CASIO G-SHOCK DW-5600BB-1JF ブラック。型番が明記され外箱の写真もあります（外箱に破れあり）。メルカリの同型番成約16件は¥4,000〜¥9,000で中央値は¥5,650、出品価格¥5,500は中央値をやや下回ります。出品者は評価371件・本人確認済み、出品から13時間の新着です（発送は2〜3日）。",
+    "status": "active",
+    "title": "CASIO G-SHOCK DW-5600BB-1JF ブラック"
   }
 ]
