@@ -158,14 +158,6 @@ export function amazonLinkOf(product: AmazonProduct): string | null {
 export const AMAZON_PRODUCTS: AmazonProduct[] = [
   // ---- コレクター用品 ----
   {
-    name: "ONE PIECEカードゲーム プレミアムカードコレクション 29周年エディション（肉ルフィ P-159）",
-    description:
-      "電子版ジャンプ定期購読の応募者全員サービス品（1パック8枚入り）。メルカリ未開封の成約は¥2,200〜¥2,800で中心は¥2,400〜¥2,500（2026-12-09時点）。応募コストは1セット¥2,190（購読¥980＋負担金¥1,210）で、全員サービスのため供給が多く、到着が進むほど下がりやすい見立てです。Amazonでの取り扱いは無いため、リンクはメルカリとYahoo!ショッピングのみです。",
-    category: "collector",
-    mercariKeyword: "プレミアムカードコレクション 29周年 肉ルフィ",
-    yahooKeyword: "ONE PIECE プレミアムカードコレクション 29周年",
-  },
-  {
     name: "EYESRAIL Boxx Guardian ポケカ用BOXローダー",
     description:
       "未開封BOXをそのまま入れて守る透明ケース。UVカット・国内製造で、大切なBOXの保管とディスプレイに。",
