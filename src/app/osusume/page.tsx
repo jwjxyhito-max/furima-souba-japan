@@ -11,7 +11,7 @@ amazonProductsByCategory,
 export const metadata: Metadata = {
 title: "おすすめ商品｜フリマ相場ジャパン",
 description:
-"コレクター用品・日用品・新刊コミックなど、運営者が選んだおすすめ商品のコレクションです。価格はリンク先（Amazon・メルカリ）でご確認ください。",
+"コレクター用品・日用品・新刊コミックなど、運営者が選んだおすすめ商品のコレクションです。価格はリンク先（Amazon・メルカリ・Yahoo!ショッピング）でご確認ください。",
 };
 
 export default function OsusumePage() {

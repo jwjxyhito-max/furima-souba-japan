@@ -25,6 +25,22 @@ export function amazonProductUrl(asin: string): string {
   return `https://www.amazon.co.jp/dp/${asin}?tag=${AMAZON_TRACKING_TAG}`;
 }
 
+/** ValueCommerce（NAINS AFFILIATE）フリマ相場ジャパンのサイトIDとYahoo!ショッピング用MyLink pid */
+export const VC_SID = "3792065";
+export const VC_YAHOO_PID = "892769874";
+
+/** 任意のURLをValueCommerce経由リンクに包む */
+export function vcReferralUrl(targetUrl: string, pid: string = VC_YAHOO_PID): string {
+  return `https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=${VC_SID}&pid=${pid}&vc_url=${encodeURIComponent(targetUrl)}`;
+}
+
+/** キーワードからYahoo!ショッピング検索のVC経由リンクを組み立てる */
+export function yahooShoppingSearchUrl(keyword: string): string {
+  return vcReferralUrl(
+    `https://shopping.yahoo.co.jp/search?p=${encodeURIComponent(keyword)}`,
+  );
+}
+
 export type AmazonCategorySlug = "collector" | "daily" | "manga" | "premium";
 
 export type AmazonCategory = {
@@ -68,6 +84,8 @@ export type AmazonProduct = {
   category: AmazonCategorySlug;
   /** メルカリ検索リンク用のキーワード */
   mercariKeyword: string;
+  /** Yahoo!ショッピング検索用のキーワード（省略時は mercariKeyword を使う） */
+  yahooKeyword?: string;
   /** AmazonのASIN。指定するとアソシエイトリンクを自動生成する */
   asin?: string;
   /** 短縮リンク等のURL直指定（asinより優先） */

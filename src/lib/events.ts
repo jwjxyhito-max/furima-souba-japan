@@ -11,6 +11,8 @@
  * - url は公式ページのURLをそのまま入れる。
  */
 
+import { vcReferralUrl } from "@/lib/amazon";
+
 export type EventPlatform = "mercari" | "amazon" | "yahoo" | "other";
 
 export type SaleEvent = {
@@ -37,6 +39,12 @@ export const PLATFORM_LABELS: Record<EventPlatform, string> = {
 };
 
 export type EventStatus = "upcoming" | "live" | "ended";
+
+/** イベントのリンク先URLを返す（Yahoo!はValueCommerce経由にする） */
+export function eventUrlOf(ev: SaleEvent): string {
+  if (ev.platform === "yahoo") return vcReferralUrl(ev.url);
+  return ev.url;
+}
 
 /** イベントの状態を返す */
 export function eventStatus(ev: SaleEvent, now: Date = new Date()): EventStatus {

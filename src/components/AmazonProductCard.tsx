@@ -1,6 +1,7 @@
 import {
 amazonLinkOf,
 mercariSearchUrl,
+yahooShoppingSearchUrl,
 type AmazonProduct,
 } from "@/lib/amazon";
 
@@ -33,6 +34,14 @@ rel="noopener noreferrer sponsored"
 className="supply-link"
 >
 Amazonで見る →
+</a>
+<a
+href={yahooShoppingSearchUrl(product.yahooKeyword ?? product.mercariKeyword)}
+target="_blank"
+rel="noopener noreferrer sponsored"
+className="supply-link"
+>
+Yahoo!ショッピングで見る →
 </a>
 </div>
 );

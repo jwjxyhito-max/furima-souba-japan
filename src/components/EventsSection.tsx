@@ -5,6 +5,7 @@ import {
   PLATFORM_LABELS,
   daysUntilStart,
   eventStatus,
+  eventUrlOf,
   formatEventDate,
   visibleEvents,
   type SaleEvent,
@@ -36,9 +37,9 @@ export default function EventsSection() {
           return (
             <a
               key={ev.id}
-              href={ev.url}
+              href={eventUrlOf(ev)}
               target="_blank"
-              rel="noopener noreferrer"
+              rel={ev.platform === "yahoo" ? "noopener noreferrer sponsored" : "noopener noreferrer"}
               className="event-card"
             >
               <div className="event-head">
