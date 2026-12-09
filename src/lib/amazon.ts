@@ -205,6 +205,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "5年保存水 2L 6本",
     url: "https://link.amazon/B0aX1c0ne",
   },
+  {
+    name: "サントリー 天然水 ラベルレス 2L×9本（南アルプス）",
+    description:
+      "ミネラルウォーターの定番、サントリー天然水のラベルレスケース販売。ラベルがない分ゴミ捨てが楽で、普段の飲み水にも備蓄のローリングストックにも回せます。",
+    category: "daily",
+    mercariKeyword: "サントリー 天然水 2L 9本",
+    asin: "B09G9YRX1P",
+  },
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
@@ -229,6 +237,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ゆびさきと恋々 15巻",
     url: "https://link.amazon/B04OQe7Ju",
+  },
+  {
+    name: "ONE PIECE (116)（ジャンプコミックス）",
+    description:
+      "2026年12月4日発売の最新刊。巻タイトルは「世界の王」で、イム様がエルバフに降臨する注目の巻です。初版で揃える方はお早めに。",
+    category: "manga",
+    mercariKeyword: "ONE PIECE 116巻",
+    asin: "4088852346",
   },
   // ---- 家電・時計・高単価 ----
   {
@@ -334,6 +350,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "α7C II ILCE-7CM2",
     asin: "B0CGW8Q4JM",
+  },
+  {
+    name: "シャープ 加湿空気清浄機 KC-T50-W（プラズマクラスター7000）",
+    description:
+      "空気清浄23畳・加湿14畳まで対応のプラズマクラスター7000搭載モデル。価格.comの加湿空気清浄機売れ筋でも上位の定番で、冬の乾燥対策と空気清浄を1台で済ませたい方に。",
+    category: "premium",
+    mercariKeyword: "シャープ 加湿空気清浄機 KC-T50",
+    asin: "B0DP2KSZDK",
   },
 ];
 
