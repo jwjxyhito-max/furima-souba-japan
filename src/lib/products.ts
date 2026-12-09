@@ -21,7 +21,28 @@ export type Product = {
   status: ProductStatus;
   /** Amazonの同一商品が確認できた場合のみ設定する。設定がある商品だけ「Amazonで新品価格をチェック」ボタンを表示する */
   amazonAsin?: string;
+  /**
+   * 商品ページ型（2026-12-09〜の新形式）: 設定がある場合、リンクは個別出品ではなく
+   * メルカリの「販売中のみ」検索（アンバサダー付き）になり、価格表示は相場データになる。
+   */
+  mercariKeyword?: string;
+  /** 成約レンジの下限・上限（商品ページ型で表示） */
+  marketLow?: number;
+  marketHigh?: number;
 };
+
+/** 商品ページ型かどうか */
+export function isMarketPage(product: Product): boolean {
+  return Boolean(product.mercariKeyword);
+}
+
+const MERCARI_AFID = "8894724555";
+
+/** メルカリ「販売中のみ」検索のアンバサダーリンク */
+export function mercariSearchUrl(product: Product): string {
+  const keyword = encodeURIComponent(product.mercariKeyword ?? product.title);
+  return `https://jp.mercari.com/search?keyword=${keyword}&status=on_sale&afid=${MERCARI_AFID}`;
+}
 
 export const CATEGORIES = [
   { slug: "manga", label: "漫画", color: "#7c4dff" },

@@ -4,6 +4,7 @@ import {
   categoryLabel,
   discountRate,
   formatPrice,
+  isMarketPage,
   type Product,
 } from "@/lib/products";
 
@@ -11,6 +12,7 @@ export default function ProductCard({ product }: { product: Product }) {
   const rate = discountRate(product);
   const sold = product.status === "sold";
   const diff = product.marketMedian - product.price;
+  const market = isMarketPage(product);
 
   return (
     <Link
@@ -26,7 +28,9 @@ export default function ProductCard({ product }: { product: Product }) {
           className="card-image"
           loading="lazy"
         />
-        {sold ? (
+        {market ? (
+          <span className="badge badge-fair">相場データ</span>
+        ) : sold ? (
           <span className="badge badge-sold">成約済み</span>
         ) : rate >= 10 ? (
           <span className="badge badge-hot">相場より{rate}%安い</span>
@@ -39,15 +43,27 @@ export default function ProductCard({ product }: { product: Product }) {
       <div className="card-body">
         <span className="card-category">{categoryLabel(product.category)}</span>
         <h3 className="card-title">{product.title}</h3>
-        <div className="card-price-row">
-          <p className="card-price">{formatPrice(product.price)}</p>
-          <p className="card-median">
-            成約相場の中央値 {formatPrice(product.marketMedian)}
-          </p>
-          {!sold && diff > 0 && (
-            <p className="card-diff">相場より{formatPrice(diff)}お得</p>
-          )}
-        </div>
+        {market ? (
+          <div className="card-price-row">
+            <p className="card-price">
+              {product.marketLow ? formatPrice(product.marketLow) : "—"}〜
+              {product.marketHigh ? formatPrice(product.marketHigh) : "—"}
+            </p>
+            <p className="card-median">
+              成約の中心価格 {formatPrice(product.marketMedian)}
+            </p>
+          </div>
+        ) : (
+          <div className="card-price-row">
+            <p className="card-price">{formatPrice(product.price)}</p>
+            <p className="card-median">
+              成約相場の中央値 {formatPrice(product.marketMedian)}
+            </p>
+            {!sold && diff > 0 && (
+              <p className="card-diff">相場より{formatPrice(diff)}お得</p>
+            )}
+          </div>
+        )}
       </div>
     </Link>
   );

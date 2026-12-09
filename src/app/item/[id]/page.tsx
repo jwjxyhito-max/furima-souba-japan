@@ -8,6 +8,8 @@ import {
   discountRate,
   formatPrice,
   getProduct,
+  isMarketPage,
+  mercariSearchUrl,
   products,
 } from "@/lib/products";
 
@@ -23,6 +25,12 @@ export async function generateMetadata({
   const { id } = await params;
   const product = getProduct(id);
   if (!product) return {};
+  if (isMarketPage(product)) {
+    return {
+      title: `${product.title}｜フリマ相場ジャパン`,
+      description: `${product.title}の成約相場（中心 ${formatPrice(product.marketMedian)}）と、メルカリで販売中の出品一覧へのリンクです。`,
+    };
+  }
   return {
     title: `${product.title}｜フリマ相場ジャパン`,
     description: `${product.title}の出品価格 ${formatPrice(product.price)} と成約相場（中央値 ${formatPrice(product.marketMedian)}）の比較です。`,
@@ -40,6 +48,7 @@ export default async function ItemPage({
 
   const rate = discountRate(product);
   const sold = product.status === "sold";
+  const market = isMarketPage(product);
 
   return (
     <article className="item">
@@ -65,31 +74,50 @@ export default async function ItemPage({
         ))}
       </div>
 
-      <div className="item-price-box">
-        <div>
-          <p className="price-label">{sold ? "成約価格" : "出品価格"}</p>
-          <p className="item-price">{formatPrice(product.price)}</p>
+      {market ? (
+        <div className="item-price-box">
+          <div>
+            <p className="price-label">成約の中心価格</p>
+            <p className="item-price">{formatPrice(product.marketMedian)}</p>
+          </div>
+          <div>
+            <p className="price-label">成約レンジ</p>
+            <p className="item-median">
+              {product.marketLow ? formatPrice(product.marketLow) : "—"}〜
+              {product.marketHigh ? formatPrice(product.marketHigh) : "—"}
+            </p>
+          </div>
+          <div>
+            <span className="badge badge-fair badge-large">相場データ</span>
+          </div>
         </div>
-        <div>
-          <p className="price-label">成約相場の中央値</p>
-          <p className="item-median">{formatPrice(product.marketMedian)}</p>
+      ) : (
+        <div className="item-price-box">
+          <div>
+            <p className="price-label">{sold ? "成約価格" : "出品価格"}</p>
+            <p className="item-price">{formatPrice(product.price)}</p>
+          </div>
+          <div>
+            <p className="price-label">成約相場の中央値</p>
+            <p className="item-median">{formatPrice(product.marketMedian)}</p>
+          </div>
+          <div>
+            {sold ? (
+              <span className="badge badge-sold badge-large">成約済み</span>
+            ) : rate >= 10 ? (
+              <span className="badge badge-hot badge-large">
+                相場より{rate}%安い
+              </span>
+            ) : rate >= 3 ? (
+              <span className="badge badge-deal badge-large">
+                相場より{rate}%安い
+              </span>
+            ) : (
+              <span className="badge badge-fair badge-large">相場水準</span>
+            )}
+          </div>
         </div>
-        <div>
-          {sold ? (
-            <span className="badge badge-sold badge-large">成約済み</span>
-          ) : rate >= 10 ? (
-            <span className="badge badge-hot badge-large">
-              相場より{rate}%安い
-            </span>
-          ) : rate >= 3 ? (
-            <span className="badge badge-deal badge-large">
-              相場より{rate}%安い
-            </span>
-          ) : (
-            <span className="badge badge-fair badge-large">相場水準</span>
-          )}
-        </div>
-      </div>
+      )}
 
       {product.amazonAsin && <AmazonPriceButton asin={product.amazonAsin} />}
 
@@ -104,6 +132,16 @@ export default async function ItemPage({
 
       <section className="item-links">
         <h2>この商品を見る</h2>
+        {market && (
+          <a
+            href={mercariSearchUrl(product)}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="buy-button"
+          >
+            メルカリで販売中を見る →
+          </a>
+        )}
         {product.links.map((link) => (
           <a
             key={link.url}
