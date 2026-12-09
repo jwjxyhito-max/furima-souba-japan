@@ -27,14 +27,16 @@ className="mercari-link"
 >
 メルカリで探す →
 </a>
+{amazonLinkOf(product) && (
 <a
-href={amazonLinkOf(product)}
+href={amazonLinkOf(product) ?? undefined}
 target="_blank"
 rel="noopener noreferrer sponsored"
 className="supply-link"
 >
 Amazonで見る →
 </a>
+)}
 <a
 href={yahooShoppingSearchUrl(product.yahooKeyword ?? product.mercariKeyword)}
 target="_blank"
