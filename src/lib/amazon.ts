@@ -41,6 +41,61 @@ export function yahooShoppingSearchUrl(keyword: string): string {
   );
 }
 
+export type PartnerShop = {
+  name: string;
+  /** ひとこと紹介 */
+  blurb: string;
+  /** VC経由リンク（MyLink全文。pidは ~/workspace/market-navi/vc-links-2026-12-09.md が正） */
+  url: string;
+};
+
+/**
+ * 提携済みの中古ショップ・買取・モール（2026-12-09 ValueCommerceで提携）。
+ * /osusume の「中古で探す・売る選択肢」コーナーに表示する。
+ */
+export const PARTNER_SHOPS: PartnerShop[] = [
+  {
+    name: "セカンドストリート",
+    blurb: "衣料・ブランド・ホビーの総合リユース。中古の相場チェックと購入の両方に。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770758&vc_url=https%3A%2F%2Fwww.2ndstreet.jp%2F",
+  },
+  {
+    name: "ゲオオンラインストア",
+    blurb: "中古ゲーム・スマホ・家電の販売。ゲームの相場比較先として定番。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770760&vc_url=https%3A%2F%2Fec.geo-online.co.jp%2F",
+  },
+  {
+    name: "ネットオフ",
+    blurb: "中古本・コミック・CD・DVD・ゲームの通販。漫画の相場比較に。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770770&vc_url=https%3A%2F%2Fwww.netoff.co.jp%2F",
+  },
+  {
+    name: "ジャンクワールド",
+    blurb: "中古パソコン専門店。購入額の11%が成果報酬になる高還元ショップ。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770765",
+  },
+  {
+    name: "METALBOX",
+    blurb: "フィギュア・ホビーの通販。ホビー系の相場チェックに。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770769&vc_url=https%3A%2F%2Fwww.metal-box.jp%2F",
+  },
+  {
+    name: "Qoo10",
+    blurb: "eBay系の総合モール。新品の価格比較先として。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770767&vc_url=https%3A%2F%2Fwww.qoo10.jp%2F",
+  },
+  {
+    name: "もったいない本舗（買取）",
+    blurb: "本・CD・DVD・ゲームの宅配買取。売るときの選択肢に。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770766&vc_url=http%3A%2F%2Fwww.mottainaihonpo.com%2F",
+  },
+  {
+    name: "LYPプレミアム",
+    blurb: "Yahoo!ショッピング・ヤフオクの特典が付くLINEヤフーの有料会員。登録で成果報酬あり。",
+    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770768",
+  },
+];
+
 export type AmazonCategorySlug = "collector" | "daily" | "manga" | "premium";
 
 export type AmazonCategory = {

@@ -4,6 +4,7 @@ import PrNotice from "@/components/PrNotice";
 import {
 AMAZON_CATEGORIES,
 AMAZON_PRODUCTS,
+PARTNER_SHOPS,
 PR_BADGE,
 amazonProductsByCategory,
 } from "@/lib/amazon";
@@ -41,6 +42,29 @@ return (
 </section>
 );
 })}
+
+<section>
+<h2 className="section-title">{PR_BADGE}中古で探す・売る選択肢</h2>
+<p className="supplies-lead">
+フリマ以外の中古ショップや買取も、相場を見るときの大事な比較先です。提携しているショップをまとめました。
+</p>
+<div className="supplies-grid">
+{PARTNER_SHOPS.map((shop) => (
+<div key={shop.name} className="supply-card">
+<h3 className="supply-name">{shop.name}</h3>
+<p className="supply-desc">{shop.blurb}</p>
+<a
+href={shop.url}
+target="_blank"
+rel="noopener noreferrer sponsored"
+className="supply-link"
+>
+{shop.name}で見る →
+</a>
+</div>
+))}
+</div>
+</section>
 
 <p className="supplies-lead">
 ※本ページのリンクはアフィリエイトリンクです。価格・在庫は変動するため、リンク先でご確認ください。
