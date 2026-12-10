@@ -197,6 +197,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "コミック忍者 ブックカバー B6",
     url: "https://link.amazon/B041jSPWx",
   },
+  {
+    name: "LIUDU カードファイル 9ポケット 360枚収納 ブラック",
+    description:
+      "9ポケットで最大360枚を収納できるカードバインダー。PP素材の表紙と落下防止の弾性バンド付きで、集めたトレカの整理・保管の定番です。",
+    category: "collector",
+    mercariKeyword: "カードファイル 9ポケット 360枚",
+    asin: "B097PP98DG",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -285,6 +293,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "サントリー 天然水 2L 9本",
     asin: "B09G9YRX1P",
+  },
+  {
+    name: "アタックZERO ドラム式専用 詰め替え 2100g",
+    description:
+      "ドラム式専用の濃縮液体洗剤の大容量詰め替え。生乾き臭や洗剤残りを抑える洗浄力で、まとめ買い需要の高い洗濯洗剤の定番です。",
+    category: "daily",
+    mercariKeyword: "アタックZERO ドラム式 詰め替え",
+    asin: "B0CWLBNBQQ",
   },
   // ---- 新刊コミック ----
   {
@@ -431,6 +447,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "シャープ 加湿空気清浄機 KC-T50",
     asin: "B0DP2KSZDK",
+  },
+  {
+    name: "象印マホービン 炊飯器 5.5合 極め炊き NW-VE10-BA",
+    description:
+      "豪熱沸とうIHで芯までふっくら炊き上げる、5.5合炊きのIH炊飯ジャー。Amazonの炊飯器売れ筋でも上位に入る定番で、30時間までおいしく保温できます。",
+    category: "premium",
+    mercariKeyword: "象印 炊飯器 NW-VE10",
+    asin: "B0C9T4Z4WC",
   },
 ];
 
