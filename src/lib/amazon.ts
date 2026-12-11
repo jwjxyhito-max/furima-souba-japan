@@ -205,6 +205,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "カードファイル 9ポケット 360枚",
     asin: "B097PP98DG",
   },
+  {
+    name: "Ultra Pro トップローダー＆カードスリーブ バンドル 200ct",
+    description:
+      "3×4インチのトップローダーとカードスリーブが各200枚入った、コレクター定番ブランドUltra Proのセット（型番83665）。貴重なカードの保管・発送時の保護にまとめて揃えられます。",
+    category: "collector",
+    mercariKeyword: "Ultra Pro トップローダー 200",
+    asin: "B08B9LWQ36",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -301,6 +309,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "アタックZERO ドラム式 詰め替え",
     asin: "B0CWLBNBQQ",
+  },
+  {
+    name: "ボールド ジェルボール 4in1 プレミアムブロッサム 詰め替え 110個",
+    description:
+      "1粒入れるだけで洗浄・柔軟・消臭・香り付けまで済むジェルボール洗剤の大容量110個入り。詰め替えのまとめ買い需要が高い、P&Gの定番です。",
+    category: "daily",
+    mercariKeyword: "ボールド ジェルボール 110個",
+    asin: "B0DC6BRP13",
   },
   // ---- 新刊コミック ----
   {
@@ -455,6 +471,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "象印 炊飯器 NW-VE10",
     asin: "B0C9T4Z4WC",
+  },
+  {
+    name: "ソニー ワイヤレスヘッドホン WH-1000XM5 ブラック",
+    description:
+      "ノイズキャンセリング性能で長くトップクラスを走るソニーのフラッグシップ。最大30時間再生・マルチポイント対応で、価格.comのヘッドホン売れ筋でも上位の定番です。後継機が出た分、フリマ相場との見比べがいがある1台です。",
+    category: "premium",
+    mercariKeyword: "WH-1000XM5 ブラック",
+    asin: "B09Z2QYYD1",
   },
 ];
 
