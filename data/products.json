@@ -956,5 +956,90 @@
     "sellerNote": "Nikeのスニーカー「Air Force 1 '07」。メルカリの成約は30件超観測でき、代表的な成約帯は¥5,500〜¥16,000、中心は¥12,000前後です。新品未使用品は¥13,000前後に密集し、中古品は下振れします。カラー・サイズ・使用感で価格差が大きいモデルです。",
     "status": "active",
     "title": "Nike Air Force 1 '07 スニーカー"
+  },
+  {
+    "category": "tcg",
+    "id": "battle-partners-box",
+    "images": [
+      "/images/battle-partners-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-12",
+    "marketHigh": 13000,
+    "marketLow": 9000,
+    "marketMedian": 11000,
+    "mercariKeyword": "バトルパートナーズ BOX",
+    "price": 11000,
+    "sellerNote": "ポケモンカードゲーム 拡張パック「バトルパートナーズ」未開封1BOX。メルカリの同等品（単品1BOX）の成約は30件超観測でき、代表的な成約帯は¥9,000〜¥13,000、中心は¥11,000前後と回転の実績が大きい商品です。プロモ付きやシュリンクの有無で価格が動くため、購入時は内容と状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム バトルパートナーズ 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "hero-academia-1-42-set",
+    "images": [
+      "/images/hero-academia-1-42-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-12",
+    "marketHigh": 12000,
+    "marketLow": 8650,
+    "marketMedian": 9500,
+    "mercariKeyword": "僕のヒーローアカデミア 1-42巻 全巻セット",
+    "price": 9500,
+    "sellerNote": "『僕のヒーローアカデミア』1〜42巻 全巻セット（堀越耕平）。メルカリの同等品（通常セット）の成約は20件超観測でき、代表的な成約帯は¥8,650〜¥12,000、中心は¥9,500前後です。全巻初版・帯付きや新品シュリンク付きは上振れするため、購入時は初版の冊数や帯の有無の確認が必要です。",
+    "status": "active",
+    "title": "僕のヒーローアカデミア 1〜42巻 全巻セット 堀越耕平"
+  },
+  {
+    "category": "game",
+    "id": "pokemon-scarlet-switch",
+    "images": [
+      "/images/pokemon-scarlet-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-12",
+    "marketHigh": 5580,
+    "marketLow": 3100,
+    "marketMedian": 3800,
+    "mercariKeyword": "ポケモン スカーレット Switch",
+    "price": 3800,
+    "sellerNote": "Nintendo Switch『ポケットモンスター スカーレット』通常版ソフト。メルカリの同等品（ソフト単品）の成約は30件超観測でき、成約帯は¥3,100〜¥5,580、中心は¥3,800前後に密集しています。ゼロの秘宝同梱版やダブルパックとは価格帯が異なるため、購入時は版とケースの有無の確認が必要です。",
+    "status": "active",
+    "title": "ポケットモンスター スカーレット Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "mg-gundam-barbatos",
+    "images": [
+      "/images/mg-gundam-barbatos-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-12",
+    "marketHigh": 8480,
+    "marketLow": 6300,
+    "marketMedian": 6800,
+    "mercariKeyword": "MG ガンダムバルバトス",
+    "price": 6800,
+    "sellerNote": "バンダイ MG 1/100 ASW-G-08 ガンダムバルバトス（ガンプラ、通常版・未組立）。メルカリの同等品の成約は20件超観測でき、成約帯は¥6,300〜¥8,480、中心は¥6,800前後です。拡張パーツセット同梱品や限定カラー版とは価格が異なるため、購入時は内容物の確認が必要です。",
+    "status": "active",
+    "title": "MG 1/100 ASW-G-08 ガンダムバルバトス ガンプラ"
+  },
+  {
+    "category": "fashion",
+    "id": "new-balance-550",
+    "images": [
+      "/images/new-balance-550-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-12",
+    "marketHigh": 7600,
+    "marketLow": 2980,
+    "marketMedian": 5000,
+    "mercariKeyword": "ニューバランス 550",
+    "price": 5000,
+    "sellerNote": "New Balanceのスニーカー「550（BB550系）」。メルカリの成約は30件超観測でき、代表的な成約帯は¥2,980〜¥7,600、中心は¥5,000前後です。カラー・サイズ・使用感で価格差が大きいモデルです。",
+    "status": "active",
+    "title": "New Balance 550 スニーカー"
   }
 ]
