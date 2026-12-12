@@ -213,6 +213,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "Ultra Pro トップローダー 200",
     asin: "B08B9LWQ36",
   },
+  {
+    name: "Ultra Pro 9ポケット シルバーシリーズ ページプロテクター 100枚",
+    description:
+      "3リングバインダーに入れて使う9ポケットのリフィルページ100枚入り。無酸・非PVCのアーカイブセーフ素材で、集めたトレカをページ単位で整理・保管する定番です。",
+    category: "collector",
+    mercariKeyword: "Ultra Pro 9ポケット ページ 100枚",
+    asin: "B07M93F5RP",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -317,6 +325,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "ボールド ジェルボール 110個",
     asin: "B0DC6BRP13",
+  },
+  {
+    name: "アリエール ジェルボール4D 詰め替え 99個",
+    description:
+      "計量いらずで1粒入れるだけのジェルボール洗剤の大容量99個入り詰め替え。炭酸機能でハジける洗浄力が売りの、まとめ買い需要が高いP&Gの定番です。",
+    category: "daily",
+    mercariKeyword: "アリエール ジェルボール 99個",
+    asin: "B0B77846LX",
   },
   // ---- 新刊コミック ----
   {
@@ -479,6 +495,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "WH-1000XM5 ブラック",
     asin: "B09Z2QYYD1",
+  },
+  {
+    name: "ダイソン Dyson V12 Detect Slim Absolute",
+    description:
+      "LEDライトで見えないホコリを浮かび上がらせる、ダイソン最軽量クラスのコードレス掃除機。最長60分運転・液晶ディスプレイ付きで、年末の大掃除の買い替え候補としてフリマ相場も動きやすい1台です。",
+    category: "premium",
+    mercariKeyword: "Dyson V12 Detect Slim Absolute",
+    asin: "B0HJVKRSRY",
   },
 ];
 
