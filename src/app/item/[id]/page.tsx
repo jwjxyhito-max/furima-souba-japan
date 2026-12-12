@@ -25,15 +25,31 @@ export async function generateMetadata({
   const { id } = await params;
   const product = getProduct(id);
   if (!product) return {};
-  if (isMarketPage(product)) {
-    return {
-      title: `${product.title}｜フリマ相場ジャパン`,
-      description: `${product.title}の成約相場（中心 ${formatPrice(product.marketMedian)}）と、メルカリで販売中の出品一覧へのリンクです。`,
-    };
-  }
+  const title = `${product.title}｜フリマ相場ジャパン`;
+  const description = isMarketPage(product)
+    ? `${product.title}の成約相場（中心 ${formatPrice(product.marketMedian)}）と、メルカリで販売中の出品一覧へのリンクです。`
+    : `${product.title}の出品価格 ${formatPrice(product.price)} と成約相場（中央値 ${formatPrice(product.marketMedian)}）の比較です。`;
+  const path = `/item/${product.id}`;
+  const image = product.images?.[0];
   return {
-    title: `${product.title}｜フリマ相場ジャパン`,
-    description: `${product.title}の出品価格 ${formatPrice(product.price)} と成約相場（中央値 ${formatPrice(product.marketMedian)}）の比較です。`,
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title,
+      description,
+      type: "website",
+      url: path,
+      siteName: "フリマ相場ジャパン",
+      locale: "ja_JP",
+      ...(image ? { images: [{ url: image, alt: title }] } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      ...(image ? { images: [image] } : {}),
+    },
   };
 }
 

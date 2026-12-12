@@ -3,13 +3,46 @@ import Link from "next/link";
 import AccessCounter from "@/components/AccessCounter";
 import "./globals.css";
 
+const SITE_URL = "https://souba.jakusha-no-tatakai.com";
+const SITE_TITLE = "フリマ相場ジャパン｜実際に売れている商品と実売相場データ";
+const SITE_DESCRIPTION =
+  "メルカリをはじめとするフリマで実際に売れている商品を、実売相場（成約価格）つきで毎日ピックアップして紹介するサイトです。";
+const OG_IMAGE = `${SITE_URL}/images/op-premium-29th-1.jpg`;
+
 export const metadata: Metadata = {
-  title: "フリマ相場ジャパン｜実際に売れている商品と実売相場データ",
-  description:
-    "メルカリをはじめとするフリマで実際に売れている商品を、実売相場（成約価格）つきで毎日ピックアップして紹介するサイトです。",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    type: "website",
+    url: "/",
+    siteName: "フリマ相場ジャパン",
+    locale: "ja_JP",
+    images: [{ url: OG_IMAGE, alt: SITE_TITLE }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE],
+  },
   verification: {
     google: "UT30JvepKL01871xksx4HxShdIaoq6dupmbJ-iAf2DA",
   },
+};
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "フリマ相場ジャパン",
+  url: `${SITE_URL}/`,
+  description: SITE_DESCRIPTION,
+  inLanguage: "ja",
 };
 
 const RELATED_SITES = [
@@ -48,6 +81,10 @@ export default function RootLayout({
   return (
     <html lang="ja">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        />
         <header className="site-header">
           <div className="container header-inner">
             <Link href="/" className="logo">

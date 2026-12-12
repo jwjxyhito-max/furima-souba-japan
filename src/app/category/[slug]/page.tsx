@@ -19,9 +19,33 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const label = categoryLabel(slug);
+  const title = `${label}の相場・売れている商品｜フリマ相場ジャパン`;
+  const description = `${label}カテゴリーのフリマ実売相場と、実際に売れている商品のピックアップです。`;
+  const path = `/category/${slug}`;
   return {
-    title: `${label}の相場・売れている商品｜フリマ相場ジャパン`,
-    description: `${label}カテゴリーのフリマ実売相場と、実際に売れている商品のピックアップです。`,
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title,
+      description,
+      type: "website",
+      url: path,
+      siteName: "フリマ相場ジャパン",
+      locale: "ja_JP",
+      images: [
+        {
+          url: "https://souba.jakusha-no-tatakai.com/images/op-premium-29th-1.jpg",
+          alt: "フリマ相場ジャパン",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["https://souba.jakusha-no-tatakai.com/images/op-premium-29th-1.jpg"],
+    },
   };
 }
 

@@ -13,6 +13,29 @@ export const metadata: Metadata = {
 title: "おすすめ商品｜フリマ相場ジャパン",
 description:
 "コレクター用品・日用品・新刊コミックなど、運営者が選んだおすすめ商品のコレクションです。価格はリンク先（Amazon・メルカリ・Yahoo!ショッピング）でご確認ください。",
+alternates: { canonical: "/osusume" },
+openGraph: {
+title: "おすすめ商品｜フリマ相場ジャパン",
+description:
+"コレクター用品・日用品・新刊コミックなど、運営者が選んだおすすめ商品のコレクションです。価格はリンク先（Amazon・メルカリ・Yahoo!ショッピング）でご確認ください。",
+type: "website",
+url: "/osusume",
+siteName: "フリマ相場ジャパン",
+locale: "ja_JP",
+images: [
+{
+url: "https://souba.jakusha-no-tatakai.com/images/op-premium-29th-1.jpg",
+alt: "フリマ相場ジャパン",
+},
+],
+},
+twitter: {
+card: "summary_large_image",
+title: "おすすめ商品｜フリマ相場ジャパン",
+description:
+"コレクター用品・日用品・新刊コミックなど、運営者が選んだおすすめ商品のコレクションです。価格はリンク先（Amazon・メルカリ・Yahoo!ショッピング）でご確認ください。",
+images: ["https://souba.jakusha-no-tatakai.com/images/op-premium-29th-1.jpg"],
+},
 };
 
 export default function OsusumePage() {
