@@ -1,6 +1,5 @@
 import Link from "next/link";
 import EventsSection from "@/components/EventsSection";
-import PartnerShops from "@/components/PartnerShops";
 import PrNotice from "@/components/PrNotice";
 import ProductCard from "@/components/ProductCard";
 import RankingList from "@/components/RankingList";
@@ -40,7 +39,17 @@ export default function HomePage() {
 
       <EventsSection />
 
-      <PartnerShops />
+      <section>
+        <h2 className="section-title">【PR】買取・中古ショップまとめ</h2>
+        <p className="supplies-lead">
+          セカンドストリート／ゲオオンラインストア／ネットオフなど、提携中古ショップ・買取8件は「おすすめ商品」ページにまとめました。
+        </p>
+        <div className="osusume-cta">
+          <Link href="/osusume#partner-shops" className="osusume-button">
+            買取・中古ショップまとめを見る →
+          </Link>
+        </div>
+      </section>
 
       <section>
         <h2 className="section-title">カテゴリーから探す</h2>

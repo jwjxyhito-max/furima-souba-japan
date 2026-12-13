@@ -66,7 +66,7 @@ return (
 );
 })}
 
-<section>
+<section id="partner-shops">
 <h2 className="section-title">{PR_BADGE}中古で探す・売る選択肢</h2>
 <p className="supplies-lead">
 フリマ以外の中古ショップや買取も、相場を見るときの大事な比較先です。提携しているショップをまとめました。
