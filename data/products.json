@@ -716,7 +716,7 @@
     "marketMedian": 5650,
     "price": 5500,
     "sellerNote": "CASIO G-SHOCK DW-5600BB-1JF ブラック。型番が明記され外箱の写真もあります（外箱に破れあり）。メルカリの同型番成約16件は¥4,000〜¥9,000で中央値は¥5,650、出品価格¥5,500は中央値をやや下回ります。出品者は評価371件・本人確認済み、出品から13時間の新着です（発送は2〜3日）。",
-    "status": "active",
+    "status": "sold",
     "title": "CASIO G-SHOCK DW-5600BB-1JF ブラック"
   },
   {
@@ -1041,5 +1041,90 @@
     "sellerNote": "New Balanceのスニーカー「550（BB550系）」。メルカリの成約は30件超観測でき、代表的な成約帯は¥2,980〜¥7,600、中心は¥5,000前後です。カラー・サイズ・使用感で価格差が大きいモデルです。",
     "status": "active",
     "title": "New Balance 550 スニーカー"
+  },
+  {
+    "category": "tcg",
+    "id": "heat-wave-arena-box",
+    "images": [
+      "/images/heat-wave-arena-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-13",
+    "marketHigh": 22500,
+    "marketLow": 16000,
+    "marketMedian": 20000,
+    "mercariKeyword": "熱風のアリーナ BOX",
+    "price": 20000,
+    "sellerNote": "ポケモンカードゲーム 強化拡張パック「熱風のアリーナ」未開封1BOX。メルカリの同等品（単品1BOX）の成約は20件超観測でき、代表的な成約帯は¥16,000〜¥22,500、中心は¥20,000前後と回転の実績が大きい商品です。シュリンクの有無やプロモ付きかどうかで価格が動くため、購入時は内容と状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム 熱風のアリーナ 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "tokyo-revengers-1-31-set",
+    "images": [
+      "/images/tokyo-revengers-1-31-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-13",
+    "marketHigh": 6500,
+    "marketLow": 4000,
+    "marketMedian": 5000,
+    "mercariKeyword": "東京リベンジャーズ 全31巻 全巻セット",
+    "price": 5000,
+    "sellerNote": "『東京リベンジャーズ』1〜31巻 全巻セット（和久井健）。メルカリの同等品（通常セット）の成約は30件超観測でき、代表的な成約帯は¥4,000〜¥6,500、中心は¥5,000前後です。新品シュリンク付きや全巻初版・帯付きの完備品は上振れするため、購入時は状態の確認が必要です。",
+    "status": "active",
+    "title": "東京リベンジャーズ 1〜31巻 全巻セット 和久井健"
+  },
+  {
+    "category": "game",
+    "id": "pokemon-violet-switch",
+    "images": [
+      "/images/pokemon-violet-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-13",
+    "marketHigh": 4500,
+    "marketLow": 3499,
+    "marketMedian": 4000,
+    "mercariKeyword": "ポケモン バイオレット Switch",
+    "price": 4000,
+    "sellerNote": "Nintendo Switch『ポケットモンスター バイオレット』通常版ソフト。メルカリの同等品（ソフト単品）の成約は30件超観測でき、成約帯は¥3,499〜¥4,500、中心は¥4,000前後に密集しています。ゼロの秘宝同梱版やダブルパックとは価格帯が異なるため、購入時は版とケースの有無の確認が必要です。",
+    "status": "active",
+    "title": "ポケットモンスター バイオレット Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-rx93-nu-gundam",
+    "images": [
+      "/images/rg-rx93-nu-gundam-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-13",
+    "marketHigh": 7000,
+    "marketLow": 4896,
+    "marketMedian": 5400,
+    "mercariKeyword": "RG νガンダム",
+    "price": 5400,
+    "sellerNote": "バンダイ RG 1/144 RX-93 νガンダム（ガンプラ、通常版）。メルカリの同等品の成約は20件超観測でき、成約帯は¥4,896〜¥7,000、中心は¥5,400前後です。HWS装備型やダブル・フィン・ファンネル装備型、限定クリアカラー版とは価格が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "RG 1/144 RX-93 νガンダム ガンプラ"
+  },
+  {
+    "category": "fashion",
+    "id": "adidas-samba-og",
+    "images": [
+      "/images/adidas-samba-og-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-13",
+    "marketHigh": 11000,
+    "marketLow": 4200,
+    "marketMedian": 8000,
+    "mercariKeyword": "adidas サンバ OG",
+    "price": 8000,
+    "sellerNote": "adidasのスニーカー「Samba OG」。メルカリの成約は30件超観測でき、代表的な成約帯は¥4,200〜¥11,000、中心は¥8,000前後です。カラー・サイズ・使用感で価格差が大きいモデルです。ブランド品のため、購入時は出品者情報や商品写真をよく確認してください。",
+    "status": "active",
+    "title": "adidas Samba OG スニーカー"
   }
 ]
