@@ -26,7 +26,7 @@ export default function HomePage() {
           成約相場つきで毎日ピックアップ
         </h1>
         <p>
-          出品価格ではなく「実際に売れた価格（成約相場）」を基準に、直近でコンスタントに売れている商品を選びました。各商品に成約相場の中央値を表示し、相場より安い出品は優先して紹介します。漫画・トレカ・ゲーム・ブランド・家電まで、ジャンル横断で紹介します。
+          出品価格ではなく「実際に売れた価格（成約相場）」を基準に、直近でコンスタントに売れている商品を選びました。各商品に成約相場の中央値を表示し、相場より安い出品は優先して紹介します。漫画・トレカ・ゲーム・家電まで、ジャンル横断で紹介します。
         </p>
       </section>
 
@@ -45,7 +45,7 @@ export default function HomePage() {
       <section>
         <h2 className="section-title">カテゴリーから探す</h2>
         <div className="category-grid">
-          {CATEGORIES.map((cat) => (
+          {CATEGORIES.filter((cat) => countByCategory(cat.slug) > 0).map((cat) => (
             <Link
               key={cat.slug}
               href={`/category/${cat.slug}`}
