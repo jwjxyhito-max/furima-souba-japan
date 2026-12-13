@@ -221,6 +221,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "Ultra Pro 9ポケット ページ 100枚",
     asin: "B07M93F5RP",
   },
+  {
+    name: "エポック社 カードスリーブ レギュラーサイズ ソフト 110枚入",
+    description:
+      "レギュラーサイズ（66×92mm）のカードを1枚ずつ守るソフトスリーブ110枚入り。透明度が高く、ポケカなどの保管・発送時の下地保護の定番です。",
+    category: "collector",
+    mercariKeyword: "エポック カードスリーブ レギュラー",
+    asin: "B00297UAHK",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -333,6 +341,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "アリエール ジェルボール 99個",
     asin: "B0B77846LX",
+  },
+  {
+    name: "キュキュット CLEAR泡スプレー 無香性 つめかえ用 1250ml（デカラクサイズ）",
+    description:
+      "スプレーして流すだけで、ミゾやスキマの脂汚れまでこすらず洗える食器用洗剤の大容量つめかえ1250ml。水筒やタッパーの洗いにくい汚れ用に、まとめ買い需要が高い花王の定番です。",
+    category: "daily",
+    mercariKeyword: "キュキュット CLEAR泡スプレー 詰め替え",
+    asin: "B0BT71QCP3",
   },
   // ---- 新刊コミック ----
   {
@@ -503,6 +519,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "Dyson V12 Detect Slim Absolute",
     asin: "B0HJVKRSRY",
+  },
+  {
+    name: "Anker Soundcore Liberty 4 Pro ミッドナイトブラック",
+    description:
+      "ウルトラノイズキャンセリング3.5とハイレゾ対応の完全ワイヤレスイヤホン（型番A3954）。価格.comでも売れ筋の1万円超モデルで、ケース込み最大40時間再生、フリマ相場との見比べがいがある1台です。",
+    category: "premium",
+    mercariKeyword: "Soundcore Liberty 4 Pro",
+    asin: "B0D7ZLPSJG",
   },
 ];
 
