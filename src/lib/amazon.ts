@@ -229,6 +229,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "エポック カードスリーブ レギュラー",
     asin: "B00297UAHK",
   },
+  {
+    name: "KMC カードバリアー ハイパーマット ブラック",
+    description:
+      "背面エンボス加工でシャッフルしやすく、傷が付きにくいマットスリーブ。対戦で使うデッキの保護に選ばれ続ける、KMCの定番シリーズです。",
+    category: "collector",
+    mercariKeyword: "KMC ハイパーマット ブラック",
+    asin: "B00CJ7415M",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -350,6 +358,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "キュキュット CLEAR泡スプレー 詰め替え",
     asin: "B0BT71QCP3",
   },
+  {
+    name: "ワイドハイター EXパワー 液体 詰め替え用 880ml×3個",
+    description:
+      "洗剤だけでは落ちないニオイの元まで分解する、色柄物にも使える酸素系漂白剤の詰め替え880ml×3個セット。部屋干し臭や蓄積臭対策に、まとめ買い需要が高い花王の定番です。",
+    category: "daily",
+    mercariKeyword: "ワイドハイター EXパワー 詰め替え 880ml",
+    asin: "B08GKLMKWW",
+  },
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
@@ -382,6 +398,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ONE PIECE 116巻",
     asin: "4088852346",
+  },
+  {
+    name: "生徒会にも穴はある！ (14)（KCデラックス）",
+    description:
+      "2026年12月16日発売の最新刊。TVアニメ放送中で累計300万部を突破した人気作です。対象書店ではボイス特典付きイラストカードの配布も。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "生徒会にも穴はある 14巻",
+    asin: "4065462207",
   },
   // ---- 家電・時計・高単価 ----
   {
