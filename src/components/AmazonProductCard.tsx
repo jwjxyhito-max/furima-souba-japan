@@ -17,6 +17,18 @@ product: AmazonProduct;
 }) {
 return (
 <div className="supply-card">
+{product.image && (
+<div className="supply-image-wrap">
+{/* eslint-disable-next-line @next/next/no-img-element */}
+<img
+src={product.image}
+alt={product.name}
+loading="lazy"
+decoding="async"
+className="supply-image"
+/>
+</div>
+)}
 <h3 className="supply-name">{product.name}</h3>
 <p className="supply-desc">{product.description}</p>
 <a

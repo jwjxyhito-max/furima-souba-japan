@@ -145,6 +145,8 @@ export type AmazonProduct = {
   asin?: string;
   /** 短縮リンク等のURL直指定（asinより優先） */
   url?: string;
+  /** 商品画像の正規URL（漫画はhanmoto書影、家電等はメーカー公式画像）。無い商品は文字のみ表示 */
+  image?: string;
 };
 
 /** 商品のアソシエイトリンクURLを返す（Amazonで扱いが無い商品は null） */
@@ -159,6 +161,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   // ---- コレクター用品 ----
   {
     name: "EYESRAIL Boxx Guardian ポケカ用BOXローダー",
+    image: "https://www.eyesrail.com/cdn/shop/products/RS2.jpg?v=1708566139",
     description:
       "未開封BOXをそのまま入れて守る透明ケース。UVカット・国内製造で、大切なBOXの保管とディスプレイに。",
     category: "collector",
@@ -167,6 +170,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "sunista カードの鎧 マグネットローダー 35pt",
+    image: "https://yoroi-tcgsupply.jp/cdn/shop/files/2_9006d4af-296a-4e8d-a7ca-7d64bb2983a8.png?v=1752995404",
     description:
       "公式スリーブを付けたまま収納できるマグネットローダー。UVカット仕様、スタンド付きでそのまま飾れます。",
     category: "collector",
@@ -207,6 +211,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "Ultra Pro トップローダー＆カードスリーブ バンドル 200ct",
+    image: "https://ultrapro.com/cdn/shop/products/83665_AW12120_TL-Sleeves_200ct_side.png?crop=center&height=1200&v=1778057420&width=1200",
     description:
       "3×4インチのトップローダーとカードスリーブが各200枚入った、コレクター定番ブランドUltra Proのセット（型番83665）。貴重なカードの保管・発送時の保護にまとめて揃えられます。",
     category: "collector",
@@ -215,6 +220,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "Ultra Pro 9ポケット シルバーシリーズ ページプロテクター 100枚",
+    image: "https://ultrapro.com/cdn/shop/files/81442.jpg-Edited.png?crop=center&height=1200&v=1795745280&width=1200",
     description:
       "3リングバインダーに入れて使う9ポケットのリフィルページ100枚入り。無酸・非PVCのアーカイブセーフ素材で、集めたトレカをページ単位で整理・保管する定番です。",
     category: "collector",
@@ -240,6 +246,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
+    image: "https://panasonicjp.scene7.com/is/image/panasonicjp/BK-3MCD_4H%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8",
     description:
       "繰り返し使える充電池の定番。リモコンやゲームのコントローラーの入れ替え用に、災害時の備蓄用に、1セットあると安心です。",
     category: "daily",
@@ -248,6 +255,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "ニベア クリーム 大缶 169g",
+    image: "https://www.kao-kirei.com/content/dam/sites/kao/www-kao-kirei-com/jp/ja/item/khg/nivea/25991616/GG01.jpg",
     description:
       "顔・体・手と全身に使える保湿クリームの定番。大容量で家族でシェアでき、乾燥が気になる季節の必需品です。",
     category: "daily",
@@ -256,6 +264,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "バブ たくらみ シトラス&ウッディの香り 20錠入",
+    image: "https://www.kao-kirei.com/content/dam/sites/kao/www-kao-kirei-com/jp/ja/item/khg/bub/25439759/GG01.jpg",
     description:
       "炭酸の泡で温浴効果を高める医薬部外品の入浴剤。寒い日や年末の疲れを、湯船でリセットしたい日に。",
     category: "daily",
@@ -264,6 +273,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "サーモス 真空断熱タンブラー 420ml JDE-420 S",
+    image: "https://www.thermos.jp/info/news_file/file/20160216_jde_product.jpg",
     description:
       "真空断熱で温かい飲み物が冷めにくく、結露もしにくいタンブラー。食洗機対応で、在宅ワークのデスク用に1つあると快適です。",
     category: "daily",
@@ -288,6 +298,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "い・ろ・は・す 2L ×8本（Amazon限定）",
+    image: "https://www.coca-cola.com/content/dam/onexp/jp/ja/brands/ilohas/product_i-lohas_1-v2.png",
     description:
       "Amazon限定のケース販売。普段の飲み水にも、備蓄のローリングストックにも回せます。重い水は通販のまとめ買いが正解です。",
     category: "daily",
@@ -369,6 +380,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
+    image: "https://img.hanmoto.com/bd/img/9784065457184_600.jpg",
     description:
       "2026年12月9日発売の最新刊。初版で揃える方は発売日チェックを。",
     category: "manga",
@@ -377,6 +389,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "薫る花は凛と咲く (25)（少年マガジンKC）",
+    image: "https://img.hanmoto.com/bd/img/9784065461822_600.jpg",
     description:
       "2026年12月9日発売。アニメ化で人気が大きく広がった青春ラブコメの最新刊。対象書店では描き下ろしイラストカード特典も。",
     category: "manga",
@@ -385,6 +398,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "ゆびさきと恋々 (15) 通常版（KCデザート）",
+    image: "https://img.hanmoto.com/bd/img/9784065460627_600.jpg",
     description:
       "2026年12月11日発売の通常版。紙の単行本で揃えている方は発売日に。同日発売の特装版（トラベルPASSノート付き）もあります。",
     category: "manga",
@@ -393,6 +407,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "ONE PIECE (116)（ジャンプコミックス）",
+    image: "https://img.hanmoto.com/bd/img/9784088852348_600.jpg",
     description:
       "2026年12月4日発売の最新刊。巻タイトルは「世界の王」で、イム様がエルバフに降臨する注目の巻です。初版で揃える方はお早めに。",
     category: "manga",
@@ -418,6 +433,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "カシオ G-SHOCK GA-2100-1A1JF",
+    image: "https://www.casio.com/content/dam/casio/product-info/locales/jp/ja/timepiece/product/watch/G/GA/GA2/GA-2100-1A1/assets/GA-2100-1A1.png.transform/main-visual-sp/image.png",
     description:
       "「カシオーク」の愛称で人気の八角形ベゼルモデル。薄型・軽量で普段使いしやすく、フリマでも相場が安定している定番の1本です。",
     category: "premium",
@@ -426,6 +442,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "パナソニック ヘアドライヤー ナノケア EH-NA0J-A（ディープネイビー）",
+    image: "https://panasonic.jp/content/dam/panasonic/jp/ja/hair/products/EH-NA0J/img/EH-NA0J_products_ogimage_2307.jpg",
     description:
       "高浸透ナノイー＆ミネラル搭載のパナソニック最上位ドライヤー。大風量で速く乾き、髪の仕上がりで選ばれ続けるロングセラーです。",
     category: "premium",
@@ -442,6 +459,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "SwitchBot ロボット掃除機 K10+",
+    image: "https://cdn.shopify.com/s/files/1/0522/2458/9999/files/K10__01_V3_2x_2f0f944c-797c-41c6-a850-97751c037217.png?v=1766460243",
     description:
       "直径約25cmの超小型ボディでソファの下にも入れるロボット掃除機。自動ゴミ収集ステーション付きで、ゴミ捨ては約90日に1回で済みます。",
     category: "premium",
@@ -450,6 +468,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "パナソニック 衣類乾燥除湿機 F-YHVX120-W（ハイブリッド方式）",
+    image: "https://panasonicjp.scene7.com/is/image/panasonicjp/F-YHVX120_%E6%A8%99%E6%BA%96%E3%83%95%E3%83%AA?wid=1200&hei=630",
     description:
       "ナノイーX搭載のハイブリッド方式除湿機。部屋干しの衣類をカラッと乾かし、梅雨どきにフリマ相場も動きやすい人気機種です。",
     category: "premium",
@@ -458,6 +477,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "象印 スチーム式加湿器 EE-DC50-WA（4.0L）",
+    image: "https://www.zojirushi.co.jp/syohin/assets/img/life/humidifier/ee-dc/ogp.png",
     description:
       "沸とうさせた清潔な蒸気で加湿するポット型加湿器。フィルター不要でお手入れが楽な、冬の乾燥対策の定番モデルです。",
     category: "premium",
@@ -466,6 +486,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "キヤノン PowerShot SX740 HS ブラック",
+    image: "https://personal.canon.jp/-/media/Project/Canon/CanonJP/Personal/product/compact-digital-camera/powershot/sx740hs/image/powershotsx740hs-750x370.jpg?sc_lang=ja-JP&hash=C6F13459D07BB45DF3B229EF29E35D61",
     description:
       "光学40倍ズームと4K動画に対応した高倍率コンデジ。BCNの月間売れ筋ランキングで首位に立つ人気モデルで、運動会や旅行の望遠撮影に。フリマでも中古相場が安定しています。",
     category: "premium",
@@ -474,6 +495,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "富士フイルム instax mini Evo ブラック",
+    image: "https://asset.fujifilm.com/www/jp/files/2021-11/b6f452c58f26048ea6b6793e3f08c688/thumb_minievo_overview_01_0.jpg",
     description:
       "撮った写真を選んで印刷できるハイブリッドチェキ。スマホプリンターとしても使え、100通りのエフェクトで楽しめる、チェキ売れ筋の定番モデルです。",
     category: "premium",
@@ -482,6 +504,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "KODAK PIXPRO FZ55 ブラック",
+    image: "https://kodakpixpro.com/cameras/friendly-zoom/fz55/images/hero-slider/slide01.png",
     description:
       "約106gの超軽量ボディに光学5倍ズームを搭載した手頃なコンデジ。BCNランキング上位の常連で、初めてのデジカメや持ち歩き用のサブ機に選ばれています。",
     category: "premium",
@@ -490,6 +513,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "パナソニック LUMIX DC-TZ99-K ブラック",
+    image: "https://panasonicjp.scene7.com/is/image/panasonicjp/TZ99_K_slant_on?fmt=png-alpha&wid=1200&hei=630",
     description:
       "LEICAレンズの光学30倍ズームを搭載した旅行向けコンデジ。4K PHOTOや自撮りしやすいチルト液晶つきで、BCNランキングでも上位に入る売れ筋です。",
     category: "premium",
@@ -498,6 +522,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "キヤノン EOS R50 RF-S18-45 IS STM レンズキット ブラック",
+    image: "https://personal.canon.jp/-/media/Project/Canon/CanonJP/Personal/product/camera/eos/r50/image/eosr50.jpg?sc_lang=ja-JP&hash=2D15234FF3EC5AF69F2546D573271C03",
     description:
       "本体約375gの軽量ボディに被写体検出AFを搭載した、ミラーレス入門の定番キット。価格.comの売れ筋でも上位で、初めてのレンズ交換式カメラに選ばれています。",
     category: "premium",
@@ -514,6 +539,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "シャープ 加湿空気清浄機 KC-T50-W（プラズマクラスター7000）",
+    image: "https://jp.sharp/kuusei/products/kct50/images/ogp.jpg",
     description:
       "空気清浄23畳・加湿14畳まで対応のプラズマクラスター7000搭載モデル。価格.comの加湿空気清浄機売れ筋でも上位の定番で、冬の乾燥対策と空気清浄を1台で済ませたい方に。",
     category: "premium",
@@ -522,6 +548,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "象印マホービン 炊飯器 5.5合 極め炊き NW-VE10-BA",
+    image: "https://www.zojirushi.co.jp/syohin/assets/img/rice/ricecooker/nw-ve/ogp.png",
     description:
       "豪熱沸とうIHで芯までふっくら炊き上げる、5.5合炊きのIH炊飯ジャー。Amazonの炊飯器売れ筋でも上位に入る定番で、30時間までおいしく保温できます。",
     category: "premium",
@@ -530,6 +557,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "ソニー ワイヤレスヘッドホン WH-1000XM5 ブラック",
+    image: "https://www.sony.jp/products/picture/WH-1000XM5.jpg",
     description:
       "ノイズキャンセリング性能で長くトップクラスを走るソニーのフラッグシップ。最大30時間再生・マルチポイント対応で、価格.comのヘッドホン売れ筋でも上位の定番です。後継機が出た分、フリマ相場との見比べがいがある1台です。",
     category: "premium",
@@ -546,6 +574,7 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
   },
   {
     name: "Anker Soundcore Liberty 4 Pro ミッドナイトブラック",
+    image: "https://www.ankerjapan.com/cdn/shop/files/A3954-BLACK_1200x1200.jpg?v=1726730609",
     description:
       "ウルトラノイズキャンセリング3.5とハイレゾ対応の完全ワイヤレスイヤホン（型番A3954）。価格.comでも売れ筋の1万円超モデルで、ケース込み最大40時間再生、フリマ相場との見比べがいがある1台です。",
     category: "premium",
