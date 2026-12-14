@@ -1126,5 +1126,90 @@
     "sellerNote": "adidasのスニーカー「Samba OG」。メルカリの成約は30件超観測でき、代表的な成約帯は¥4,200〜¥11,000、中心は¥8,000前後です。カラー・サイズ・使用感で価格差が大きいモデルです。ブランド品のため、購入時は出品者情報や商品写真をよく確認してください。",
     "status": "active",
     "title": "adidas Samba OG スニーカー"
+  },
+  {
+    "category": "tcg",
+    "id": "hengen-no-kamen-box",
+    "images": [
+      "/images/hengen-no-kamen-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-14",
+    "marketHigh": 15500,
+    "marketLow": 11000,
+    "marketMedian": 13000,
+    "mercariKeyword": "変幻の仮面 BOX",
+    "price": 13000,
+    "sellerNote": "ポケモンカードゲームの拡張パック「変幻の仮面」の未開封1BOX。メルカリの成約は30件超観測でき、1BOXの成約帯は¥11,000〜¥15,500、中心は¥13,000前後です。シュリンクの有無で価格が動く商品です。",
+    "status": "active",
+    "title": "ポケモンカードゲーム 変幻の仮面 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "jujutsu-kaisen-0-30-set",
+    "images": [
+      "/images/jujutsu-kaisen-0-30-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-14",
+    "marketHigh": 10000,
+    "marketLow": 5900,
+    "marketMedian": 7500,
+    "mercariKeyword": "呪術廻戦 全巻セット",
+    "price": 7500,
+    "sellerNote": "芥見下々「呪術廻戦」0巻〜30巻の全巻セット。メルカリの成約は30件超観測でき、全巻揃いの成約帯は¥5,900〜¥10,000、中心は¥7,500前後です。巻の揃い具合と本の状態で価格差が出ます。",
+    "status": "active",
+    "title": "呪術廻戦 0巻〜30巻 全巻セット"
+  },
+  {
+    "category": "game",
+    "id": "mario-kart-8-deluxe-switch",
+    "images": [
+      "/images/mario-kart-8-deluxe-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-14",
+    "marketHigh": 4500,
+    "marketLow": 3400,
+    "marketMedian": 3900,
+    "mercariKeyword": "マリオカート8 デラックス Switch",
+    "price": 3900,
+    "sellerNote": "Nintendo Switch用ソフト「マリオカート8 デラックス」。メルカリの成約は30件超観測でき、成約帯は¥3,400〜¥4,500、中心は¥3,900前後です。ケースの有無で価格がやや動きます。",
+    "status": "active",
+    "title": "マリオカート8 デラックス Switch"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-sazabi",
+    "images": [
+      "/images/rg-sazabi-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-14",
+    "marketHigh": 9500,
+    "marketLow": 5720,
+    "marketMedian": 6700,
+    "mercariKeyword": "RG サザビー",
+    "price": 6700,
+    "sellerNote": "バンダイ RG 1/144 MSN-04 サザビー（ガンプラ）。メルカリの成約は20件超観測でき、通常版・未組立品の成約帯は¥5,720〜¥9,500、中心は¥6,700前後です。限定版やクリアカラー版は別相場になります。",
+    "status": "active",
+    "title": "RG 1/144 MSN-04 サザビー"
+  },
+  {
+    "category": "electronics",
+    "id": "sony-wf-1000xm5",
+    "images": [
+      "/images/sony-wf-1000xm5-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-14",
+    "marketHigh": 18700,
+    "marketLow": 11500,
+    "marketMedian": 14000,
+    "mercariKeyword": "WF-1000XM5",
+    "price": 14000,
+    "sellerNote": "SONYの完全ワイヤレスイヤホン「WF-1000XM5」。メルカリでは完品の成約がコンスタントに観測でき、成約帯は¥11,500〜¥18,700、中心は¥14,000前後です。片耳のみ・ケースのみの出品も多いため、購入時はセット内容を確認してください。",
+    "status": "active",
+    "title": "SONY WF-1000XM5 ワイヤレスイヤホン"
   }
 ]
