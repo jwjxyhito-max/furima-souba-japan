@@ -1211,5 +1211,90 @@
     "sellerNote": "SONYの完全ワイヤレスイヤホン「WF-1000XM5」。メルカリでは完品の成約がコンスタントに観測でき、成約帯は¥11,500〜¥18,700、中心は¥14,000前後です。片耳のみ・ケースのみの出品も多いため、購入時はセット内容を確認してください。",
     "status": "active",
     "title": "SONY WF-1000XM5 ワイヤレスイヤホン"
+  },
+  {
+    "category": "tcg",
+    "id": "clay-burst-box",
+    "images": [
+      "/images/clay-burst-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-15",
+    "marketHigh": 15000,
+    "marketLow": 8000,
+    "marketMedian": 10500,
+    "mercariKeyword": "クレイバースト BOX",
+    "price": 10500,
+    "sellerNote": "ポケモンカードゲーム 拡張パック「クレイバースト」未開封1BOX。メルカリの同等品（単品1BOX）の成約は30件超観測でき、代表的な成約帯は¥8,000〜¥15,000、中心は¥10,500前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム クレイバースト 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "onepiece-1-116-set",
+    "images": [
+      "/images/onepiece-1-115-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-15",
+    "marketHigh": 16500,
+    "marketLow": 10000,
+    "marketMedian": 13000,
+    "mercariKeyword": "ONE PIECE 全巻セット",
+    "price": 13000,
+    "sellerNote": "『ONE PIECE』全巻セット（尾田栄一郎）。メルカリの同等品（1巻から最新巻前後まで揃ったセット）の成約は30件超観測でき、代表的な成約帯は¥10,000〜¥16,500、中心は¥13,000前後です。収録巻数（110〜116巻前後）や初版・帯の有無、関連本の付属で価格が大きく動くため、購入時は巻数と欠巻の確認が必要です。",
+    "status": "active",
+    "title": "ONE PIECE 1〜116巻 全巻セット 尾田栄一郎"
+  },
+  {
+    "category": "game",
+    "id": "pikmin4-switch",
+    "images": [
+      "/images/pikmin4-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-15",
+    "marketHigh": 4999,
+    "marketLow": 3000,
+    "marketMedian": 3900,
+    "mercariKeyword": "ピクミン4 Switch",
+    "price": 3900,
+    "sellerNote": "Nintendo Switch『ピクミン4』通常版ソフト。メルカリの同等品（ソフト単品）の成約は30件超観測でき、成約帯は¥3,000〜¥4,999、中心は¥3,900前後に密集しています。Switch 2 Edition（ダンドリ検定付き）とは価格帯が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "ピクミン4 Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-god-gundam",
+    "images": [
+      "/images/rg-god-gundam-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-15",
+    "marketHigh": 5380,
+    "marketLow": 4070,
+    "marketMedian": 4900,
+    "mercariKeyword": "RG ゴッドガンダム",
+    "price": 4900,
+    "sellerNote": "バンダイ RG 1/144 GF13-017NJII ゴッドガンダム（ガンプラ、通常版・未組立）。メルカリの同等品の成約は20件超観測でき、成約帯は¥4,070〜¥5,380、中心は¥4,900前後です。拡張セットやソリッドクリア版、組立済み・完成品とは価格が異なるため、購入時は内容と状態の確認が必要です。",
+    "status": "active",
+    "title": "RG 1/144 GF13-017NJII ゴッドガンダム ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "sony-wh-1000xm5",
+    "images": [
+      "/images/sony-wh-1000xm5-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-15",
+    "marketHigh": 28000,
+    "marketLow": 13000,
+    "marketMedian": 20000,
+    "mercariKeyword": "WH-1000XM5",
+    "price": 20000,
+    "sellerNote": "SONYのワイヤレスノイズキャンセリングヘッドホン「WH-1000XM5」。メルカリの同等品（動作する完品）の成約は30件超観測でき、代表的な成約帯は¥13,000〜¥28,000、中心は¥20,000前後です。ジャンク品や訳あり品は大きく下振れするため、購入時は動作状態と付属品（ケース等）の確認が必要です。ブランド品のため出品者情報もよく確認してください。",
+    "status": "active",
+    "title": "SONY WH-1000XM5 ワイヤレスヘッドホン"
   }
 ]
