@@ -243,6 +243,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "KMC ハイパーマット ブラック",
     asin: "B00CJ7415M",
   },
+  {
+    name: "KMC パーフェクトサイズ インナースリーブ 100枚 5パック",
+    description:
+      "標準サイズのカードにぴったり収まる薄型インナースリーブ（64×89mm）100枚入りの5パックセット。ハイパーマット等の外側スリーブと二重で使う、KMCの定番下地保護です。",
+    category: "collector",
+    mercariKeyword: "KMC パーフェクトサイズ インナースリーブ",
+    asin: "B09DLBCWVP",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -368,6 +376,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "キュキュット CLEAR泡スプレー 詰め替え",
     asin: "B0BT71QCP3",
+  },
+  {
+    name: "レノア ハピネス 夢ふわタッチ シャインマスカット 詰め替え 1,620mL",
+    description:
+      "植物由来エッセンシャルオイル配合の柔軟剤、ナチュラルシリーズのシャインマスカットの香りの詰め替え1,620mL。約4.3か月分使える大容量で、まとめ買い需要が高いP&Gの定番です。",
+    category: "daily",
+    mercariKeyword: "レノア ハピネス シャインマスカット 詰め替え",
+    asin: "B0CQ4GKBVS",
   },
   {
     name: "ワイドハイター EXパワー 液体 詰め替え用 880ml×3個",
@@ -571,6 +587,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "Dyson V12 Detect Slim Absolute",
     asin: "B0HJVKRSRY",
+  },
+  {
+    name: "カシオ G-SHOCK DW-5600UE-1JF",
+    description:
+      "初代のスクエア形を受け継ぐ5600シリーズの基本モデル。20気圧防水・耐衝撃構造で電池寿命は約5年。ヨドバシでも1万円超で売れる定番で、フリマでも相場が安定している入門の1本です。",
+    category: "premium",
+    mercariKeyword: "G-SHOCK DW-5600UE-1JF",
+    asin: "B0CP24Y77K",
   },
   {
     name: "Anker Soundcore Liberty 4 Pro ミッドナイトブラック",
