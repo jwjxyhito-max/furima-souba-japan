@@ -403,7 +403,7 @@
     ],
     "links": [
       {
-        "label": "メルカリで見る",
+        "label": "メルカリで見る（成約済み）",
         "platform": "mercari",
         "url": "https://jp.mercari.com/item/m83066371445?afid=8894724555"
       }
@@ -412,7 +412,7 @@
     "marketMedian": 6600,
     "price": 6500,
     "sellerNote": "Yahoo!フリマの同等品（1〜24巻 全巻セット）の成約80件超は¥5,500〜7,500に集中（中央値¥6,600）と回転の実績が大きいタイトルです。出品価格¥6,500は中央値をわずかに下回ります。クリーニング済み、発送1〜2日の出品です。",
-    "status": "active",
+    "status": "sold",
     "title": "チェンソーマン 1〜24巻 全巻セット 藤本タツキ"
   },
   {
@@ -685,7 +685,7 @@
     ],
     "links": [
       {
-        "label": "メルカリで見る",
+        "label": "メルカリで見る（成約済み）",
         "platform": "mercari",
         "url": "https://jp.mercari.com/item/m82846316190?afid=8894724555"
       }
@@ -694,7 +694,7 @@
     "marketMedian": 9800,
     "price": 9000,
     "sellerNote": "ワンピースカードゲーム ブースターパック「二つの伝説」OP-08 1BOX。メルカリの同等品成約15件は¥8,500〜¥11,500で中央値は¥9,800（Yahoo!フリマ成約でも中央値¥10,000と整合）、出品価格¥9,000は中央値より約8%安い価格です。出品者は評価318件・本人確認済みです（発送は2〜3日、画像は1枚のみ）。",
-    "status": "active",
+    "status": "sold",
     "title": "ワンピースカードゲーム 二つの伝説 OP-08 1BOX"
   },
   {
@@ -1296,5 +1296,90 @@
     "sellerNote": "SONYのワイヤレスノイズキャンセリングヘッドホン「WH-1000XM5」。メルカリの同等品（動作する完品）の成約は30件超観測でき、代表的な成約帯は¥13,000〜¥28,000、中心は¥20,000前後です。ジャンク品や訳あり品は大きく下振れするため、購入時は動作状態と付属品（ケース等）の確認が必要です。ブランド品のため出品者情報もよく確認してください。",
     "status": "active",
     "title": "SONY WH-1000XM5 ワイヤレスヘッドホン"
+  },
+  {
+    "category": "tcg",
+    "id": "triplet-beat-box",
+    "images": [
+      "/images/triplet-beat-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-16",
+    "marketHigh": 20000,
+    "marketLow": 13600,
+    "marketMedian": 17500,
+    "mercariKeyword": "トリプレットビート BOX",
+    "price": 17500,
+    "sellerNote": "ポケモンカードゲーム 強化拡張パック「トリプレットビート」未開封1BOX。メルカリの同等品（単品1BOX）の成約は20件超観測でき、代表的な成約帯は¥13,600〜¥20,000、中心は¥17,500前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム トリプレットビート 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "dragon-ball-1-42-set",
+    "images": [
+      "/images/dragon-ball-1-42-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-16",
+    "marketHigh": 17500,
+    "marketLow": 5500,
+    "marketMedian": 9500,
+    "mercariKeyword": "ドラゴンボール 全42巻 全巻セット",
+    "price": 9500,
+    "sellerNote": "『ドラゴンボール』1〜42巻 全巻セット（鳥山明）。メルカリの同等品（通常の中古セット）の成約は20件超観測でき、代表的な成約帯は¥5,500〜¥17,500、中心は¥9,500前後です。初版の冊数や新装版・ダブルカバーBOX等の版の違いで価格が大きく動くため、購入時は版と状態の確認が必要です。",
+    "status": "active",
+    "title": "ドラゴンボール 1〜42巻 全巻セット 鳥山明"
+  },
+  {
+    "category": "game",
+    "id": "ring-fit-adventure-switch",
+    "images": [
+      "/images/ring-fit-adventure-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-16",
+    "marketHigh": 3000,
+    "marketLow": 1800,
+    "marketMedian": 2499,
+    "mercariKeyword": "リングフィット アドベンチャー Switch",
+    "price": 2499,
+    "sellerNote": "Nintendo Switch『リングフィット アドベンチャー』（ソフト＋リングコン＋レッグバンド）。メルカリの同等品の成約は20件超観測でき、成約帯は¥1,800〜¥3,000、中心は¥2,500前後と回転の実績が非常に大きい商品です。ソフトのみやリングコンのみの出品も混ざるため、購入時はセット内容の確認が必要です。中心価格は¥3,000未満ですが成約件数が非常に多いため掲載しています。",
+    "status": "active",
+    "title": "リングフィット アドベンチャー Nintendo Switch セット"
+  },
+  {
+    "category": "electronics",
+    "id": "airpods-pro-2",
+    "images": [
+      "/images/airpods-pro-2-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-16",
+    "marketHigh": 19000,
+    "marketLow": 12800,
+    "marketMedian": 15000,
+    "mercariKeyword": "AirPods Pro 第2世代",
+    "price": 15000,
+    "sellerNote": "Apple AirPods Pro（第2世代）本体一式。メルカリの同等品（左右イヤホン＋充電ケースの一式）の成約は20件超観測でき、代表的な成約帯は¥12,800〜¥19,000、中心は¥15,000前後です。ケースのみ・片耳のみの出品も多く、互換品も混ざるため、購入時は正規品かどうかとセット内容をよく確認してください。",
+    "status": "active",
+    "title": "Apple AirPods Pro 第2世代 本体一式"
+  },
+  {
+    "category": "hobby",
+    "id": "mg-gundam-exia",
+    "images": [
+      "/images/mg-gundam-exia-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-16",
+    "marketHigh": 7200,
+    "marketLow": 3800,
+    "marketMedian": 4999,
+    "mercariKeyword": "MG ガンダムエクシア",
+    "price": 4999,
+    "sellerNote": "バンダイ MG 1/100 GN-001 ガンダムエクシア（ガンプラ、通常版）。メルカリの同等品（通常版）の成約は10件超観測でき、成約帯は¥3,800〜¥7,200、中心は¥5,000前後です。イグニッションモードやクリアカラー等の限定版、組立済み品とは価格が異なるため、購入時は版と組立状態の確認が必要です。",
+    "status": "active",
+    "title": "MG 1/100 GN-001 ガンダムエクシア ガンプラ"
   }
 ]
