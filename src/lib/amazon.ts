@@ -251,6 +251,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "KMC パーフェクトサイズ インナースリーブ",
     asin: "B09DLBCWVP",
   },
+  {
+    name: "ドラゴンシールド マットスリーブ 標準サイズ サファイア 100枚 AT-11028",
+    description:
+      "背面がマットな質感でシャッフルしやすい、厚さ120μmの定番スリーブ100枚入り（63×88mm）。TCGplayerのサプライ売れ筋でも上位のDragon Shield製で、対戦用デッキの保護に。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マット サファイア",
+    asin: "B07DXLNYH4",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -393,6 +401,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ワイドハイター EXパワー 詰め替え 880ml",
     asin: "B08GKLMKWW",
   },
+  {
+    name: "ライオン NANOX one PRO 詰め替え用 1010g 2個セット",
+    description:
+      "ニオイ・汚れ・黄ばみまで1本で断つ高濃度コンプリートジェルの詰め替え1010g×2個セット。すすぎ1回対応の濃縮タイプで、まとめ買い需要が高いライオンの定番洗濯洗剤です。",
+    category: "daily",
+    mercariKeyword: "NANOX one PRO 詰め替え 1010g",
+    asin: "B0GNJD6GYM",
+  },
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
@@ -437,6 +453,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "生徒会にも穴はある 14巻",
     asin: "4065462207",
+  },
+  {
+    name: "カグラバチ (13)（ジャンプコミックス）",
+    description:
+      "2026年12月28日発売予定の最新刊。TVアニメ化も決まった人気作で、斉廷戦争編に入る注目の巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "カグラバチ 13巻",
+    asin: "4088853199",
   },
   // ---- 家電・時計・高単価 ----
   {
