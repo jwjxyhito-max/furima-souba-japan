@@ -259,6 +259,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ドラゴンシールド マット サファイア",
     asin: "B07DXLNYH4",
   },
+  {
+    name: "Cardboard Gold プレミアム トップローダー 250枚 3×4インチ",
+    description:
+      "1985年創業の老舗Cardboard Gold製、標準サイズ（3×4インチ）カード用の硬質トップローダー250枚セット。35pt対応の超透明PVCで、まとめ買いして発送・保管に使うコレクターの消耗サプライです。",
+    category: "collector",
+    mercariKeyword: "トップローダー 250枚 Cardboard Gold",
+    asin: "B00IWTTKLQ",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -462,6 +470,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "カグラバチ 13巻",
     asin: "4088853199",
   },
+  {
+    name: "ダンダダン (27)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。TVアニメ第3期が2027年放送予定で、原作・アニメ両方が動き出す時期の注目巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ダンダダン 27巻",
+    asin: "408885408X",
+  },
   // ---- 家電・時計・高単価 ----
   {
     name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
@@ -628,6 +644,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "Soundcore Liberty 4 Pro",
     asin: "B0D7ZLPSJG",
+  },
+  {
+    name: "パナソニック 炊飯器 SR-UNX101-W おどり炊き ライス＆クッカー 5.5合",
+    description:
+      "大火力IHの「おどり炊き」でふっくら炊き上げる5.5合炊き。炊飯も調理も1台でこなすIoT対応のライス＆クッカーで、アプリからレシピ追加もできるパナソニックの人気モデルです。",
+    category: "premium",
+    mercariKeyword: "パナソニック 炊飯器 SR-UNX101",
+    asin: "B09923D7FB",
   },
 ];
 
