@@ -267,6 +267,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "トップローダー 250枚 Cardboard Gold",
     asin: "B00IWTTKLQ",
   },
+  {
+    name: "やのまん カードプロテクター オーバーガードZ 50枚入（68×93mm）",
+    description:
+      "スタンダードサイズ（68×93mm）対応の超硬質オーバースリーブ50枚入り。キャラクタースリーブの上から被せて絵柄とカードをまとめて守る、やのまんの定番です。Amazon売れ筋ランキングでもトレーディングカード用スリーブ上位のロングセラーです。",
+    category: "collector",
+    mercariKeyword: "やのまん オーバーガードZ",
+    asin: "B003CP0AQE",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -417,6 +425,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "NANOX one PRO 詰め替え 1010g",
     asin: "B0GNJD6GYM",
   },
+  {
+    name: "ネピア 鼻セレブ ティシュ 400枚（200組）×10箱（Amazon.co.jp限定）",
+    description:
+      "トリプル保湿と植物由来スクワラン配合でしっとりした肌ざわりの保湿ティシュ、200組×10箱のハーフケース販売（Amazon.co.jp限定）。風邪・花粉シーズンに鼻まわりが荒れやすい方のまとめ買い需要が高い、ネピアの定番です。",
+    category: "daily",
+    mercariKeyword: "鼻セレブ ティシュ 10箱",
+    asin: "B0CK4RHJ9M",
+  },
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
@@ -477,6 +493,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ダンダダン 27巻",
     asin: "408885408X",
+  },
+  {
+    name: "ブルーピリオド (20)（アフタヌーンKC）",
+    description:
+      "2026年12月22日発売予定の最新刊。マンガ大賞2020受賞、TVアニメ化・実写映画化もされた美術系青春漫画で、同日には初の公式画集も発売されます。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ブルーピリオド 20巻",
+    asin: "4065460433",
   },
   // ---- 家電・時計・高単価 ----
   {
