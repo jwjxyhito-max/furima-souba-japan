@@ -99,6 +99,16 @@ export function daysUntilStart(ev: SaleEvent, now: Date = new Date()): number {
  */
 export const SALE_EVENTS: SaleEvent[] = [
   {
+    id: "amazon-christmas-sale-2026",
+    title: "Amazon クリスマスSale",
+    platform: "amazon",
+    startAt: "2026-12-17T09:00:00+09:00",
+    endAt: "2026-12-23T23:59:59+09:00",
+    description:
+      "クリスマスプレゼント向けのおもちゃやコスメ、年末年始向けの食料品・日用品・ガジェットなどがお買い得価格に。ブラックフライデーで買い逃した商品の再チェックにも。",
+    url: "https://www.amazon.co.jp/events/monthlydealevent",
+  },
+  {
     id: "mercari-cho-mercari-ichi-2026-11",
     title: "超メルカリ市",
     platform: "mercari",
