@@ -275,6 +275,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "やのまん オーバーガードZ",
     asin: "B003CP0AQE",
   },
+  {
+    name: "やのまん カードプロテクター インナーガードJr. 100枚入（59×86mm）",
+    description:
+      "スモールサイズ（59×86mm）のカードにぴったり収まる薄型インナースリーブ100枚入り。遊戯王など小さめカードの下地保護の定番で、オーバーガードZと合わせて使うコレクターも多い、やのまんのロングセラーです。",
+    category: "collector",
+    mercariKeyword: "やのまん インナーガードJr",
+    asin: "B003CP0AQO",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -433,6 +441,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "鼻セレブ ティシュ 10箱",
     asin: "B0CK4RHJ9M",
   },
+  {
+    name: "ジョンソン パイプユニッシュ 800g×3本 手袋付き",
+    description:
+      "排水口に注いで15〜30分置いて流すだけの塩素系パイプクリーナー、800g×3本にお掃除用手袋が付いたセット。年末の大掃除で浴室・洗面所・台所の排水口をまとめてケアする、まとめ買い需要が高いジョンソンの定番です。",
+    category: "daily",
+    mercariKeyword: "パイプユニッシュ 800g 3本",
+    asin: "B0823LJC5B",
+  },
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
@@ -501,6 +517,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ブルーピリオド 20巻",
     asin: "4065460433",
+  },
+  {
+    name: "ダーウィン事変 (12)（アフタヌーンKC）",
+    description:
+      "2026年12月22日発売予定の最新刊。マンガ大賞2022受賞、TVアニメ化もされた話題作で、同日にブルーピリオド20巻と並ぶアフタヌーンKCの注目巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ダーウィン事変 12巻",
+    asin: "4065461243",
   },
   // ---- 家電・時計・高単価 ----
   {
