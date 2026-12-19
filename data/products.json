@@ -1551,5 +1551,90 @@
     "sellerNote": "Dyson Cyclone V10（SV12）コードレス掃除機の動作品セット。メルカリの同等品（本体セット・動作品）の成約は20件超観測でき、代表的な成約帯は¥8,000〜¥14,500、中心は¥11,000前後です。パーツ単品やジャンク品は大きく下振れするため、購入時は動作確認の有無と付属品の確認が必要です。",
     "status": "active",
     "title": "Dyson V10 SV12 コードレス掃除機"
+  },
+  {
+    "category": "tcg",
+    "id": "scarlet-ex-box",
+    "images": [
+      "/images/scarlet-ex-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-19",
+    "marketHigh": 16999,
+    "marketLow": 12700,
+    "marketMedian": 14000,
+    "mercariKeyword": "スカーレットex BOX",
+    "price": 14000,
+    "sellerNote": "ポケモンカードゲーム 拡張パック「スカーレットex」未開封1BOX。メルカリの同等品（単品1BOX）の成約は14件観測でき、成約帯は¥12,700〜¥16,999、中心は¥14,000前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム スカーレットex 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "golden-kamuy-1-31-set",
+    "images": [
+      "/images/golden-kamuy-1-31-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-19",
+    "marketHigh": 16000,
+    "marketLow": 9000,
+    "marketMedian": 13000,
+    "mercariKeyword": "ゴールデンカムイ 全巻セット",
+    "price": 13000,
+    "sellerNote": "『ゴールデンカムイ』1〜31巻 全巻セット（野田サトル）。メルカリの同等品（通常セット）の成約は20件超観測でき、代表的な成約帯は¥9,000〜¥16,000、中心は¥13,000前後です。全巻初版・帯付きや特典付きの完備品は上振れするため、購入時は初版の冊数や帯の有無の確認が必要です。",
+    "status": "active",
+    "title": "ゴールデンカムイ 1〜31巻 全巻セット 野田サトル"
+  },
+  {
+    "category": "game",
+    "id": "luigi-mansion2-hd-switch",
+    "images": [
+      "/images/luigi-mansion2-hd-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-19",
+    "marketHigh": 4500,
+    "marketLow": 2980,
+    "marketMedian": 3450,
+    "mercariKeyword": "ルイージマンション2 HD Switch",
+    "price": 3450,
+    "sellerNote": "Nintendo Switch『ルイージマンション2 HD』ソフト。メルカリの同等品の成約は20件超観測でき、成約帯は¥2,980〜¥4,500、中心は¥3,450前後に密集しています。ソフトのみかケース付きかで価格が動くため、購入時は出品内容の確認が必要です。",
+    "status": "active",
+    "title": "ルイージマンション2 HD Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "mg-gundam-mk2-ver2",
+    "images": [
+      "/images/mg-gundam-mk2-ver2-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-19",
+    "marketHigh": 7777,
+    "marketLow": 5300,
+    "marketMedian": 6800,
+    "mercariKeyword": "MG ガンダムMk-II Ver.2.0",
+    "price": 6800,
+    "sellerNote": "バンダイ MG 1/100 RX-178 ガンダムMk-II Ver.2.0（ガンプラ）。メルカリの同等品（単体キット）の成約は20件超観測でき、成約帯は¥5,300〜¥7,777、中心は¥6,800前後です。エゥーゴ／ティターンズ仕様や完成品・セット品とは価格が異なるため、購入時は仕様と内容物の確認が必要です。",
+    "status": "active",
+    "title": "MG 1/100 RX-178 ガンダムMk-II Ver.2.0 ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "sony-wh-1000xm4",
+    "images": [
+      "/images/sony-wh-1000xm4-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-19",
+    "marketHigh": 20000,
+    "marketLow": 8800,
+    "marketMedian": 13000,
+    "mercariKeyword": "WH-1000XM4",
+    "price": 13000,
+    "sellerNote": "SONYのワイヤレスノイズキャンセリングヘッドホン「WH-1000XM4」。メルカリの同等品（本体）の成約は20件超観測でき、成約帯は¥8,800〜¥20,000、中心は¥13,000前後です。カラー・付属品の有無・使用感で価格差が大きいモデルです。",
+    "status": "active",
+    "title": "SONY WH-1000XM4 ワイヤレスヘッドホン"
   }
 ]
