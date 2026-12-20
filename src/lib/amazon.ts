@@ -260,6 +260,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     asin: "B07DXLNYH4",
   },
   {
+    name: "ドラゴンシールド マットスリーブ 標準サイズ ブラック 100枚 AT-11002",
+    description:
+      "背面マットでシャッフルしやすく、裏面が不透明な黒で透けにくい定番スリーブ100枚入り（63×88mm、厚さ120μm）。TCGplayerの2026年12月サプライ売れ筋でも上位のDragon Shield製で、対戦用デッキの保護に。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マット ブラック",
+    asin: "B00WX57O7M",
+  },
+  {
     name: "Cardboard Gold プレミアム トップローダー 250枚 3×4インチ",
     description:
       "1985年創業の老舗Cardboard Gold製、標準サイズ（3×4インチ）カード用の硬質トップローダー250枚セット。35pt対応の超透明PVCで、まとめ買いして発送・保管に使うコレクターの消耗サプライです。",
@@ -525,6 +533,23 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ダーウィン事変 12巻",
     asin: "4065461243",
+  },
+  {
+    name: "出禁のモグラ (14)（モーニングKC）",
+    description:
+      "2026年12月22日発売予定の最新刊。江口夏実の人気作で、同日にはエコバッグ付き限定版も発売されます。通常版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "出禁のモグラ 14巻",
+    asin: "406546174X",
+  },
+  {
+    name: "アオアシ ブラザーフット (4)（ビッグコミックス）",
+    image: "https://img.hanmoto.com/bd/img/9784098642014_600.jpg",
+    description:
+      "2026年12月28日発売予定の最新刊。『アオアシ』のスピンオフで、葦人の兄・瞬がAC愛媛ユースで公式戦に挑む注目の巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "アオアシ ブラザーフット 4巻",
+    asin: "4098642018",
   },
   // ---- 家電・時計・高単価 ----
   {
