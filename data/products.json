@@ -1636,5 +1636,90 @@
     "sellerNote": "SONYのワイヤレスノイズキャンセリングヘッドホン「WH-1000XM4」。メルカリの同等品（本体）の成約は20件超観測でき、成約帯は¥8,800〜¥20,000、中心は¥13,000前後です。カラー・付属品の有無・使用感で価格差が大きいモデルです。",
     "status": "active",
     "title": "SONY WH-1000XM4 ワイヤレスヘッドホン"
+  },
+  {
+    "category": "tcg",
+    "id": "violet-ex-box",
+    "images": [
+      "/images/violet-ex-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-20",
+    "marketHigh": 13200,
+    "marketLow": 9399,
+    "marketMedian": 10000,
+    "mercariKeyword": "バイオレットex BOX",
+    "price": 10000,
+    "sellerNote": "ポケモンカードゲーム 拡張パック「バイオレットex」未開封1BOX。メルカリの同等品（単品1BOX）の成約は28件観測でき、成約帯は¥9,399〜¥13,200、中心は¥10,000前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム バイオレットex 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "spy-family-1-18-set",
+    "images": [
+      "/images/spy-family-1-18-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-20",
+    "marketHigh": 10974,
+    "marketLow": 3199,
+    "marketMedian": 5400,
+    "mercariKeyword": "SPY×FAMILY 全巻セット",
+    "price": 5400,
+    "sellerNote": "『SPY×FAMILY』既刊全巻セット（遠藤達哉）。メルカリの同等品（15巻以上の揃いセット）の成約は16件観測でき、成約帯は¥3,199〜¥10,974、中心は¥5,400前後です。全巻初版・帯付きの完備品は上振れするため、購入時は初版の冊数や帯の有無の確認が必要です。",
+    "status": "active",
+    "title": "SPY×FAMILY 1〜18巻 全巻セット 遠藤達哉"
+  },
+  {
+    "category": "game",
+    "id": "kirby-discovery-switch",
+    "images": [
+      "/images/kirby-discovery-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-20",
+    "marketHigh": 5272,
+    "marketLow": 3350,
+    "marketMedian": 4050,
+    "mercariKeyword": "星のカービィ ディスカバリー Switch",
+    "price": 4050,
+    "sellerNote": "Nintendo Switch『星のカービィ ディスカバリー』通常版ソフト。メルカリの同等品（Switch版ソフト単品）の成約は20件超観測でき、成約帯は¥3,350〜¥5,272、中心は¥4,050前後に密集しています。Switch 2 Edition（スターリーワールド付き）とは価格帯が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "星のカービィ ディスカバリー Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-hi-nu-gundam",
+    "images": [
+      "/images/rg-hi-nu-gundam-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-20",
+    "marketHigh": 9900,
+    "marketLow": 6400,
+    "marketMedian": 6800,
+    "mercariKeyword": "RG Hi-νガンダム",
+    "price": 6800,
+    "sellerNote": "バンダイ RG 1/144 RX-93-ν2 Hi-νガンダム（ガンプラ、通常版）。メルカリの同等品（単品・未組立）の成約は20件超観測でき、成約帯は¥6,400〜¥9,900、中心は¥6,800前後です。チタニウムフィニッシュ等の限定版や拡張パーツ同梱品とは価格が異なるため、購入時は版と内容物の確認が必要です。",
+    "status": "active",
+    "title": "RG 1/144 RX-93-ν2 Hi-νガンダム ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "sony-wf-1000xm4",
+    "images": [
+      "/images/sony-wf-1000xm4-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-20",
+    "marketHigh": 12000,
+    "marketLow": 4444,
+    "marketMedian": 7000,
+    "mercariKeyword": "WF-1000XM4",
+    "price": 7000,
+    "sellerNote": "SONYの完全ワイヤレスイヤホン「WF-1000XM4」。メルカリの同等品（本体＋充電ケースのセット）の成約は20件超観測でき、成約帯は¥4,444〜¥12,000、中心は¥7,000前後です。片耳のみやケースのみの出品も混ざるため、購入時は内容物とバッテリー状態の確認が必要です。",
+    "status": "active",
+    "title": "SONY WF-1000XM4 ワイヤレスイヤホン"
   }
 ]
