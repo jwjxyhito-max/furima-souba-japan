@@ -276,6 +276,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     asin: "B00IWTTKLQ",
   },
   {
+    name: "Cardboard Gold カードセイバー1 セミリジッドホルダー 200枚",
+    description:
+      "PSAの提出ガイドでも指定される、鑑定提出用のセミリジッド（半硬質）ホルダー200枚入り。トップローダーより薄くしなる素材で、貴重なカードを鑑定に出すときの定番サプライです。",
+    category: "collector",
+    mercariKeyword: "カードセイバー1 Cardboard Gold",
+    asin: "B00THQ4O1Y",
+  },
+  {
     name: "やのまん カードプロテクター オーバーガードZ 50枚入（68×93mm）",
     description:
       "スタンダードサイズ（68×93mm）対応の超硬質オーバースリーブ50枚入り。キャラクタースリーブの上から被せて絵柄とカードをまとめて守る、やのまんの定番です。Amazon売れ筋ランキングでもトレーディングカード用スリーブ上位のロングセラーです。",
@@ -550,6 +558,22 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "アオアシ ブラザーフット 4巻",
     asin: "4098642018",
+  },
+  {
+    name: "SAKAMOTO DAYS (30)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。週刊少年ジャンプでの連載が完結し、最終31巻へつながる注目の巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "SAKAMOTO DAYS 30巻",
+    asin: "4088853180",
+  },
+  {
+    name: "忘却バッテリー (25)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。TVアニメ第2期が2027年4月から放送予定で、放送前に原作を追うタイミングの巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "忘却バッテリー 25巻",
+    asin: "4088853067",
   },
   // ---- 家電・時計・高単価 ----
   {
