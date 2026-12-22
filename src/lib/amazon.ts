@@ -55,16 +55,6 @@ export type PartnerShop = {
  */
 export const PARTNER_SHOPS: PartnerShop[] = [
   {
-    name: "セカンドストリート",
-    blurb: "衣料・ブランド・ホビーの総合リユース。中古の相場チェックと購入の両方に。",
-    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770758&vc_url=https%3A%2F%2Fwww.2ndstreet.jp%2F",
-  },
-  {
-    name: "ゲオオンラインストア",
-    blurb: "中古ゲーム・スマホ・家電の販売。ゲームの相場比較先として定番。",
-    url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770760&vc_url=https%3A%2F%2Fec.geo-online.co.jp%2F",
-  },
-  {
     name: "ネットオフ",
     blurb: "中古本・コミック・CD・DVD・ゲームの通販。漫画の相場比較に。",
     url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792065&pid=892770770&vc_url=https%3A%2F%2Fwww.netoff.co.jp%2F",
@@ -298,6 +288,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "collector",
     mercariKeyword: "やのまん インナーガードJr",
     asin: "B003CP0AQO",
+  },
+  {
+    name: "Ultra Pro ONE-Touch マグネットローダー 35pt ブラックボーダー 5個パック",
+    description:
+      "スライドヒンジとマグネットで開閉する、標準サイズカード（35ptまで）用の硬質ホルダー5個パック。UVカット・ダイヤモンドコーナー仕様で、大切な1枚をそのまま飾って守るUltra Proの定番です。",
+    category: "collector",
+    mercariKeyword: "Ultra Pro ONE-Touch 35pt マグネットローダー",
+    asin: "B07PJ1L5G5",
   },
   // ---- 日用品・季節もの ----
   {
@@ -574,6 +572,22 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "忘却バッテリー 25巻",
     asin: "4088853067",
+  },
+  {
+    name: "青の祓魔師 (35)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。前巻から約8か月ぶりの新刊で、最終章へ向かう注目の巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "青の祓魔師 35巻",
+    asin: "4088853253",
+  },
+  {
+    name: "キン肉マン (95)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。週プレNEWSで連載が続く長寿人気作の節目の巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "キン肉マン 95巻",
+    asin: "4088853075",
   },
   // ---- 家電・時計・高単価 ----
   {
