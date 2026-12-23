@@ -297,6 +297,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "Ultra Pro ONE-Touch 35pt マグネットローダー",
     asin: "B07PJ1L5G5",
   },
+  {
+    name: "Ultra Pro Eclipse 9ポケット PROバインダー ジェットブラック（E-15219）",
+    description:
+      "サイドローディング式9ポケットで最大360枚を収納できる固定ページ式バインダー。無酸・非PVCのアーカイブセーフ素材で、エラスティックストラップ留め。セットで集めたトレカをそのまま見せて保管する定番です。",
+    category: "collector",
+    mercariKeyword: "Ultra Pro Eclipse PROバインダー 9ポケット",
+    asin: "B07W65T6VT",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -588,6 +596,22 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "キン肉マン 95巻",
     asin: "4088853075",
+  },
+  {
+    name: "ダークギャザリング (21)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。TVアニメ第2期の2027年放送も決まったオカルトホラーの注目巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ダークギャザリング 21巻",
+    asin: "4088852737",
+  },
+  {
+    name: "ふつうの軽音部 (13)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。2026年12月にTVアニメ化（2027年7月放送）が発表されたばかりの、ジャンプ＋発の軽音部青春漫画です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ふつうの軽音部 13巻",
+    asin: "4088853059",
   },
   // ---- 家電・時計・高単価 ----
   {
