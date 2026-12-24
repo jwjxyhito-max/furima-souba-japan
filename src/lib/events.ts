@@ -95,47 +95,27 @@ export function daysUntilStart(ev: SaleEvent, now: Date = new Date()): number {
 
 /**
  * セール・イベント一覧。公式発表で確認できたものだけを入れる。
- * （2026-12-08 時点の初期データ）
+ * （2026-12-24 更新）
  */
 export const SALE_EVENTS: SaleEvent[] = [
   {
-    id: "amazon-christmas-sale-2026",
-    title: "Amazon クリスマスSale",
+    id: "amazon-nenmatsu-point-matsuri-2026",
+    title: "Amazon 年末ポイント祭り",
     platform: "amazon",
     startAt: "2026-12-17T09:00:00+09:00",
-    endAt: "2026-12-23T23:59:59+09:00",
+    endAt: "2026-12-30T23:59:59+09:00",
     description:
-      "クリスマスプレゼント向けのおもちゃやコスメ、年末年始向けの食料品・日用品・ガジェットなどがお買い得価格に。ブラックフライデーで買い逃した商品の再チェックにも。",
-    url: "https://www.amazon.co.jp/events/monthlydealevent",
+      "年末のポイント還元キャンペーン。「ポイントDEAL」バッジの付いた対象商品はポイント還元が高めで、週末には「ダブルポイント」バッジ対象商品のポイントが最大2倍になる企画も重なる（1注文7,000円以上などの条件あり）。初売り前の買い回りに。",
+    url: "https://www.amazon.co.jp/b?node=206531287051",
   },
   {
-    id: "mercari-cho-mercari-ichi-2026-11",
-    title: "超メルカリ市",
-    platform: "mercari",
-    startAt: "2026-11-26T08:00:00+09:00",
-    endAt: "2026-12-15T23:59:59+09:00",
-    description:
-      "年に2回の大型キャンペーン。期間中の購入で使える土日限定クーポン（購入金額10%ポイント還元、上限P400）や毎日くじ、出品→1週間以内に売れると販売手数料の50%分をポイント還元（各回上限800P）など。エントリーは12/13まで。",
-    url: "https://campaign.jp.mercari.com/pages/202611mercariichi_all-476d/index.html",
-  },
-  {
-    id: "mercari-cho-mercari-ichi-vol3",
-    title: "超メルカリ市 第3弾（土日限定）",
-    platform: "mercari",
-    startAt: "2026-12-12T00:00:00+09:00",
-    endAt: "2026-12-13T23:59:59+09:00",
-    description:
-      "超メルカリ市の最終週末。土日限定お買い物クーポン（10%ポイント還元、上限P400）が使えるほか、この土日に出品して1週間以内に売れると販売手数料の50%分がポイント還元（上限800P）。出品の山場はここ。",
-    url: "https://campaign.jp.mercari.com/pages/202611mercariichi_all-476d/index.html",
-  },
-  {
-    id: "yahoo-shopping-cho-paypay-2026-12",
-    title: "Yahoo!ショッピング「超PayPay祭」",
+    id: "yahoo-shopping-bakugai-week-2027-01",
+    title: "Yahoo!ショッピング「爆買WEEK」",
     platform: "yahoo",
-    startAt: "2026-12-18T00:00:00+09:00",
-    endAt: "2026-12-21T01:59:59+09:00",
+    startAt: "2027-01-29T00:00:00+09:00",
+    endAt: "2027-01-31T23:59:59+09:00",
     description:
-      "「今年最後のビッグセール」。条件を満たすと最大21%のPayPayポイント付与、50%OFF以上を含む1万点以上のセール商品、最大1,500円OFFクーポンなど。超目玉商品の事前公開とクーポン配布は12/14正午から。",
-    url: "https://shopping.yahoo.co.jp/promotion/sale/ppf/",
+      "対象ストアでの期間中の合計購入金額に応じてPayPayポイントを上乗せ付与。5,000円〜19,999円で+4%、2万円以上で+7%（付与上限3,500円相当、要エントリー）。超PayPay祭の次の大型企画。",
+    url: "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
   },
 ];
