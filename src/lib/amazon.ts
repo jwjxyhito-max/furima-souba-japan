@@ -305,6 +305,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "Ultra Pro Eclipse PROバインダー 9ポケット",
     asin: "B07W65T6VT",
   },
+  {
+    name: "EOMMOE マグネットローダー 35pt ローダー5個+スタンド5個セット（インナースリーブ付き）",
+    description:
+      "インナースリーブ付きの35pt対応マグネットローダー5個と、角度を付けられるディスプレイスタンド5個のセット。UVカット仕様で、大切な1枚をそのまま立てて飾れます。",
+    category: "collector",
+    mercariKeyword: "EOMMOE マグネットローダー 35pt",
+    asin: "B09SP2CYJ6",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -470,6 +478,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "パイプユニッシュ 800g 3本",
     asin: "B0823LJC5B",
+  },
+  {
+    name: "スコッティ フラワーボックス 長持ちティシュー 500枚（250組） 20箱",
+    description:
+      "1箱500枚（250組）の長持ちタイプが20箱入ったコンパクトケース品。箱の取り替え回数が減らせるため、ティシュの消費が多い家庭のまとめ買い需要が高い、日本製紙クレシアの定番です。",
+    category: "daily",
+    mercariKeyword: "スコッティ フラワーボックス 長持ち 20箱",
+    asin: "B0D1KH3MZ4",
   },
   // ---- 新刊コミック ----
   {
@@ -787,6 +803,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "パナソニック 炊飯器 SR-UNX101",
     asin: "B09923D7FB",
+  },
+  {
+    name: "Apple AirPods Pro 3",
+    description:
+      "前世代比で最大2倍のアクティブノイズキャンセリングに、心拍センサーやライブ翻訳まで載せたAppleの最新フラッグシップイヤホン（USB-C MagSafeケース）。2025年9月発売で、セール時の価格変動も大きく、フリマ相場との見比べがいがある1台です。",
+    category: "premium",
+    mercariKeyword: "AirPods Pro 3",
+    asin: "B0FQFQDN6K",
   },
 ];
 
