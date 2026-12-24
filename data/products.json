@@ -1976,5 +1976,73 @@
     "sellerNote": "ダイソンのコードレスクリーナー「V11 Fluffy（SV14）」本体セット。メルカリの同等品（本体セット）の成約は20件超観測でき、成約帯は¥6,600〜¥15,500、中心は¥8,000前後です。ジャンク・訳あり品やパーツ単品は大きく下振れするため、購入時は動作状態と付属品の確認が必要です。",
     "status": "active",
     "title": "ダイソン V11 Fluffy（SV14）コードレス掃除機"
+  },
+  {
+    "category": "game",
+    "id": "pokemon-sword-switch",
+    "images": [
+      "/images/pokemon-sword-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-24",
+    "marketHigh": 4500,
+    "marketLow": 3500,
+    "marketMedian": 3900,
+    "mercariKeyword": "ポケモン ソード Switch",
+    "price": 3900,
+    "sellerNote": "Nintendo Switch『ポケットモンスター ソード』通常版ソフト。メルカリの同等品（ソフト単品）の成約は20件超観測でき、成約帯は¥3,500〜¥4,500、中心は¥3,900前後に密集しています。シールド版や2本セット、エキスパンションパス同梱版とは価格帯が異なるため、購入時は版とケースの有無の確認が必要です。",
+    "status": "active",
+    "title": "ポケットモンスター ソード Nintendo Switch ソフト"
+  },
+  {
+    "category": "manga",
+    "id": "tokyo-ghoul-full-set",
+    "images": [
+      "/images/tokyo-ghoul-full-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-24",
+    "marketHigh": 7000,
+    "marketLow": 4800,
+    "marketMedian": 5800,
+    "mercariKeyword": "東京喰種 全巻セット",
+    "price": 5800,
+    "sellerNote": "『東京喰種』全14巻＋『東京喰種:re』全16巻の計30冊セット（石田スイ）。メルカリの同等品（計30冊セット）の成約は20件超観測でき、成約帯は¥4,800〜¥7,000、中心は¥5,800前後です。無印のみ・:reのみのセットとは価格帯が異なるため、購入時は冊数の確認が必要です。",
+    "status": "active",
+    "title": "東京喰種 全14巻＋東京喰種:re 全16巻 全巻セット 石田スイ"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-unicorn-gundam",
+    "images": [
+      "/images/rg-unicorn-gundam-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-24",
+    "marketHigh": 5980,
+    "marketLow": 3740,
+    "marketMedian": 4999,
+    "mercariKeyword": "RG ユニコーンガンダム",
+    "price": 4999,
+    "sellerNote": "バンダイ RG 1/144 RX-0 ユニコーンガンダム（ガンプラ、通常版）。メルカリの同等品（通常版）の成約は20件超観測でき、成約帯は¥3,740〜¥5,980、中心は¥4,999前後です。バンシィ・ノルンやフェネクス等の別機体、限定版や組立済み品とは価格が異なるため、購入時は版と組立状態の確認が必要です。",
+    "status": "active",
+    "title": "RG 1/144 RX-0 ユニコーンガンダム ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "sony-wh-1000xm3",
+    "images": [
+      "/images/sony-wh-1000xm3-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-24",
+    "marketHigh": 9999,
+    "marketLow": 4000,
+    "marketMedian": 6900,
+    "mercariKeyword": "WH-1000XM3",
+    "price": 6900,
+    "sellerNote": "SONYのワイヤレスノイズキャンセリングヘッドホン「WH-1000XM3」（本体）。メルカリの同等品（本体）の成約は20件超観測でき、成約帯は¥4,000〜¥9,999、中心は¥6,900前後です。ケースのみ等の付属品単品やジャンク品は除いた本体の成約で算出しています。イヤーパッドの状態や付属品で価格が動くため、購入時は状態表記の確認が必要です。",
+    "status": "active",
+    "title": "SONY WH-1000XM3 ワイヤレスヘッドホン"
   }
 ]
