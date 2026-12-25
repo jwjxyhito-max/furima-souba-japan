@@ -95,7 +95,7 @@ export function daysUntilStart(ev: SaleEvent, now: Date = new Date()): number {
 
 /**
  * セール・イベント一覧。公式発表で確認できたものだけを入れる。
- * （2026-12-24 更新）
+ * （2026-12-25 更新）
  */
 export const SALE_EVENTS: SaleEvent[] = [
   {
@@ -116,6 +116,16 @@ export const SALE_EVENTS: SaleEvent[] = [
     endAt: "2027-01-31T23:59:59+09:00",
     description:
       "対象ストアでの期間中の合計購入金額に応じてPayPayポイントを上乗せ付与。5,000円〜19,999円で+4%、2万円以上で+7%（付与上限3,500円相当、要エントリー）。超PayPay祭の次の大型企画。",
+    url: "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
+  },
+  {
+    id: "yahoo-shopping-brand-week-2027-02",
+    title: "Yahoo!ショッピング「ヤフショ Brand Week」",
+    platform: "yahoo",
+    startAt: "2027-02-09T12:00:00+09:00",
+    endAt: "2027-02-15T23:59:59+09:00",
+    description:
+      "対象ストア限定のブランド企画。ポイントキャンペーンは要エントリーで、対象商品を1点以上購入で+5%、1注文10,000円以上でもう+5%（各付与上限あり）。対象ストアで使えるクーポン（5,000円以上で500円OFF、50,000円以上で2,000円OFFなど）も配布される。キャンペーンページは2月9日12:00公開予定。",
     url: "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
   },
 ];
