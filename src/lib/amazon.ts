@@ -258,6 +258,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     asin: "B00WX57O7M",
   },
   {
+    name: "ドラゴンシールド マットスリーブ 標準サイズ ゴールド 100枚 AT-11006",
+    description:
+      "背面マットでシャッフルしやすく、メタリックなゴールドの背面が目を引く定番スリーブ100枚入り（63×88mm、厚さ120μm）。Dragon Shield製で、対戦用デッキの保護に。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マット ゴールド",
+    asin: "B07B8RJDXT",
+  },
+  {
     name: "Cardboard Gold プレミアム トップローダー 250枚 3×4インチ",
     description:
       "1985年創業の老舗Cardboard Gold製、標準サイズ（3×4インチ）カード用の硬質トップローダー250枚セット。35pt対応の超透明PVCで、まとめ買いして発送・保管に使うコレクターの消耗サプライです。",
@@ -629,6 +637,24 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ふつうの軽音部 13巻",
     asin: "4088853059",
   },
+  {
+    name: "ケントゥリア (11)（ジャンプコミックス）",
+    image: "https://img.hanmoto.com/bd/img/9784088854151_600.jpg",
+    description:
+      "2027年1月4日発売予定の最新刊。少年ジャンプ＋で連載中のダークファンタジーで、奴隷船から始まる物語の注目の巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ケントゥリア 11巻",
+    asin: "4088854152",
+  },
+  {
+    name: "ハイキュー!! キャラクターリミックス 絆 孤爪と黒尾（ジャンプコミックス）",
+    image: "https://img.hanmoto.com/bd/img/9784088852874_600.jpg",
+    description:
+      "2027年1月4日発売予定。音駒の孤爪研磨と黒尾鉄朗の絆に絞った特別編集版で、“コンビ”ステッカーと巻末の描き下ろしイラスト＆コメントが付く608ページの1冊です。",
+    category: "manga",
+    mercariKeyword: "ハイキュー キャラクターリミックス 孤爪と黒尾",
+    asin: "4088852877",
+  },
   // ---- 家電・時計・高単価 ----
   {
     name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
@@ -811,6 +837,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "AirPods Pro 3",
     asin: "B0FQFQDN6K",
+  },
+  {
+    name: "ソニー ワイヤレスヘッドホン WH-1000XM6 ブラック",
+    description:
+      "新プロセッサーQN3と12個のマイクで世界最高クラスのノイズキャンセリングをうたう、ソニーの最新フラッグシップ。最大30時間再生・折りたたみ対応で、先代XM5とのフリマ相場の見比べがいがある1台です。",
+    category: "premium",
+    mercariKeyword: "WH-1000XM6 ブラック",
+    asin: "B0F77PMC1P",
   },
 ];
 
