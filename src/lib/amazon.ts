@@ -646,15 +646,6 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ケントゥリア 11巻",
     asin: "4088854152",
   },
-  {
-    name: "ハイキュー!! キャラクターリミックス 絆 孤爪と黒尾（ジャンプコミックス）",
-    image: "https://img.hanmoto.com/bd/img/9784088852874_600.jpg",
-    description:
-      "2027年1月4日発売予定。音駒の孤爪研磨と黒尾鉄朗の絆に絞った特別編集版で、“コンビ”ステッカーと巻末の描き下ろしイラスト＆コメントが付く608ページの1冊です。",
-    category: "manga",
-    mercariKeyword: "ハイキュー キャラクターリミックス 孤爪と黒尾",
-    asin: "4088852877",
-  },
   // ---- 家電・時計・高単価 ----
   {
     name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
