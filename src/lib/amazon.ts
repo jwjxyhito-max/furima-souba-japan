@@ -321,6 +321,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "EOMMOE マグネットローダー 35pt",
     asin: "B09SP2CYJ6",
   },
+  {
+    name: "やのまん カードプロテクター ハードX ブラック 80枚入（66×92mm）",
+    description:
+      "硬厚素材とエンボス加工でシャッフルしやすく、背面が透けない2重カラー仕様のカラースリーブ80枚入り。スタンダードサイズ（63×88mm）対応で、対戦用デッキの保護に選ばれるやのまんの定番です。",
+    category: "collector",
+    mercariKeyword: "やのまん ハードX ブラック",
+    asin: "B0DX7JH6HC",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -494,6 +502,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "スコッティ フラワーボックス 長持ち 20箱",
     asin: "B0D1KH3MZ4",
+  },
+  {
+    name: "ライオン ルックプラス バスタブクレンジング 銀イオンプラス 詰め替え 2000ml ハーバルグリーンの香り",
+    description:
+      "浴槽にスプレーして60秒待って流すだけ、こすらず洗える浴槽洗剤の詰め替えウルトラジャンボ2000ml。銀イオンプラス配合でピンク汚れも防ぐ、年末の大掃除にも回せるライオンの定番です。",
+    category: "daily",
+    mercariKeyword: "ルックプラス バスタブクレンジング 詰め替え 2000ml",
+    asin: "B0C1N1NHTM",
   },
   // ---- 新刊コミック ----
   {
@@ -836,6 +852,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "WH-1000XM6 ブラック",
     asin: "B0F77PMC1P",
+  },
+  {
+    name: "カシオ G-SHOCK GMW-B5000D-1JF",
+    description:
+      "初代スクエアをフルメタル化した電波ソーラー＋Bluetooth搭載モデル。ITmediaのG-SHOCK売れ筋ランキングでも上位の定番で、フリマでも相場が安定している大人の1本です。",
+    category: "premium",
+    mercariKeyword: "G-SHOCK GMW-B5000D-1JF",
+    asin: "B07BL17CFT",
   },
 ];
 
