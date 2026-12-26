@@ -15,8 +15,17 @@ export const PR_BADGE = "【PR】";
 /** メルカリ アンバサダーのアフィリエイトID */
 export const MERCARI_AFID = "8894724555";
 
-/** キーワードからアンバサダーID付きのメルカリ検索URLを組み立てる */
+/**
+ * クリック計測用の中継URL。
+ * サイト内の /go/kw-<キーワード> を経由してからメルカリへ飛ばすことで、
+ * サイト経由のクリックを日時・キーワード・遷移元ページ付きで記録する。
+ */
 export function mercariSearchUrl(keyword: string): string {
+  return `/go/kw-${encodeURIComponent(keyword)}`;
+}
+
+/** 実際に飛ばす先（中継ルート側でのみ使う。afid・遷移先は従来通り） */
+export function mercariDirectSearchUrl(keyword: string): string {
   return `https://jp.mercari.com/search?keyword=${encodeURIComponent(keyword)}&afid=${MERCARI_AFID}`;
 }
 
