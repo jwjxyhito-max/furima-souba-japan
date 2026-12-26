@@ -2129,5 +2129,90 @@
     "sellerNote": "Technics（パナソニック）の完全ワイヤレスイヤホン「EAH-AZ80」。メルカリの同等品（本体セット）の成約は20件超観測でき、成約帯は¥10,000〜¥18,000、中心は¥13,000前後です。片耳のみやケースのみの出品も多いため、購入時は内容物の確認が必要です。",
     "status": "active",
     "title": "Technics EAH-AZ80 ワイヤレスイヤホン"
+  },
+  {
+    "category": "tcg",
+    "id": "raging-surf-1box",
+    "images": [
+      "/images/raging-surf-1box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-26",
+    "marketHigh": 16999,
+    "marketLow": 10500,
+    "marketMedian": 14300,
+    "mercariKeyword": "レイジングサーフ BOX",
+    "price": 14300,
+    "sellerNote": "ポケモンカードゲーム 強化拡張パック「レイジングサーフ」未開封1BOX。メルカリの同等品（単品1BOX）の成約は20件超観測でき、代表的な成約帯は¥10,500〜¥16,999、中心は¥14,300前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム レイジングサーフ 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "shingeki-1-34-set",
+    "images": [
+      "/images/shingeki-1-34-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-26",
+    "marketHigh": 15000,
+    "marketLow": 6200,
+    "marketMedian": 8300,
+    "mercariKeyword": "進撃の巨人 全巻セット",
+    "price": 8300,
+    "sellerNote": "『進撃の巨人』1〜34巻 全巻セット（諫山創）。メルカリの同等品（全34巻揃い）の成約は20件超観測でき、代表的な成約帯は¥6,200〜¥15,000、中心は¥8,300前後です。初版・帯付きや関連本付きのセットは上振れするため、購入時は初版の冊数や付属品の確認が必要です。",
+    "status": "active",
+    "title": "進撃の巨人 1〜34巻 全巻セット 諫山創"
+  },
+  {
+    "category": "game",
+    "id": "pokemon-shield-switch",
+    "images": [
+      "/images/pokemon-shield-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-26",
+    "marketHigh": 4500,
+    "marketLow": 3033,
+    "marketMedian": 3600,
+    "mercariKeyword": "ポケモン シールド Switch",
+    "price": 3600,
+    "sellerNote": "Nintendo Switch『ポケットモンスター シールド』通常版ソフト。メルカリの同等品（ソフト単品）の成約は20件超観測でき、成約帯は¥3,033〜¥4,500、中心は¥3,600前後に密集しています。エキスパンションパス同梱版やダブルパックとは価格帯が異なるため、購入時は版とケースの有無の確認が必要です。",
+    "status": "active",
+    "title": "ポケットモンスター シールド Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-strike-freedom-gundam",
+    "images": [
+      "/images/rg-strike-freedom-gundam-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-26",
+    "marketHigh": 6250,
+    "marketLow": 3620,
+    "marketMedian": 4500,
+    "mercariKeyword": "RG ストライクフリーダムガンダム",
+    "price": 4500,
+    "sellerNote": "バンダイ RG 1/144 ZGMF-X20A ストライクフリーダムガンダム（ガンプラ、通常版）。メルカリの同等品の成約は20件超観測でき、成約帯は¥3,620〜¥6,250、中心は¥4,500前後です。天空の翼セットやチタニウムフィニッシュ等の限定版とは価格が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "RG 1/144 ストライクフリーダムガンダム ガンプラ"
+  },
+  {
+    "category": "fashion",
+    "id": "new-balance-2002r",
+    "images": [
+      "/images/new-balance-2002r-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-26",
+    "marketHigh": 15000,
+    "marketLow": 3500,
+    "marketMedian": 9000,
+    "mercariKeyword": "ニューバランス 2002R",
+    "price": 9000,
+    "sellerNote": "New Balanceのスニーカー「2002R（M2002R系）」。メルカリの成約は20件超観測でき、代表的な成約帯は¥3,500〜¥15,000、中心は¥9,000前後です。カラー・サイズ・使用感で価格差が大きいモデルです。ブランド品のため、購入時は出品者情報や商品写真をよく確認してください。",
+    "status": "active",
+    "title": "New Balance 2002R スニーカー"
   }
 ]
