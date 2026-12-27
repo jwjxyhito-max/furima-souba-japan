@@ -671,6 +671,22 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ケントゥリア 11巻",
     asin: "4088854152",
   },
+  {
+    name: "僕とロボコ (29)（ジャンプコミックス）",
+    description:
+      "2027年1月4日発売予定の最新刊。週刊少年ジャンプ連載のギャグ漫画で、今巻は表紙パロディも話題です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "僕とロボコ 29巻",
+    asin: "4088853318",
+  },
+  {
+    name: "ひらやすみ (11)（ビッグコミックス）",
+    description:
+      "2026年12月28日発売予定の最終巻。累計180万部突破、2027年1月からTVアニメも始まる人気作の完結巻です。対象書店では全巻収納BOXの配布キャンペーンも。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "ひらやすみ 11巻",
+    asin: "4098641968",
+  },
   // ---- 家電・時計・高単価 ----
   {
     name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
@@ -869,6 +885,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "G-SHOCK GMW-B5000D-1JF",
     asin: "B07BL17CFT",
+  },
+  {
+    name: "カシオ G-SHOCK GA-B2100-1A1JF",
+    description:
+      "八角形ベゼルの「カシオーク」にBluetoothとタフソーラーを載せた上位モデル。電池交換の手間がなくスマホ連携もできる、1万円超の定番人気モデルで、フリマでも相場が安定しています。",
+    category: "premium",
+    mercariKeyword: "G-SHOCK GA-B2100-1A1JF",
+    asin: "B09YGL9NPG",
   },
 ];
 
