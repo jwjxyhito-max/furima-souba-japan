@@ -95,9 +95,19 @@ export function daysUntilStart(ev: SaleEvent, now: Date = new Date()): number {
 
 /**
  * セール・イベント一覧。公式発表で確認できたものだけを入れる。
- * （2026-12-25 更新）
+ * （2026-12-27 更新）
  */
 export const SALE_EVENTS: SaleEvent[] = [
+  {
+    id: "mercari-cho-mercari-ichi-2027-02",
+    title: "超メルカリ市",
+    platform: "mercari",
+    startAt: "2027-02-25T08:00:00+09:00",
+    endAt: "2027-03-16T23:59:59+09:00",
+    description:
+      "メルカリ最大級のアプリイベントの次回開催（メルカリShops公式の販促カレンダーで告知）。土日限定のお買い物クーポン（購入金額の10%ポイント還元、上限400ポイント）や、1等10,000ポイントの毎日くじなどが予定され、エントリーは2月18日10:00開始予定。期間中はメルカリ全体の露出が増えるため、出品・購入とも狙い目。",
+    url: "https://jp-news.mercari.com/mercari-shops/info/54021",
+  },
   {
     id: "amazon-nenmatsu-point-matsuri-2026",
     title: "Amazon 年末ポイント祭り",
