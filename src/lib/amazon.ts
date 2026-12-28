@@ -338,6 +338,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "やのまん ハードX ブラック",
     asin: "B0DX7JH6HC",
   },
+  {
+    name: "やのまん カードプロテクター オーバーガードZ Jr. 50枚入（64×91mm）",
+    description:
+      "スモールサイズ（59×86mm）カード用スリーブの上から被せる、最硬クラスのオーバースリーブ50枚入り。インナーガードJr.と合わせて使う、遊戯王など小さめカードの保護の定番です。",
+    category: "collector",
+    mercariKeyword: "やのまん オーバーガードZ Jr",
+    asin: "B0CDGSQ527",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -519,6 +527,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "ルックプラス バスタブクレンジング 詰め替え 2000ml",
     asin: "B0C1N1NHTM",
+  },
+  {
+    name: "スコッティ フラワーパック 3倍長持ち トイレットペーパー ダブル 75m 12ロール",
+    description:
+      "1ロール75mで通常の約3倍長持ちし、12ロールで36ロール分の長さになるトイレットペーパー。交換の手間と収納スペースを減らせる、まとめ買い需要が高い日本製紙クレシアの定番です。",
+    category: "daily",
+    mercariKeyword: "スコッティ 3倍長持ち トイレットペーパー 12ロール",
+    asin: "B085GDK3FH",
   },
   // ---- 新刊コミック ----
   {
@@ -893,6 +909,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "G-SHOCK GA-B2100-1A1JF",
     asin: "B09YGL9NPG",
+  },
+  {
+    name: "ソニー ワイヤレスノイズキャンセリングイヤホン WF-1000XM5",
+    description:
+      "統合プロセッサーV2とQN2eで高いノイズキャンセリングを実現した完全ワイヤレスイヤホン。価格.comやBCNの売れ筋でも上位の定番で、後継機が出た分、フリマ相場との見比べがいがある1台です。",
+    category: "premium",
+    mercariKeyword: "WF-1000XM5",
+    asin: "B0CBKQZXT7",
   },
 ];
 
