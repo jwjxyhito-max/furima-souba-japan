@@ -95,7 +95,7 @@ export function daysUntilStart(ev: SaleEvent, now: Date = new Date()): number {
 
 /**
  * セール・イベント一覧。公式発表で確認できたものだけを入れる。
- * （2026-12-27 更新）
+ * （2026-12-28 更新）
  */
 export const SALE_EVENTS: SaleEvent[] = [
   {
@@ -117,6 +117,16 @@ export const SALE_EVENTS: SaleEvent[] = [
     description:
       "年末のポイント還元キャンペーン。「ポイントDEAL」バッジの付いた対象商品はポイント還元が高めで、週末には「ダブルポイント」バッジ対象商品のポイントが最大2倍になる企画も重なる（1注文7,000円以上などの条件あり）。初売り前の買い回りに。",
     url: "https://www.amazon.co.jp/b?node=206531287051",
+  },
+  {
+    id: "amazon-hatsuuri-2027-01",
+    title: "Amazon 初売り",
+    platform: "amazon",
+    startAt: "2027-01-03T09:00:00+09:00",
+    endAt: "2027-01-07T23:59:59+09:00",
+    description:
+      "Amazonの年始セール（2026年12月27日にアマゾンジャパンが公式発表）。テーマは「いい一年を、笑顔で始めよう。」で、レビュー星3.5以上の商品を中心にAmazonデバイス・家電・日用品・ファッション・食品などがセール価格に。福袋の発売やプレミアムブランドセールも実施。ポイントアップキャンペーンはエントリー（12月29日0:00開始）のうえ期間中に合計10,000円（税込）以上購入で最大5,000ポイント還元。",
+    url: "https://www.amazon.co.jp/hatsuuri",
   },
   {
     id: "yahoo-shopping-bakugai-week-2027-01",
