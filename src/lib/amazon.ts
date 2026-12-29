@@ -346,6 +346,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "やのまん オーバーガードZ Jr",
     asin: "B0CDGSQ527",
   },
+  {
+    name: "ドラゴンシールド マットスリーブ 標準サイズ ブルー 100枚 AT-11003",
+    description:
+      "背面マットでシャッフルしやすく、厚さ120μmの定番スリーブ100枚入り（63×88mm）。既存のサファイア・ブラック・ゴールドと並ぶDragon Shieldの定番カラーで、対戦用デッキの保護に。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マット ブルー",
+    asin: "B00WX57OKY",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -536,6 +544,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "スコッティ 3倍長持ち トイレットペーパー 12ロール",
     asin: "B085GDK3FH",
   },
+  {
+    name: "ファブリーズ 消臭+除菌 PREMIUM 清潔なランドリーの香り 詰め替え 超特大 1240mL",
+    description:
+      "消臭＋除菌成分最高レベル配合の布用消臭スプレー、つめかえ用4回分の超特大1240mL。洗いにくい寝具や衣類のニオイ対策に毎日使うものだからこそ、まとめ買い需要が高いP&Gの定番です。",
+    category: "daily",
+    mercariKeyword: "ファブリーズ プレミアム 詰め替え 1240mL",
+    asin: "B0F3D2PSFP",
+  },
   // ---- 新刊コミック ----
   {
     name: "WIND BREAKER (28)（少年マガジンKC）",
@@ -702,6 +718,15 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "manga",
     mercariKeyword: "ひらやすみ 11巻",
     asin: "4098641968",
+  },
+  {
+    name: "マリッジトキシン (20)（ジャンプコミックス）",
+    image: "https://img.hanmoto.com/bd/img/9784088853390_600.jpg",
+    description:
+      "2027年1月4日発売予定の最新刊。TVアニメ第2期が翌1月5日から放送開始で、原作とアニメが同時に動き出すタイミングの注目巻です。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "マリッジトキシン 20巻",
+    asin: "4088853393",
   },
   // ---- 家電・時計・高単価 ----
   {
