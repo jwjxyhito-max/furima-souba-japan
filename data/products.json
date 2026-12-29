@@ -1407,12 +1407,12 @@
     ],
     "links": [],
     "listedAt": "2026-12-17",
-    "marketHigh": 22860,
-    "marketLow": 5200,
-    "marketMedian": 8350,
+    "marketHigh": 17000,
+    "marketLow": 6000,
+    "marketMedian": 10000,
     "mercariKeyword": "ダンダダン 全巻セット",
-    "price": 8350,
-    "sellerNote": "『ダンダダン』全巻セット（龍幸伸、既刊26巻）。メルカリの同等品（20巻以上が揃った全巻相当セット）の成約は20件観測でき、成約帯は¥5,200〜¥22,860、中心は¥8,350前後です。揃っている巻数や初版・帯付き、新品未開封の巻があるかどうかで価格が大きく動くため、購入時は巻数と状態の確認が必要です。",
+    "price": 10000,
+    "sellerNote": "『ダンダダン』全巻セット（龍幸伸、既刊26巻）。メルカリの同等品（20巻以上が揃った全巻相当セット）の成約は20件超観測でき、代表的な成約帯は¥6,000〜¥17,000、中心は¥10,000前後です。最新巻まで揃ったセットは¥11,000前後に集まっています。揃っている巻数や初版・帯付き、新品未開封の巻があるかどうかで価格が大きく動くため、購入時は巻数と状態の確認が必要です。",
     "status": "active",
     "title": "ダンダダン 全巻セット 龍幸伸"
   },
@@ -2384,5 +2384,90 @@
     "sellerNote": "JBLのポータブルBluetoothスピーカー「Flip 6」本体。メルカリの同等品（本体、動作確認済み）の成約は20件観測でき、成約帯は¥7,000〜¥12,999、中心は¥9,900前後です。カラーや付属品の有無、ジャンク品かどうかで価格差が大きいモデルです。",
     "status": "active",
     "title": "JBL Flip 6 ポータブルBluetoothスピーカー"
+  },
+  {
+    "category": "tcg",
+    "id": "kokuen-no-shihai-box-page",
+    "images": [
+      "/images/kokuen-no-shihai-box-page-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-29",
+    "marketHigh": 20000,
+    "marketLow": 16500,
+    "marketMedian": 18000,
+    "mercariKeyword": "黒炎の支配者 BOX",
+    "price": 18000,
+    "sellerNote": "ポケモンカードゲーム 拡張パック「黒炎の支配者」未開封1BOX。メルカリの同等品（単品1BOX）の成約は20件超観測でき、代表的な成約帯は¥16,500〜¥20,000、中心は¥18,000前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム 黒炎の支配者 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "oshinoko-1-16-set",
+    "images": [
+      "/images/oshinoko-1-16-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-29",
+    "marketHigh": 4500,
+    "marketLow": 2400,
+    "marketMedian": 3300,
+    "mercariKeyword": "推しの子 全巻セット",
+    "price": 3300,
+    "sellerNote": "『推しの子』1〜16巻 全巻セット（赤坂アカ・横槍メンゴ、完結）。メルカリの同等品（全16巻揃い）の成約は20件超観測でき、代表的な成約帯は¥2,400〜¥4,500、中心は¥3,300前後です。初版・帯付きや特典付きの完備品は上振れするため、購入時は初版の冊数や帯の有無の確認が必要です。",
+    "status": "active",
+    "title": "推しの子 1〜16巻 全巻セット 赤坂アカ・横槍メンゴ"
+  },
+  {
+    "category": "game",
+    "id": "nintendo-switch-sports",
+    "images": [
+      "/images/nintendo-switch-sports-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-29",
+    "marketHigh": 5000,
+    "marketLow": 4400,
+    "marketMedian": 4700,
+    "mercariKeyword": "Nintendo Switch Sports",
+    "price": 4700,
+    "sellerNote": "Nintendo Switch『Nintendo Switch Sports』ソフト。メルカリの同等品の成約は20件超観測でき、成約帯は¥4,400〜¥5,000、中心は¥4,700前後に密集しています。レッグバンド同梱かどうかで内容が変わり、Switch 2向けの続編（Sports Resort）とは別商品のため、購入時は版と付属品の確認が必要です。",
+    "status": "active",
+    "title": "Nintendo Switch Sports Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "mg-zz-gundam-verka",
+    "images": [
+      "/images/mg-zz-gundam-verka-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-29",
+    "marketHigh": 11000,
+    "marketLow": 8200,
+    "marketMedian": 9300,
+    "mercariKeyword": "MG ZZガンダム Ver.Ka",
+    "price": 9300,
+    "sellerNote": "バンダイ MG 1/100 MSZ-010 ZZガンダム Ver.Ka（ガンプラ）。メルカリの同等品（通常版）の成約は20件超観測でき、成約帯は¥8,200〜¥11,000、中心は¥9,300前後です。強化型やフルアーマー版、クリアカラー等の限定版とは価格が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "MG 1/100 MSZ-010 ZZガンダム Ver.Ka ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "dyson-supersonic",
+    "images": [
+      "/images/dyson-supersonic-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-29",
+    "marketHigh": 24500,
+    "marketLow": 6000,
+    "marketMedian": 11000,
+    "mercariKeyword": "ダイソン Supersonic ヘアドライヤー",
+    "price": 11000,
+    "sellerNote": "ダイソン（Dyson）のヘアドライヤー「Supersonic」シリーズの本体。メルカリの同等品（動作する本体）の成約は20件超観測でき、代表的な成約帯は¥6,000〜¥24,500、中心は¥11,000前後です。型番・世代（HD01〜HD17等）や付属アタッチメント、新品未開封かどうかで価格差が大きく、ジャンク品も混ざるため、購入時は型番と動作状態をよく確認してください。",
+    "status": "active",
+    "title": "ダイソン Supersonic ヘアドライヤー"
   }
 ]
