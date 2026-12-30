@@ -354,6 +354,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ドラゴンシールド マット ブルー",
     asin: "B00WX57OKY",
   },
+  {
+    name: "ドラゴンシールド マットスリーブ 標準サイズ マゼンタ 100枚 AT-11026",
+    description:
+      "背面マットでシャッフルしやすく、鮮やかなマゼンタの背面が目を引く定番スリーブ100枚入り（63×88mm、厚さ120μm）。Dragon Shield製で、対戦用デッキの保護に。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マット マゼンタ",
+    asin: "B078SVTDQ9",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -728,6 +736,15 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "マリッジトキシン 20巻",
     asin: "4088853393",
   },
+  {
+    name: "グレイキースの魔界語訳録 (1)（ジャンプコミックス）",
+    image: "https://img.hanmoto.com/bd/img/9784088853307_600.jpg",
+    description:
+      "2027年1月4日発売予定の第1巻。『キメツ学園！』の帆上夏希が週刊少年ジャンプで連載する新作で、帯には『鬼滅の刃』の吾峠呼世晴の推薦コメントも。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "グレイキースの魔界語訳録 1巻",
+    asin: "408885330X",
+  },
   // ---- 家電・時計・高単価 ----
   {
     name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
@@ -942,6 +959,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "WF-1000XM5",
     asin: "B0CBKQZXT7",
+  },
+  {
+    name: "Anker Soundcore Liberty 5 ミッドナイトブラック（A3957）",
+    description:
+      "ウルトラノイズキャンセリング3.0とハイレゾ対応の完全ワイヤレスイヤホン（型番A3957）。ケース込み最大48時間再生で、Amazonのイヤホン売れ筋でも上位の1万円超モデル。フリマ相場との見比べがいがある1台です。",
+    category: "premium",
+    mercariKeyword: "Soundcore Liberty 5",
+    asin: "B0DRVB48LJ",
   },
 ];
 
