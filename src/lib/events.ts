@@ -95,7 +95,7 @@ export function daysUntilStart(ev: SaleEvent, now: Date = new Date()): number {
 
 /**
  * セール・イベント一覧。公式発表で確認できたものだけを入れる。
- * （2026-12-28 更新）
+ * （2026-12-30 更新）
  */
 export const SALE_EVENTS: SaleEvent[] = [
   {
@@ -127,6 +127,16 @@ export const SALE_EVENTS: SaleEvent[] = [
     description:
       "Amazonの年始セール（2026年12月27日にアマゾンジャパンが公式発表）。テーマは「いい一年を、笑顔で始めよう。」で、レビュー星3.5以上の商品を中心にAmazonデバイス・家電・日用品・ファッション・食品などがセール価格に。福袋の発売やプレミアムブランドセールも実施。ポイントアップキャンペーンはエントリー（12月29日0:00開始）のうえ期間中に合計10,000円（税込）以上購入で最大5,000ポイント還元。",
     url: "https://www.amazon.co.jp/hatsuuri",
+  },
+  {
+    id: "yahoo-auctions-toreca-campaign-2027-01",
+    title: "Yahoo!オークション「トレカキャンペーン」",
+    platform: "yahoo",
+    startAt: "2027-01-08T12:00:00+09:00",
+    endAt: "2027-01-29T11:59:00+09:00",
+    description:
+      "Yahoo!オークションのトレカ出品キャンペーン（公式トピックスで告知）。キャンペーンページからエントリーして対象カテゴリ（ポケモンカードゲーム、遊戯王OCG、ドラゴンボールスーパーカードゲーム フュージョンワールド、ONE PIECEカードゲーム、Magic: The Gathering）のトレカを出品し、落札されると落札システム利用料が0円になる。今回は鑑定付き以外の出品も対象で、トレカを売る側は手数料負担なしで出品できる期間。",
+    url: "https://auctions.yahoo.co.jp/recommend/topics/20261225/0001/",
   },
   {
     id: "yahoo-shopping-bakugai-week-2027-01",
