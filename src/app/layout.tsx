@@ -71,6 +71,56 @@ const RELATED_SITES = [
     url: "https://toreka-chusen-web.vercel.app/",
     desc: "ポケカ・ワンピ・遊戯王などの抽選・予約情報ナビ",
   },
+  {
+    name: "メルカリ掘り出し物ナビ",
+    url: "https://horidashi.jakusha-no-tatakai.com/",
+    desc: "メルカリで相場より安い漫画初版・トレカ・フィギュアの探し方ガイド",
+  },
+  {
+    name: "ポケカ相場割れナビ",
+    url: "https://ware.jakusha-no-tatakai.com/",
+    desc: "成約相場より10%以上安いPSA10ポケカを毎日チェック",
+  },
+  {
+    name: "ポケモン人気ランキング",
+    url: "https://ninki.jakusha-no-tatakai.com/",
+    desc: "公式投票3回分のポケモン人気ランキングと相場情報",
+  },
+  {
+    name: "成約相場ナビ",
+    url: "https://seiyaku.jakusha-no-tatakai.com/",
+    desc: "トレカ・漫画などの成約相場（売れた価格）の中央値ナビ",
+  },
+  {
+    name: "トレカ買取価格DB",
+    url: "https://kaitori.jakusha-no-tatakai.com/",
+    desc: "トレカの買取価格を店舗別に比較できるデータベース",
+  },
+  {
+    name: "PSA鑑定ナビ",
+    url: "https://psa.jakusha-no-tatakai.com/",
+    desc: "PSA・ARS・CGC・BGSの鑑定費用と納期を公式データで比較",
+  },
+  {
+    name: "NARUTO CARD DB",
+    url: "https://naruto-card-db.vercel.app/",
+    desc: "NARUTOカードゲームのカードデータベース",
+  },
+  {
+    name: "NARUTO裏の裏ナビ",
+    url: "https://naruto.jakusha-no-tatakai.com/",
+    desc: "NARUTOカードゲームのルール・リーダー・イベント攻略ナビ",
+  },
+  {
+    name: "JCS締切ナビ",
+    url: "https://jcs.jakusha-no-tatakai.com/",
+    desc: "ジャンプキャラクターズストアの抽選・応募者全員サービス・受注の締切ナビ",
+  },
+  {
+    name: "受注・全員サービス相場ナビ",
+    url: "https://oubo.jakusha-no-tatakai.com/",
+    desc: "受注生産・応募者全員サービスの成約相場と締切を追うナビ",
+  },
 ] as const;
 
 export default function RootLayout({
