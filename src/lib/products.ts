@@ -43,8 +43,9 @@ const MERCARI_AFID = "8894724555";
  * サイト内の /go/<商品ID> を経由してからメルカリへ飛ばすことで、
  * サイト経由のクリックを日時・商品ID・遷移元ページ付きで記録する。
  */
-export function mercariSearchUrl(product: Product): string {
-  return `/go/${product.id}`;
+export function mercariSearchUrl(product: Product, from?: string): string {
+  const base = `/go/${product.id}`;
+  return from ? `${base}?from=${encodeURIComponent(from)}` : base;
 }
 
 /** 実際に飛ばす先（中継ルート側でのみ使う。afid・遷移先は従来通り） */

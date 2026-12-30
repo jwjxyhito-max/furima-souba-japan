@@ -17,7 +17,7 @@ return (
 </p>
 <div className="supplies-grid">
 {supplies.map((item) => (
-<AmazonProductCard key={item.name} product={item} />
+<AmazonProductCard key={item.name} product={item} from="/" />
 ))}
 </div>
 <p className="supplies-more">

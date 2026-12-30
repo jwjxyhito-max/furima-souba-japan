@@ -12,8 +12,10 @@ type AmazonProduct,
 */
 export default function AmazonProductCard({
 product,
+from,
 }: {
 product: AmazonProduct;
+from?: string;
 }) {
 return (
 <div className="supply-card">
@@ -32,7 +34,7 @@ className="supply-image"
 <h3 className="supply-name">{product.name}</h3>
 <p className="supply-desc">{product.description}</p>
 <a
-href={mercariSearchUrl(product.mercariKeyword)}
+href={mercariSearchUrl(product.mercariKeyword, from)}
 target="_blank"
 rel="noopener noreferrer sponsored"
 className="mercari-link"

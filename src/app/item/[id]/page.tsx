@@ -137,6 +137,48 @@ export default async function ItemPage({
 
       {product.amazonAsin && <AmazonPriceButton asin={product.amazonAsin} />}
 
+      {product.category === "tcg" && (
+        <section className="item-note">
+          <h2>買取価格と見比べる</h2>
+          <p>
+            フリマで売る前に、買取店の公表価格も確認できます。姉妹サイト{" "}
+            <a
+              href="https://kaitori-navi-wine.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              トレカ買取価格DB
+            </a>
+            では、ポケモンカード・遊戯王・ワンピースカードの買取価格を店舗別に比較できます。NARUTOカードの相場は{" "}
+            <a
+              href="https://kaitori-navi-wine.vercel.app/naruto.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              NARUTO旧カード相場
+            </a>
+            にまとめています。
+          </p>
+        </section>
+      )}
+
+      {product.category === "manga" && (
+        <section className="item-note">
+          <h2>書店特典と見比べる</h2>
+          <p>
+            同じ漫画でも書店によって付く特典が違います。姉妹サイト{" "}
+            <a
+              href="https://manga-tokuten.jp/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              漫画特典ナビ
+            </a>
+            で書店別の特典・初版情報を確認できます。
+          </p>
+        </section>
+      )}
+
       <section className="item-note">
         <h2>カナの見立て</h2>
         <p>{product.sellerNote}</p>
@@ -150,7 +192,7 @@ export default async function ItemPage({
         <h2>この商品を見る</h2>
         {market && (
           <a
-            href={mercariSearchUrl(product)}
+            href={mercariSearchUrl(product, `/item/${product.id}`)}
             target="_blank"
             rel="noopener noreferrer sponsored"
             className="buy-button"

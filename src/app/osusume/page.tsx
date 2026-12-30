@@ -59,7 +59,7 @@ return (
 <p className="supplies-lead">{cat.blurb}</p>
 <div className="supplies-grid">
 {items.map((item) => (
-<AmazonProductCard key={item.name} product={item} />
+<AmazonProductCard key={item.name} product={item} from="/osusume" />
 ))}
 </div>
 </section>

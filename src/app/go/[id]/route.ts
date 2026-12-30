@@ -17,13 +17,21 @@ export async function GET(
 ) {
   const { id } = await params;
 
+  // リンク側に埋め込まれた遷移元ページ識別子（?from=/item/<id> 等）。
+  // Referer に頼らずページ別集計するために使う。不正な値は無視して
+  // Referer ベースの記録にフォールバックする。
+  const fromRaw = new URL(request.url).searchParams.get("from") ?? "";
+  const fromPage = /^\/[A-Za-z0-9/_-]*$/.test(fromRaw)
+    ? fromRaw.slice(0, 200)
+    : undefined;
+
   if (id.startsWith("kw-")) {
     const keyword = id.slice(3);
     if (!keyword) {
       return NextResponse.redirect(new URL("/", request.url), 302);
     }
     try {
-      await recordClick(request, keyword);
+      await recordClick(request, keyword, fromPage);
     } catch {
       // 記録に失敗しても遷移は止めない
     }
@@ -35,7 +43,7 @@ export async function GET(
     return NextResponse.redirect(new URL("/", request.url), 302);
   }
   try {
-    await recordClick(request, product.id);
+    await recordClick(request, product.id, fromPage);
   } catch {
     // 記録に失敗しても遷移は止めない
   }
