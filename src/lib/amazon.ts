@@ -363,6 +363,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ドラゴンシールド マット マゼンタ",
     asin: "B078SVTDQ9",
   },
+  {
+    name: "Ultimate Guard Katana スリーブ スタンダードサイズ ブラック 100枚（UGD010112）",
+    description:
+      "日本製のプレミアムスリーブKatanaのスタンダードサイズ（66×91mm）100枚入り。シャッフルしやすさと耐久性で対戦プレイヤーに選ばれる定番で、ヨドバシ等のスリーブ売れ筋でも常連です。背面は不透明なブラックで透けにくいのも特徴です。",
+    category: "collector",
+    mercariKeyword: "Katana スリーブ ブラック 100枚",
+    asin: "B00J5H1DNM",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -560,6 +568,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "ファブリーズ プレミアム 詰め替え 1240mL",
     asin: "B0F3D2PSFP",
+  },
+  {
+    name: "ウタマロクリーナー 詰替 350ml Amazon限定お得3袋セット",
+    description:
+      "キッチン・浴室・トイレ・床まで水拭きできる場所に1本で使える中性住宅用クリーナーの詰替350ml×3袋セット（Amazon限定）。年末の大掃除で家中をまとめて掃除する時期に買い置きが効く、まとめ買い需要が高い東邦の定番です。",
+    category: "daily",
+    mercariKeyword: "ウタマロクリーナー 詰め替え 350ml",
+    asin: "B0DLBF5QYL",
   },
   // ---- 新刊コミック ----
   {
@@ -968,6 +984,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "Soundcore Liberty 5",
     asin: "B0DRVB48LJ",
+  },
+  {
+    name: "BALMUDA The Toaster ショコラ K11A-CW",
+    description:
+      "5ccの水を使うスチームと精密な温度制御で、外はカリッと中はもっちり焼き上げるバルミューダの定番トースター（K11Aのショコラ）。マイベストのスチームトースター比較でも上位の人気モデルで、フリマでも中古相場が動きやすい1台です。",
+    category: "premium",
+    mercariKeyword: "BALMUDA The Toaster K11A",
+    asin: "B0CJM54NK3",
   },
 ];
 
