@@ -1747,12 +1747,12 @@
     ],
     "links": [],
     "listedAt": "2026-12-21",
-    "marketHigh": 10000,
-    "marketLow": 6500,
-    "marketMedian": 7200,
+    "marketHigh": 9999,
+    "marketLow": 7300,
+    "marketMedian": 8500,
     "mercariKeyword": "チェンソーマン 全巻セット",
-    "price": 7200,
-    "sellerNote": "『チェンソーマン』1〜24巻 全巻セット（藤本タツキ）。メルカリの同等品（1〜24巻揃い）の成約は16件観測でき、成約帯は¥6,500〜¥10,000、中心は¥7,200前後です。初版・帯付きや関連本付きのセットは上振れするため、購入時は内容の確認が必要です。",
+    "price": 8500,
+    "sellerNote": "『チェンソーマン』1〜24巻 全巻セット（藤本タツキ）。メルカリの同等品（1〜24巻揃い）の成約は20件観測でき、成約帯は¥7,300〜¥9,999、中心は¥8,500前後です（2026-12-31観測で中心が前回¥7,200から上昇）。初版・帯付きや関連本付きのセットは上振れするため、購入時は内容の確認が必要です。",
     "status": "active",
     "title": "チェンソーマン 1〜24巻 全巻セット 藤本タツキ"
   },
@@ -2554,5 +2554,90 @@
     "images": [
       "/images/bose-qc-earbuds-ii-1.jpg"
     ]
+  },
+  {
+    "category": "tcg",
+    "id": "wild-force-box",
+    "images": [
+      "/images/wild-force-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-31",
+    "marketHigh": 14000,
+    "marketLow": 9999,
+    "marketMedian": 11500,
+    "mercariKeyword": "ワイルドフォース BOX",
+    "price": 11500,
+    "sellerNote": "ポケモンカードゲーム 拡張パック「ワイルドフォース」未開封1BOX。メルカリの同等品（単品1BOX）の成約は20件観測でき、成約帯は¥9,999〜¥14,000、中心は¥11,500前後と回転の実績が大きい商品です。シュリンクの有無で価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム ワイルドフォース 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "gotoubun-no-hanayome-set",
+    "images": [
+      "/images/gotoubun-no-hanayome-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-31",
+    "marketHigh": 5000,
+    "marketLow": 1000,
+    "marketMedian": 2090,
+    "mercariKeyword": "五等分の花嫁 全巻セット",
+    "price": 2090,
+    "sellerNote": "『五等分の花嫁』1〜14巻 全巻セット（春場ねぎ）。メルカリの同等品の成約は20件観測でき、成約帯は¥1,000〜¥5,000、中心は¥2,090前後です。中心価格は低めの価格帯ですが、成約がコンスタントに出ている回転の速いタイトルです。フルカラー版とは別版のため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "五等分の花嫁 1〜14巻 全巻セット 春場ねぎ"
+  },
+  {
+    "category": "game",
+    "id": "fire-emblem-engage-switch",
+    "images": [
+      "/images/fire-emblem-engage-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-31",
+    "marketHigh": 7887,
+    "marketLow": 4400,
+    "marketMedian": 5696,
+    "mercariKeyword": "ファイアーエムブレム エンゲージ Switch",
+    "price": 5696,
+    "sellerNote": "Nintendo Switch『ファイアーエムブレム エンゲージ』通常版ソフト。メルカリの同等品（ソフト単品）の成約は20件観測でき、成約帯は¥4,400〜¥7,887、中心は¥5,696前後です。限定版（Elyos Collection）とは価格帯が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "ファイアーエムブレム エンゲージ Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "rg-gundam-mk2",
+    "images": [
+      "/images/rg-gundam-mk2-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-31",
+    "marketHigh": 7669,
+    "marketLow": 3200,
+    "marketMedian": 4516,
+    "mercariKeyword": "RG ガンダムMk-II",
+    "price": 4516,
+    "sellerNote": "バンダイ RG 1/144 RX-178 ガンダムMk-II（ガンプラ、エゥーゴ仕様／ティターンズ仕様）。メルカリの同等品（通常版キット）の成約は20件観測でき、成約帯は¥3,200〜¥7,669、中心は¥4,516前後です。MG版やHG版とは別商品のため、購入時はグレードの確認が必要です。",
+    "status": "active",
+    "title": "RG 1/144 RX-178 ガンダムMk-II ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "dualsense-ps5",
+    "images": [
+      "/images/dualsense-ps5-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2026-12-31",
+    "marketHigh": 8700,
+    "marketLow": 3200,
+    "marketMedian": 5950,
+    "mercariKeyword": "DualSense PS5 コントローラー",
+    "price": 5950,
+    "sellerNote": "PlayStation5用ワイヤレスコントローラー「DualSense」単品。メルカリの同等品（通常モデル）の成約は20件観測でき、成約帯は¥3,200〜¥8,700、中心は¥5,950前後です。DualSense EdgeやAccessコントローラーとは別モデルで、ジャンク・ドリフトありの個体は下振れするため、購入時は状態表記の確認が必要です。",
+    "status": "active",
+    "title": "PlayStation5 DualSense ワイヤレスコントローラー"
   }
 ]
