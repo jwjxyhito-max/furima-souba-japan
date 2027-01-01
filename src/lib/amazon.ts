@@ -371,6 +371,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "Katana スリーブ ブラック 100枚",
     asin: "B00J5H1DNM",
   },
+  {
+    name: "ドラゴンシールド マットデュアルスリーブ 標準サイズ Valor 100枚 AT-15059",
+    description:
+      "内側が黒の二層構造で裏面が完全に透けないMatte Dualシリーズの100枚入り（63×88mm）。背面マットでシャッフルしやすく、両面カードを使うデッキでも安心なDragon Shieldの定番です。公式カタログでAT-15059＝Valorと確認できるモデルです。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マットデュアル Valor",
+    asin: "B0C7HN3XL9",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -576,6 +584,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "daily",
     mercariKeyword: "ウタマロクリーナー 詰め替え 350ml",
     asin: "B0DLBF5QYL",
+  },
+  {
+    name: "カビキラー カビ取り剤 本体1000g＋付け替え用1000g お掃除手袋付き",
+    description:
+      "特大サイズ1000gの本体と付け替え用1000gに、お掃除用手袋が付いたセット。強力浸透成分でゴムパッキンの黒カビまで効くジョンソンの定番で、年末の大掃除で浴室をまとめてケアする時期に買い置きが効く、まとめ買い需要が高いセットです。",
+    category: "daily",
+    mercariKeyword: "カビキラー 1000g 本体 付け替え",
+    asin: "B08HM7PW6M",
   },
   // ---- 新刊コミック ----
   {
@@ -992,6 +1008,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "BALMUDA The Toaster K11A",
     asin: "B0CJM54NK3",
+  },
+  {
+    name: "シチズン Q&Q 腕時計 デジタル 電波ソーラー MHS5-200",
+    description:
+      "電波受信で時刻を自動修正し、ソーラー充電で電池交換の手間が少ないデジタルウォッチ。メタルバンド・10気圧防水・LEDライト付きで、ITmediaの電波ソーラー腕時計おすすめでも紹介される実売1万円超のコスパモデルです。フリマでも相場が安定しています。",
+    category: "premium",
+    mercariKeyword: "シチズン Q&Q MHS5-200 電波ソーラー",
+    asin: "B003O8FW6C",
   },
 ];
 
