@@ -379,6 +379,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "ドラゴンシールド マットデュアル Valor",
     asin: "B0C7HN3XL9",
   },
+  {
+    name: "ドラゴンシールド マットスリーブ 標準サイズ ジェット 100枚 AT-11024",
+    description:
+      "背面マットでシャッフルしやすく、星空のような黒の背面が特徴の定番スリーブ100枚入り（63×88mm、厚さ120μm）。ヨドバシでも型番11024＝ジェットとして掲載されるDragon Shield製で、対戦用デッキの保護に。",
+    category: "collector",
+    mercariKeyword: "ドラゴンシールド マット ジェット",
+    asin: "B073G88D1M",
+  },
   // ---- 日用品・季節もの ----
   {
     name: "パナソニック eneloop 単3形 4本パック",
@@ -778,6 +786,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     mercariKeyword: "グレイキースの魔界語訳録 1巻",
     asin: "408885330X",
   },
+  {
+    name: "WIND BREAKER (29)（少年マガジンKC）",
+    description:
+      "2027年1月7日発売予定の最新刊。第28巻との2か月連続刊行の巻で、対象書店では描き下ろしイラストカード特典、初版限定でステッカー封入も。初版で揃える方は発売日チェックを。",
+    category: "manga",
+    mercariKeyword: "WIND BREAKER 29巻",
+    asin: "4065465117",
+  },
   // ---- 家電・時計・高単価 ----
   {
     name: "HOKUTO 防湿庫・ドライボックス HS-51L（51L）",
@@ -1016,6 +1032,14 @@ export const AMAZON_PRODUCTS: AmazonProduct[] = [
     category: "premium",
     mercariKeyword: "シチズン Q&Q MHS5-200 電波ソーラー",
     asin: "B003O8FW6C",
+  },
+  {
+    name: "シチズン エコ・ドライブ AW1231-07E",
+    description:
+      "光で発電するエコ・ドライブ搭載で電池交換の手間が少ないアナログウォッチ。40mmケースに黒の文字盤とレザーバンドを合わせたスペシャルエディションモデルで、フリマでも相場が安定している1本です。",
+    category: "premium",
+    mercariKeyword: "シチズン エコドライブ AW1231-07E",
+    asin: "B00R7PT2UA",
   },
 ];
 
