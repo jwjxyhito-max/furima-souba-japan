@@ -2724,5 +2724,90 @@
     "sellerNote": "JBLのポータブルBluetoothスピーカー「Charge 5」本体。メルカリの同等品（本体）の成約は20件観測でき、成約帯は¥3,500〜¥18,180、中心は¥14,710前後です。Wi-Fi搭載モデルやケースのみの出品とは価格が異なるため、購入時はモデルと内容の確認が必要です。",
     "status": "active",
     "title": "JBL Charge 5 ポータブルBluetoothスピーカー"
+  },
+  {
+    "category": "tcg",
+    "id": "rakuen-dragona-box",
+    "images": [
+      "/images/rakuen-dragona-box-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2027-01-02",
+    "marketHigh": 29400,
+    "marketLow": 5800,
+    "marketMedian": 19750,
+    "mercariKeyword": "楽園ドラゴーナ BOX",
+    "price": 19750,
+    "sellerNote": "ポケモンカードゲーム 強化拡張パック「楽園ドラゴーナ」未開封1BOX。メルカリの同等品（単品1BOX）の成約は20件超観測でき、代表的な成約帯は¥5,800〜¥29,400、中心は¥19,750前後と回転の実績が大きい商品です。シュリンクの有無やポケモンセンター産かどうかで価格が動くため、購入時は状態表記を確認するのがおすすめです。",
+    "status": "active",
+    "title": "ポケモンカードゲーム 楽園ドラゴーナ 1BOX 未開封"
+  },
+  {
+    "category": "manga",
+    "id": "yakuya-no-hitorigoto-set",
+    "images": [
+      "/images/yakuya-no-hitorigoto-set-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2027-01-02",
+    "marketHigh": 12500,
+    "marketLow": 6000,
+    "marketMedian": 9399,
+    "mercariKeyword": "薬屋のひとりごと 全巻セット",
+    "price": 9399,
+    "sellerNote": "『薬屋のひとりごと』漫画版の全巻セット（日向夏／作画はねこクラゲ版・倉田三ノ路版の2版あり）。メルカリの同等品（既刊全巻セット）の成約は20件超観測でき、代表的な成約帯は¥6,000〜¥12,500、中心は¥9,399前後です。版と収録巻数（ねこクラゲ版は既刊17巻前後、倉田版は既刊23巻前後）で価格が異なるため、購入時は版と巻数の確認が必要です。",
+    "status": "active",
+    "title": "薬屋のひとりごと 全巻セット（漫画版）"
+  },
+  {
+    "category": "game",
+    "id": "zelda-links-awakening-switch",
+    "images": [
+      "/images/zelda-links-awakening-switch-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2027-01-02",
+    "marketHigh": 6500,
+    "marketLow": 3980,
+    "marketMedian": 4950,
+    "mercariKeyword": "ゼルダの伝説 夢をみる島 Switch",
+    "price": 4950,
+    "sellerNote": "Nintendo Switch『ゼルダの伝説 夢をみる島』通常版パッケージソフト。メルカリの同等品（ソフト単品）の成約は20件超観測でき、成約帯は¥3,980〜¥6,500、中心は¥4,950前後に密集しています。ARTBOOK SETやamiibo同梱品とは価格帯が異なるため、購入時は版の確認が必要です。",
+    "status": "active",
+    "title": "ゼルダの伝説 夢をみる島 Nintendo Switch ソフト"
+  },
+  {
+    "category": "hobby",
+    "id": "mg-gundam-deathscythe-hell-ew",
+    "images": [
+      "/images/mg-gundam-deathscythe-hell-ew-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2027-01-02",
+    "marketHigh": 9000,
+    "marketLow": 4300,
+    "marketMedian": 6995,
+    "mercariKeyword": "MG ガンダムデスサイズヘル EW",
+    "price": 6995,
+    "sellerNote": "バンダイ MG 1/100 XXXG-01D2 ガンダムデスサイズヘル EW版（ガンプラ）。メルカリの同等品（通常版）の成約は20件超観測でき、成約帯は¥4,300〜¥9,000、中心は¥6,995前後です。スペシャルコーティング等の限定版や完成品は価格が異なるため、購入時は版と組立状態の確認が必要です。",
+    "status": "active",
+    "title": "MG 1/100 XXXG-01D2 ガンダムデスサイズヘル EW版 ガンプラ"
+  },
+  {
+    "category": "electronics",
+    "id": "soundcore-space-a40",
+    "images": [
+      "/images/soundcore-space-a40-1.jpg"
+    ],
+    "links": [],
+    "listedAt": "2027-01-02",
+    "marketHigh": 14000,
+    "marketLow": 2800,
+    "marketMedian": 4350,
+    "mercariKeyword": "Soundcore Space A40",
+    "price": 4350,
+    "sellerNote": "Ankerの完全ワイヤレスイヤホン「Soundcore Space A40」。メルカリの同等品（本体セット）の成約は20件超観測でき、成約帯は¥2,800〜¥14,000、中心は¥4,350前後です。ケースのみ・片耳のみの出品も多く混ざるため、購入時は内容物とバッテリー状態の確認が必要です。",
+    "status": "active",
+    "title": "Anker Soundcore Space A40 完全ワイヤレスイヤホン"
   }
 ]
